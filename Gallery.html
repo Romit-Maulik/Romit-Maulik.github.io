@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<!--
+    Plain-Academic by Vasilios Mavroudis
+    Released under the  Simplified BSD License/FreeBSD (2-clause) License.
+    https://github.com/mavroudisv/plain-academic
+-->
+
+<html lang="en">
+<head>
+  <title>Gallery | Romit Maulik</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
+  <link href='https://fonts.googleapis.com/css?family=Oswald:700' rel='stylesheet' type='text/css'>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
+  <style>
+    :root {
+      --gallery-ink: #202a33;
+      --gallery-muted: #5d6872;
+      --gallery-paper: #ffffff;
+      --gallery-bg: #f2f4f5;
+      --gallery-accent: #c5a46d;
+    }
+
+    body {
+      background: var(--gallery-bg);
+      color: var(--gallery-ink);
+    }
+
+    .gallery-hero {
+      position: relative;
+      min-height: 290px;
+      display: flex;
+      align-items: flex-end;
+      background:
+        linear-gradient(90deg, rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.28)),
+        url("Pics/Fall_2026_Kickoff.jpeg") center 42% / cover;
+    }
+
+    .gallery-hero__content {
+      width: 100%;
+      max-width: 1170px;
+      margin: 0 auto;
+      padding: 58px 30px 52px;
+      color: #fff;
+    }
+
+    .gallery-hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(38px, 6vw, 72px);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .gallery-hero p {
+      max-width: 680px;
+      margin: 0;
+      font-size: clamp(20px, 2.5vw, 30px);
+      line-height: 1.35;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .gallery-main {
+      padding-top: 42px;
+      padding-bottom: 64px;
+    }
+
+    .gallery-intro {
+      max-width: 820px;
+      margin: 0 auto 36px;
+      color: var(--gallery-muted);
+      font-size: 19px;
+      line-height: 1.7;
+      text-align: center;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 26px;
+      align-items: start;
+    }
+
+    .gallery-item {
+      margin: 0;
+      overflow: hidden;
+      background: var(--gallery-paper);
+      border-radius: 4px;
+      box-shadow: 0 8px 24px rgba(32, 42, 51, 0.1);
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .gallery-item:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 30px rgba(32, 42, 51, 0.16);
+    }
+
+    .gallery-item > img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      height: auto;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .gallery-item figcaption {
+      padding: 15px 17px 18px;
+      color: var(--gallery-muted);
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .gallery-mosaic {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 5px;
+      padding: 5px;
+      background: #e8ecef;
+    }
+
+    .gallery-mosaic--five {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .gallery-mosaic img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      height: auto;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    @media (max-width: 991px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .gallery-hero {
+        min-height: 230px;
+      }
+
+      .gallery-hero__content {
+        padding: 44px 25px 38px;
+      }
+
+      .gallery-main {
+        padding-top: 30px;
+      }
+
+      .gallery-intro {
+        font-size: 17px;
+        text-align: left;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navigation -->
+    <nav class="navbar navbar-inverse">
+      <div class="container">
+        <ul class="nav navbar-nav">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="Members.html">Team members</a></li>
+              <li><a href="News.html">News</a></li>
+              <li><a href="Posters.html">Posters</a></li>
+              <li><a href="Gallery.html">Gallery</a></li>
+              <li><a href="CV/cv-us.pdf">CV</a></li>
+        </ul>
+      </div>
+    </nav>
+
+  <header class="gallery-hero">
+    <div class="gallery-hero__content">
+      <h1>Gallery</h1>
+      <p>A glimpse into life at ISCL</p>
+    </div>
+  </header>
+
+  <main class="container gallery-main">
+    <p class="gallery-intro">These are snippets of life at ISCL over the years, from group meetings and graduations to conferences, travel, and dinners.</p>
+
+    <div class="gallery-grid">
+      <figure class="gallery-item">
+        <img src="Pics/ISCL_Thanksgiving_2026.jpeg" alt="ISCL Thanksgiving 2026 get together">
+        <figcaption>Thanksgiving 2026 get together.</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="Pics/Fall_2026_Kickoff.jpeg" alt="Fall 2026 ISCL kickoff meeting">
+        <figcaption>Fall 2026 kick-off meeting with new group members (missing Sen Wang and Sourajit Das).</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="Pics/Graduation_DJ_HG.jpeg" alt="2026 Summer Commencement at Penn State">
+        <figcaption>2026 Summer Commencement at Penn State to bid farewell to DJ (left, now at Nvidia) and Haiwen (right, now at Argonne National Laboratory)</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="Pics/Group_USNCTAM.jpeg" alt="ISCL representation at USNCTAM 2026">
+        <figcaption>ISCL representation at USNCTAM 2026 in Pasadena (I need to hire shorter students to look good in these pictures).</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="Pics/Haiwen_defense.jpg" alt="Haiwen after his PhD defense">
+        <figcaption>Haiwen after his PhD defense on novel deep learning based climate emulators from reanalysis data.</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="Pics/DJ_Defense.jpeg" alt="Dibyajyoti defending his PhD thesis">
+        <figcaption>Dibyajyoti defending his PhD thesis which pushes the boundary of data-driven modeling of chaotic dynamical systems.</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="Pics/Melissa_Indy_Win.jpeg" alt="Melissa receiving a poster presentation award">
+        <figcaption>Melissa winning the overall best poster presentation award at Purdue Indianapolis Research Symposium.</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="Pics/SIAM_UQ_MN.jpeg" alt="ISCL members at SIAM UQ 2026">
+        <figcaption>Haiwen, Hojin, and DJ at SIAM UQ 2026 (Minneapolis).</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="Pics/IMG_7410.jpg" alt="ISCL group at SNAP Pizza">
+        <figcaption>Delicious SNAP Pizza (2024, From L-R clockwise: Haiwen, Xuyang, Hojin, DJ, Romit, James).</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <div class="gallery-mosaic gallery-mosaic--five">
+          <img src="Pics/Haiwen_MLIP.jpg" alt="Haiwen at UQ-MLIP">
+          <img src="Pics/Zach_MLIP.jpg" alt="Zach at UQ-MLIP">
+          <img src="Pics/DJ_MLIP.jpg" alt="Dibyajyoti at UQ-MLIP">
+          <img src="Pics/DJ_MLIP_2.jpg" alt="Dibyajyoti celebrating his poster win">
+          <img src="Pics/Romit_MLIP.jpg" alt="Romit at UQ-MLIP">
+        </div>
+        <figcaption>The gang visits UQ-MLIP in Arlington Virginia (2024, From T-B: Haiwen, Zach, DJ, DJ celebrating his best poster win, Romit with an invited talk).</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="Pics/IMG_8876.jpg" alt="ISCL group at hotpot">
+        <figcaption>Hotpot at Haiwen's - Romit not invited (2024, From L-R: Xuyang, Haiwen, DJ, Hojin).</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <div class="gallery-mosaic">
+          <img src="Pics/DJ_WCCM.jpg" alt="Dibyajyoti presenting at WCCM Vancouver">
+          <img src="Pics/Shivam_WCCM.jpg" alt="Shivam at WCCM Vancouver">
+        </div>
+        <figcaption>DJ presenting his best paper competition talk (top) and Shivam tucking into some Indian food (bottom) at WCCM Vancouver (2024).</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="Pics/Musser.jpeg" alt="ISCL group hiking Musser Gap">
+        <figcaption>Hiking Musser Gap near State College (2024, From L-R: DJ, Romit, Hojin, Haiwen).</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="Pics/Spring_24.jpeg" alt="ISCL group at Chen's Mongolian">
+        <figcaption>Lunch at Chen's Mongolian (2024, From L-R: DJ, Haiwen, Romit).</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="Pics/IMG_7311.jpg" alt="ISCL members at APS-DFD Washington DC">
+        <figcaption>APS-DFD Washington DC (2023, From L-R: Shivam, Neel, DJ, Romit).</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="Pics/SOTG_1.jpeg" alt="ISCL group near Argonne National Laboratory">
+        <figcaption>A summer evening near Argonne National Laboratory (2023, From L-R: Romit, Abhinab, Zach, Shivam, Deepinder, Ashish).</figcaption>
+      </figure>
+    </div>
+  </main>
+
+  <!-- Other people may like it too! -->
+  <a style="color:#b5bec9;font-size:0.8em; float:right;" href="https://github.com/mavroudisv/plain-academic">Plain Academic</a>
+
+</body>
+</html>

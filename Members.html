@@ -7,7 +7,7 @@
 
 <html lang="en">
 <head>
-  <title>Romit Maulik</title>
+  <title>People | Romit Maulik</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
@@ -16,6 +16,320 @@
   <link href='https://fonts.googleapis.com/css?family=Oswald:700' rel='stylesheet' type='text/css'>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
   <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
+  <style>
+    :root {
+      --people-ink: #202a33;
+      --people-muted: #62707b;
+      --people-paper: #ffffff;
+      --people-bg: #f2f4f5;
+      --people-accent: #c5a46d;
+      --people-navy: #263746;
+    }
+
+    body {
+      background: var(--people-bg);
+      color: var(--people-ink);
+    }
+
+    .people-hero {
+      position: relative;
+      min-height: 285px;
+      display: flex;
+      align-items: flex-end;
+      background:
+        linear-gradient(90deg, rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.28)),
+        url("Pics/Fall_2026_Kickoff.jpeg") center 42% / cover;
+    }
+
+    .people-hero__content {
+      width: 100%;
+      max-width: 1170px;
+      margin: 0 auto;
+      padding: 58px 30px 52px;
+      color: #fff;
+    }
+
+    .people-hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(38px, 6vw, 72px);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .people-hero p {
+      max-width: 700px;
+      margin: 0;
+      font-size: clamp(20px, 2.5vw, 30px);
+      line-height: 1.35;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .people-main {
+      padding-top: 42px;
+      padding-bottom: 64px;
+    }
+
+    .people-intro {
+      max-width: 820px;
+      margin: 0 auto 42px;
+      color: var(--people-muted);
+      font-size: 19px;
+      line-height: 1.7;
+      text-align: center;
+    }
+
+    .people-section {
+      margin-bottom: 54px;
+    }
+
+    .people-section h2 {
+      margin: 0 0 22px;
+      padding-bottom: 10px;
+      border-bottom: 3px solid var(--people-accent);
+      color: var(--people-navy);
+      font-size: 30px;
+      font-weight: 700;
+    }
+
+    .pi-card {
+      display: grid;
+      grid-template-columns: minmax(230px, 310px) 1fr;
+      gap: 34px;
+      align-items: stretch;
+      padding: 24px;
+      background: var(--people-paper);
+      border-radius: 5px;
+      box-shadow: 0 8px 24px rgba(32, 42, 51, 0.1);
+    }
+
+    .pi-card__photo {
+      min-height: 300px;
+      overflow: hidden;
+      border-radius: 4px;
+      background: #dce4e8;
+    }
+
+    .pi-card__photo img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: 300px;
+      object-fit: cover;
+      object-position: center 45%;
+    }
+
+    .pi-card__copy {
+      align-self: center;
+    }
+
+    .pi-card h3 {
+      margin: 0 0 7px;
+      color: var(--people-navy);
+      font-size: 32px;
+      font-weight: 700;
+    }
+
+    .member-role {
+      margin: 0 0 14px;
+      color: var(--people-accent);
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .pi-card__copy p,
+    .member-card p {
+      color: var(--people-muted);
+      line-height: 1.6;
+    }
+
+    .member-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .member-card {
+      overflow: hidden;
+      background: var(--people-paper);
+      border-radius: 5px;
+      box-shadow: 0 8px 24px rgba(32, 42, 51, 0.1);
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .member-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 30px rgba(32, 42, 51, 0.16);
+    }
+
+    .member-avatar {
+      display: flex;
+      width: 165px;
+      height: 165px;
+      min-height: 165px;
+      margin: 18px auto 0;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border-radius: 50%;
+      color: #fff;
+      font-size: 46px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      background: linear-gradient(135deg, #536d7d, #263746);
+    }
+
+    .member-avatar--postdoc {
+      background: linear-gradient(135deg, #416b72, #173d4a);
+    }
+
+    .member-avatar--phd {
+      background: linear-gradient(135deg, #9a7651, #5f3f2c);
+    }
+
+    .member-avatar--ms {
+      background: linear-gradient(135deg, #66739a, #363f68);
+    }
+
+    .member-avatar--other {
+      background: linear-gradient(135deg, #6e8365, #314b38);
+    }
+
+    .member-avatar--photo {
+      padding: 0;
+      background: #dce4e8;
+    }
+
+    .member-avatar--photo img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .member-avatar--melissa img {
+      object-position: center 20%;
+    }
+
+    .member-card__body {
+      padding: 18px 20px 20px;
+    }
+
+    .member-card h3 {
+      margin: 0 0 6px;
+      color: var(--people-navy);
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .member-card h3 a,
+    .alumni-list a {
+      color: inherit;
+    }
+
+    .member-card .member-role {
+      margin-bottom: 9px;
+      font-size: 15px;
+    }
+
+    .member-card p {
+      margin: 0;
+      font-size: 15px;
+    }
+
+    .member-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      margin-top: 15px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .member-links a {
+      color: var(--people-navy);
+      text-decoration: none;
+    }
+
+    .member-links a:hover,
+    .member-links a:focus {
+      color: #9a7741;
+      text-decoration: underline;
+    }
+
+    .alumni-list,
+    .award-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px 28px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .alumni-list li,
+    .award-list li {
+      padding: 14px 16px;
+      background: var(--people-paper);
+      border-left: 4px solid var(--people-accent);
+      color: var(--people-muted);
+      line-height: 1.55;
+      box-shadow: 0 4px 14px rgba(32, 42, 51, 0.06);
+    }
+
+    .alumni-list strong {
+      color: var(--people-navy);
+    }
+
+    .people-footer-link {
+      margin-top: 34px;
+      color: var(--people-muted);
+      font-size: 17px;
+      text-align: center;
+    }
+
+    @media (max-width: 991px) {
+      .member-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 700px) {
+      .people-hero {
+        min-height: 230px;
+      }
+
+      .people-hero__content {
+        padding: 44px 25px 38px;
+      }
+
+      .people-main {
+        padding-top: 30px;
+      }
+
+      .people-intro {
+        font-size: 17px;
+        text-align: left;
+      }
+
+      .pi-card,
+      .member-grid,
+      .alumni-list,
+      .award-list {
+        grid-template-columns: 1fr;
+      }
+
+      .pi-card {
+        gap: 22px;
+        padding: 16px;
+      }
+
+      .pi-card__photo,
+      .pi-card__photo img {
+        min-height: 250px;
+      }
+    }
+  </style>
 </head>
 <body>
 
@@ -25,265 +339,371 @@
         <ul class="nav navbar-nav">
               <li><a href="index.html">Home</a></li>
               <li><a href="Members.html">Team members</a></li>
-<!--               <li><a href="publications.html">Publications</a></li>
-              <li><a href="talks.html">Talks</a></li> -->
               <li><a href="News.html">News</a></li>
               <li><a href="Posters.html">Posters</a></li>
-              <li><a href="CV/cv-us.pdf">CV</a></li> 
+              <li><a href="Gallery.html">Gallery</a></li>
+              <li><a href="CV/cv-us.pdf">CV</a></li>
         </ul>
       </div>
     </nav>
-    
 
-  
-  <!-- Page Content -->
-    <div class="container">
-
-        <div class="row">
-
-            <!-- Entries Column -->
-            <div class="col-md-8" style="height: 100vh;  font-size: 18px;">
-                                
-                <div style="height: 100vh;">    
-                <h1 id="Team">The Team</h1>
-
-                <h2 id="PI">Principal Investigator</h2>
-                
-                <p>
-                <img class="img-responsive" src="Profile_pics.png" width="300" height="150" class="center"> <br>
-                <b>Romit Maulik</b> 
-                </p>
-
-                <div style="font-family: 'Calibri', sans-serif; font-size: 20px;">
-                <p>
-                Assistant Professor and Perry Scholar,<br>
-                School of Mechanical Engineering,<br>
-                Purdue University, West Lafayette.<br>
-                Email: <b>rmaulik(at)purdue.edu</b>
-                </p>
-                </div>
-
-                <div align="justify">
-                    Romit Maulik is an Assistant Professor in the School of Mechanical Engineering at Purdue University. He obtained his PhD in Mechanical and Aerospace Engineering at Oklahoma State University (in 2019) and was the Margaret Butler Postdoctoral Fellow (from 2019-2021) before becoming an Assistant Computational Scientist at Argonne National Laboratory (from 2021-2023). From 2023-2025, he was an Assistant Professor in Informatics and Intelligent Systems at Pennsylvania State University. His group studies the development of physics-based and data-driven scientific computing algorithms with applications to nonlinear dynamical systems such as those that arise in mechanical and aerospace engineering, Earth systems modeling, nuclear fusion, and beyond. He is an Early Career Awardee of the Army Research Office, a Perry Scholar of Academic Excellence at Purdue University, an ASME Rising Star in Mechanical Engineering, a distinguished young alumnus awardee for BIT Mesra, and is a recipient of the 2026 IACM John Argyris Award for Young Scientists.
-
-                <h2 id="Current">Current Members</h2>
-
-                <p>Our team is composed of several postdoctoral fellows, graduate, and undergraduate students. We welcome applications for visiting researchers from around the world.</p>
-
-                <ol>
-
-                <li>Dr. <a href="https://scholar.google.com/citations?hl=en&user=RRzmkWwAAAAJ&view_op=list_works&sortby=pubdate">Sourajit Das</a> (PhD, University of Pennsylvania): Causal graph discovery/reinforcement learning for dynamical systems, Postdoctoral Scholar at Pennsylvania State University.</li>
-
-                <li>Dr. <a href="https://scholar.google.com/citations?user=kFcLjtUAAAAJ&hl=en&oi=ao">Melissa Adrian</a> (PhD, University of Chicago): Data assimilation for geophysical flows with diffusion models, Postdoctoral Scholar at Purdue University.</li>
-
-                <li>Dr. <a href="https://scholar.google.com/citations?user=5FDvA_QAAAAJ&hl=en&oi=sra">Yang Xu</a> (PhD, University of Colorado at Boulder): Multimodal data and model fusion with agentic AI, Postdoctoral Scholar at Purdue University.</li>
-
-                <li>Dr. <a href="https://scholar.google.com/citations?user=LLXkuUUAAAAJ&hl=en&oi=ao">Sen Wang</a> (PhD, University of Notre Dame): Urban digital twins with deep learning diffusion models, Postdoctoral Scholar at Purdue University.</li>
-
-                <li>Dr. <a href="https://scholar.google.com/citations?user=5O3sOg4AAAAJ&hl=en&oi=ao">Abdullah Al Mamun</a> (PhD, New Jersey Institute of Technology): Agentic control of diffusion posterior sampling for multiphysics data assimilation.</li>
-
-                <li><a href="https://scholar.google.com/citations?user=OK4OyvMAAAAJ&hl=en&oi=sra">Hojin Kim</a> (MS, Seoul National University): Differentiable physics-based modeling and data assimilation of advection-dominated dynamical systems, PhD Student at Purdue University.</li>
-
-                <li><a href="https://www.linkedin.com/in/ashwin-suriya-5222b0241/">Ashwin Suriyanarayanan</a> (BTech, Indian Institute of Technology, Kanpur): Data-driven turbulence closure modeling/Multiresolution modal analyses for fluid dynamics data, PhD Student at Purdue University.</li>
-
-                <li><a href="https://scholar.google.com/citations?user=aMvOzlUAAAAJ&hl=en&oi=ao">Kanad Sen</a> (MTech, Indian Institute of Technology, Bombay): Surrogate modeling for high-speed multiphysics flows, PhD Student at Purdue University.</li>
-
-
-                <li><a href="https://www.linkedin.com/in/keon-wong-hur-9b85481a2/">Keon Wong Hur</a> (MS, The Pennsylvania State University): Simulations and data-driven modeling of high-speed multiphase flows, PhD Student at Purdue University.</li>
-
-                <li><a href="https://www.linkedin.com/in/yelim421/">Yelim Kim</a> (MS, Seoul National University): Generative machine learning for forecasting and data assimilation of geophysical flows.</li>
-
-                <li><a href="https://www.linkedin.com/in/advaitm2001/">Advait Menon</a> (MS, Texas A & M University): Immersed boundary methods for high-speed fluid structure interaction.</li>
-
-                <li><a href="https://key9912.github.io/">Euiyoung Kim</a> (MS, Korea Aerospace University): Ensemble methods for data assimilation in multiscale/multiphysics advection-dominated problems.</li>
-
-                <li><a href="https://www.linkedin.com/in/sebastianmares/">Sebastian Mares</a> (BS, The University of North Carolina, Charlotte): Surrogate modeling of aerodynamic flows with neural operators.</li>
-
-                <li><a href="https://www.linkedin.com/in/shabarish-balaji-999040202/">Shabarish Balaji</a> (BTech, Indian Institute of Technology, Madras): Scientific machine learning for non-stationary dynamical systems.</li>
-
-                <li><a href="https://www.linkedin.com/in/lorenzo-d-ovidio-365282267/">Lorenzo D'Ovidio</a> (MS, Politecnico Di Milano): Multimodal self-supervised super-resolution for turbulent flows (visiting student).</li>
-
-                                  
-                </ol>
-                
-                <h2 id="Former">Former Members</h2>
-
-                <ol>
-
-                <li><a href="https://scholar.google.com/citations?user=dQKZrPQAAAAJ&hl=en&oi=sra">Dibyajyoti Chakraborty</a> (MTech, Indian Institute of Technology, Bombay): Deep learning and deep generative modeling for forecasting and data assimilation of high-dimensional and chaotic dynamical systems, PhD Student at Pennsylvania State University. Next position - Research Engineer at NVidia.</li>
-
-                <li><a href="https://scholar.google.com/citations?user=TfhgkD4AAAAJ&hl=en&oi=sra">Haiwen Guan</a> (BS, Pennsylvania State University): Neural emulators and super-resolution algorithms for geophysical systems using operator learning, PhD Student at Pennsylvania State University. Next position - Postdoctoral Fellow at Argonne National Laboratory.</li>
-
-                <li>Dr. James Henry (PhD, Illinois Institute of Technology, Chicago): Data-driven surrogate modeling for accelerated fluidic oscillator design, Postdoctoral Scholar at Pennsylvania State University. Next position - Senior Propulsion Design Engineer at Astro Mechanica.</li>
-
-                <li><a href="https://scholar.google.com/citations?user=RwBW8jUAAAAJ&hl=en">Dr. Xuyang Li</a> (PhD, Michigan State University): Reinforcement learning for data-driven control of dynamical systems, Postdoctoral Scholar at Pennsylvania State University. Next position - Assistant Professor at UNC Charlotte.</li>
-
-                <li><a href="https://scholar.google.com/citations?user=Km7A7aAAAAAJ&hl=en&oi=ao">Dr. Shivam Barwey</a> (PhD, University of Michigan, Ann Arbor): Graph-based learning of multiscale systems, federated machine learning, high-performance computing, AETS Named Postdoctoral Fellow at Argonne National Laboratory. Next position - Assistant Professor at University of Notre Dame.</li>
-
-                <li>Dr. Matt Poska: Explainable forecasting algorithms for complex dynamical systems, PhD Student at Pennsylvania State University & Argonne National Laboratory (co-advised with Dr. Sharon Huang). Next position - Staff at Pinterest.</li>
-
-                <li>Zachariah Malik (BS, UT Dallas): Deep learning for stochastic dynamical systems, Visiting researcher at Argonne National Laboratory and Pennsylvania State University. Next position - PhD student at CU Boulder (</li>
-
-                <li><a href="https://scholar.google.com/citations?hl=en&user=WQiRzvsAAAAJ">Jonah Botvinick Greenhouse</a> (BA, Amherst College): Deep learning for stochastic dynamical systems, Visiting researcher at Argonne National Laboratory. Next position - PhD Student at Cornell University.</li>
-
-                <li>Vinamr Jain (BTech IIT-Delhi), Quantum reduced-order models for dynamical systems, Undergraduate Intern at Pennsylvania State University, Next position - PhD student at Cornell University.</li>    
-
-                <li>Aaryan Bavishi (BS, Pennsylvania State University): Robust reduced-order models with autoencoders, Undergraduate Intern at Pennsylvania State University. Next position - Analyst at FNB Corp.</li>
-
-                <li><a href="https://scholar.google.com/citations?user=_enSAMIAAAAJ&hl=en&oi=ao">Dr. Deepinder Jot Singh Aulakh</a>: In-situ data-driven surrogate and turbulence modeling with PythonFOAM, ALCF Research Aide, Argonne National Laboratory, 2023. Next position - Software Developer at Symmetry.</li>
-
-                <li><a href="https://scholar.google.com/citations?user=9XcABboAAAAJ&hl=en&oi=ao">Abhinab Bhattacharjee</a>: Accelerating data and model fusion using deep learning, MCS Givens Associateship, Argonne National Laboratory, 2023. Next position - PhD student at Virginia Tech.</li>
-
-                <li><a href="https://scholar.google.com/citations?user=v2fqDOgAAAAJ&hl=en&oi=sra">Ashish Nair</a>: Neural ordinary differential equations for advection domainted problems, ALCF Research Aide with Shivam Barwey, Argonne National Laboratory, 2023. Next position - PhD student at University of Notre Dame.</li>
-
-                <li>Trent Gerew: Inverse classification for budget-constrained data-assimilation, U.S. Department of Energy, Science Undergraduate Laboratory Intern (SULI), Argonne National Laboratory, 2023. Next position - PhD student at University of Kansas.</li>
-
-                <li><a href="https://scholar.google.com/citations?user=EFhVWX0AAAAJ&hl=en&oi=ao">Gurpreet Singh Hora</a>: Adaptive training of deep learning surrogates in OpenFOAM (with Laurent White at AMD Research), 2022. Next position - PhD student at Columbia University.</li>
-
-                <li>Cyril Le Doux: Deep learning emulators for geophysical modeling, 2022 DOE Summer Undergraduate Intern (SULI), Argonne National Laboratory. Next position - UG Student at UChicago.</li>
-
-                <li><a href="https://scholar.google.com/citations?user=rhz7ECQAAAAJ&hl=en&oi=sra">Sen Lin</a> Anomaly detection in dynamical systems using Bayesian online changepoint detection, Givens Associateship, 2022, Argonne National Laboratory. Next position - PhD student at University of Houston.</li>
-
-                <li><a href="https://scholar.google.com/citations?user=ggpPX6cAAAAJ&hl=en&oi=ao">Sahil Bhola</a>: Multifidelity reinforcement learning for computational fluid dynamics, Research Aide, 2021, Argonne National Laboratory. Next position - PhD student at University of Michigan.</li>
-
-                <li><a href="https://scholar.google.com/citations?hl=en&user=Mw3YwtAAAAAJ">Alec Linot</a>: Deep learning surrogate models on inertial manifolds, Givens Associateship, 2021, Argonne National Laboratory. Next position - PhD student at University of Wisconsin.</li>
-
-                <li>Janah Richardson (Walter Payton College Prep High School): Causal Relationship Between Environmental Factors and Social Mobility, Afro-Academic, Cultural, Technological and Scientific Olympics (ACT-SO) High School Research Program, 2020-2021. </li>
-
-                <li><a href="https://scholar.google.com/citations?user=LusAGlUAAAAJ&hl=en">Suraj Pawar</a>: Scalable reinforcement learning for computational fluid dynamics, ALCF Summer Internship Project, 2020, Argonne National Laboratory. Next position - PhD student at Oklahoma State University.</li>
-
-                <li><a href="https://scholar.google.com/citations?hl=en&user=BrN3ChAAAAAJ">Dominic Skinner</a>: Deep learning reduced-order models for computational physics applications, National Science Foundation, Mathematical Sciences Graduate Internship, Summer 2020, Argonne National Laboratory. Next position - PhD student at MIT.</li>
-
-                </ol>
-
-                <h2 id="Awards">ISCL Honors and Awards</h2>
-
-                <ol>
-                	<li>Romit Maulik - Purdue University, Seed for Success Acorn Award (2026), IACM John Argyris Award for Young Scientists (2026), BIT Mesra Distinguished Young Alumni Award (2026), ASME Rising Star of Mechanical Engineering (2026), Perry Scholar of Academic Excellence at Purdue University (2026), ARO Early Career Program Award (2024), R&D-100 Award Finalist (2024), Argonne Impact Award (2022, 2023),  Margaret Butler Postdoctoral Fellowship (2019), Oklahoma State University Outstanding Graduate Student Award (College of Engineering Architecture and Technology).  </li>
-                	<li>Shivam Barwey - AETS Postdoctoral Fellowship (2023).</li>
-                    <li>Xuyang Li - Best Short Talk award, Pennsylvania State University Postdoctoral Symposium (2024).</li>
-                    <li>Melissa Adrian - Lillian Gilbreth Postdoctoral Fellowship at Purdue University (2026), Best Poster Presentation Award Purdue Indianapolis Research Symposium, ATPESC 2026 Attendee</li>
-                	<li>Dibyajyoti - APS DFD Travel Award (2023), WCCM Best Paper Award Finalist (2024), UQ-MLIP Travel Award (2024), UQ-MLIP Best Poster Award (2024), CASML Best Paper (2024), CASML Best Poster (2024), SIAM Student Travel Award (2025), WCCM-ECCOMAS Travel Award (2026).</li>
-                	<li>Haiwen - UQ-MLIP Travel Award (2023), NSF Workshop on Data-driven Modeling and Prediction of Rare and Extreme Events Travel Award (2024).</li>
-                	<li>Hojin - Ruth Young Boucke Graduate Fellowship (2024), Robert W. Graham Endowed Graduate Fellowship (2024), SIAM Student Travel Award (2025), ATPESC 2025 Attendee, IMSI Funded Invitation to UChicago for Program on Statistical Foundations of Generative Models (2026), Travel Award for UChicago-Caltech AI for Science Conference.</li>
-                    <li>Kanad - IMSI Funded Invitation to UChicago for Program on Statistical Foundations of Generative Models (2026), APS-DFD Travel Grant (2026).</li>
-                    <li>Yelim - IMSI Funded Invitation to UChicago Unpacking AI Emulators Workshop (2026).</li>
-                    <li>Ashwin - Purdue University Rakosnik Scholarship, Purdue PGSG Grant, IMSI Travel Award for Statistical Foundations of Generative Modeling.</li>
-                	<li>Zachariah - NSF MSGI Fellowship (2023).</li>
-                	<li>Jonah - NSF MSGI Fellowship (2022).</li>
-                	<li>Dominic - NSF MSGI Fellowship (2020).</li>
-                	<li>Janah - ACT-SO Gold medal winner in Computer Science category - Illinois.</li>
-                </ol>
-
-                <h2 id="Pics">The group over the years</h2>
-
-                <p class="aligncenter">
-                    <figure>
-                    <img class="img-responsive" src="Pics/ISCL_Thanksgiving_2026.jpeg" width="700" height="525" class="center" alt="ISCL Thanksgiving 2026 get together">
-                    <figcaption>Thanksgiving 2026 get together.</figcaption>
-                    </figure>
-
-                    <figure>
-                    <img class="img-responsive" src="Pics/Fall_2026_Kickoff.jpeg" width="700" height="250" class="center">
-                    <figcaption>Fall 2026 kick-off meeting with new group members (missing Sen Wang and Sourajit Das).</figcaption>
-                    </figure>
-
-                    <figure>
-                    <img class="img-responsive" src="Pics/Graduation_DJ_HG.jpeg" width="500" height="750" class="center" alt="2026 Summer Commencement at Penn State">
-                    <figcaption>2026 Summer Commencement at Penn State to bid farewell to DJ (left, now at Nvidia) and Haiwen (right, now at Argonne National Laboratory)</figcaption>
-                    </figure>
-
-
-                    <figure>
-                    <img class="img-responsive" src="Pics/Group_USNCTAM.jpeg" width="700" height="250" class="center">
-                    <figcaption>ISCL representation at USNCTAM 2026 in Pasadena (I need to hire shorter students to look good in these pictures).</figcaption>
-                    </figure>
-
-                    <figure>
-                    <img class="img-responsive" src="Pics/Haiwen_defense.jpg" width="700" height="250" class="center">
-                    <figcaption>Haiwen after his PhD defense on novel deep learning based climate emulators from reanalysis data.</figcaption>
-                    </figure>
-
-                    <figure>
-                    <img class="img-responsive" src="Pics/DJ_Defense.jpeg" width="700" height="250" class="center">
-                    <figcaption>Dibyajyoti defending his PhD thesis which pushes the boundary of data-driven modeling of chaotic dynamical systems.</figcaption>
-                    </figure>
-
-                    <figure>
-                    <img class="img-responsive" src="Pics/Melissa_Indy_Win.jpeg" width="700" height="250" class="center">
-                    <figcaption>Melissa winning the overall best poster presentation award at Purdue Indianapolis Research Symposium.</figcaption>
-                    </figure>
-
-                    <figure>
-                    <img class="img-responsive" src="Pics/SIAM_UQ_MN.jpeg" width="700" height="250" class="center">
-                    <figcaption>Haiwen, Hojin, and DJ at SIAM UQ 2026 (Minneapolis).</figcaption>
-                    </figure>
-
-                    <figure>
-                    <img class="img-responsive" src="Pics/IMG_7410.jpg" width="700" height="250" class="center">
-                    <figcaption>Delicious SNAP Pizza (2024, From L-R clockwise: Haiwen, Xuyang, Hojin, DJ, Romit, James).</figcaption>
-                    </figure>
-
-                    <figure>
-                    <img class="img-responsive" src="Pics/Haiwen_MLIP.jpg" width="300" height="250" class="center">
-                    <img class="img-responsive" src="Pics/Zach_MLIP.jpg" width="300" height="250" class="center">
-                    <img class="img-responsive" src="Pics/DJ_MLIP.jpg" width="300" height="250" class="center">
-                    <img class="img-responsive" src="Pics/DJ_MLIP_2.jpg" width="300" height="250" class="center">
-                    <img class="img-responsive" src="Pics/Romit_MLIP.jpg" width="500" height="250" class="center">
-                    <figcaption>The gang visits UQ-MLIP in Arlington Virginia (2024, From T-B: Haiwen, Zach, DJ, DJ celebrating his best poster win, Romit with an invited talk).</figcaption>
-                    </figure>
-
-                    <figure>
-                    <img class="img-responsive" src="Pics/IMG_8876.jpg" width="700" height="250" class="center">
-                    <figcaption>Hotpot at Haiwen's - Romit not invited (2024, From L-R: Xuyang, Haiwen, DJ, Hojin).</figcaption>
-                    </figure>
-
-                    <figure>
-                    <img class="img-responsive" src="Pics/DJ_WCCM.jpg" width="400" height="250" class="center">
-                    <img class="img-responsive" src="Pics/Shivam_WCCM.jpg" width="400" height="250" class="center">
-                    <figcaption>DJ presenting his best paper competition talk (top) and Shivam tucking into some Indian food (bottom) at WCCM Vancouver (2024).</figcaption>
-                    </figure>
-
-                    <figure>
-                    <img class="img-responsive" src="Pics/Musser.jpeg" width="700" height="250" class="center">
-                    <figcaption>Hiking Musser Gap near State College (2024, From L-R: DJ, Romit, Hojin, Haiwen).</figcaption>
-                    </figure>
-
-                    <figure>
-                    <img class="img-responsive" src="Pics/Spring_24.jpeg" width="700" height="250" class="center">
-                    <figcaption>Lunch at Chen's Mongolian (2024, From L-R: DJ, Haiwen, Romit).</figcaption>
-                    </figure>
-
-                    <figure>
-                    <img class="img-responsive" src="Pics/IMG_7311.jpg" width="700" height="250" class="center">
-                    <figcaption>APS-DFD Washington DC (2023, From L-R: Shivam, Neel, DJ, Romit).</figcaption>
-                    </figure>
-
-                    <figure>
-                    <img class="img-responsive" src="Pics/SOTG_1.jpeg" width="700" height="250" class="center">
-                    <figcaption>A summer evening near Argonne National Laboratory (2023, From L-R: Romit, Abhinab, Zach, Shivam, Deepinder, Ashish).</figcaption>
-                    </figure>
-                </p>
-
-                </div>
-
-                
-                </div>  
-            
-            </div> 
-              
-
-            </div>
-                       
-        </div>
-
-
+  <header class="people-hero">
+    <div class="people-hero__content">
+      <h1>People</h1>
+      <p>Meet the researchers, students, and alumni of ISCL</p>
     </div>
-    <!-- /.container -->
-    
-    <!-- Other people may like it too! -->
-    <a style="color:#b5bec9;font-size:0.8em; float:right;" href="https://github.com/mavroudisv/plain-academic">Plain Academic</a> 
-    
-</body>
+  </header>
 
+  <main class="container people-main">
+    <p class="people-intro">Our team develops physics-based and data-driven scientific computing algorithms for nonlinear dynamical systems in mechanical and aerospace engineering, Earth systems modeling, nuclear fusion, and beyond.</p>
+
+    <section class="people-section" id="PI">
+      <h2>Principal Investigator</h2>
+      <article class="pi-card">
+        <div class="pi-card__photo">
+          <img src="Profile_pics.png" alt="Romit Maulik">
+        </div>
+        <div class="pi-card__copy">
+          <h3>Romit Maulik</h3>
+          <p class="member-role">Assistant Professor and Perry Scholar, Purdue University</p>
+          <p><strong>School of Mechanical Engineering</strong><br>Purdue University, West Lafayette.<br>Email: <a href="mailto:rmaulik@purdue.edu">rmaulik@purdue.edu</a></p>
+          <p>Romit Maulik is an Assistant Professor in the School of Mechanical Engineering at Purdue University. He obtained his PhD in Mechanical and Aerospace Engineering at Oklahoma State University in 2019 and was the Margaret Butler Postdoctoral Fellow from 2019-2021 before becoming an Assistant Computational Scientist at Argonne National Laboratory from 2021-2023. From 2023-2025, he was an Assistant Professor in Informatics and Intelligent Systems at Pennsylvania State University.</p>
+          <p>His group studies physics-based and data-driven scientific computing algorithms with applications to nonlinear dynamical systems, including mechanical and aerospace engineering, Earth systems modeling, nuclear fusion, and beyond. He is an Early Career Awardee of the Army Research Office, a Perry Scholar of Academic Excellence at Purdue University, an ASME Rising Star in Mechanical Engineering, a distinguished young alumnus awardee for BIT Mesra, and a recipient of the 2026 IACM John Argyris Award for Young Scientists.</p>
+          <div class="member-links">
+            <a href="https://www.linkedin.com/in/romit-maulik-cfd/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="mailto:rmaulik@purdue.edu">Email</a>
+            <a href="https://scholar.google.com/citations?hl=en&user=IpaL-BsAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="people-section" id="Postdocs">
+      <h2>Postdoctoral Scholars</h2>
+      <div class="member-grid">
+        <article class="member-card">
+          <div class="member-avatar member-avatar--photo">
+            <img src="Pics/Sourajit_Das.jpg" alt="Sourajit Das">
+          </div>
+          <div class="member-card__body">
+            <h3><a href="https://scholar.google.com/citations?hl=en&user=RRzmkWwAAAAJ&view_op=list_works&sortby=pubdate">Sourajit Das</a></h3>
+            <p class="member-role">Postdoctoral Scholar, Pennsylvania State University</p>
+            <p>Causal graph discovery and reinforcement learning for dynamical systems.</p>
+            <div class="member-links">
+              <a href="https://www.linkedin.com/in/sourajit-das/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="mailto:szd399@psu.edu">Email</a>
+              <a href="https://scholar.google.com/citations?hl=en&user=RRzmkWwAAAAJ&view_op=list_works&sortby=pubdate" target="_blank" rel="noopener">Google Scholar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <div class="member-avatar member-avatar--photo member-avatar--melissa">
+            <img src="Pics/Melissa_Adrian.jpg" alt="Melissa Adrian">
+          </div>
+          <div class="member-card__body">
+            <h3><a href="https://scholar.google.com/citations?user=kFcLjtUAAAAJ&hl=en&oi=ao">Melissa Adrian</a></h3>
+            <p class="member-role">Lillian Gilbreth Postdoctoral Fellow, Purdue University</p>
+            <p>Data assimilation for geophysical flows with diffusion models.</p>
+            <div class="member-links">
+              <a href="https://www.linkedin.com/in/melissa-adrian/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="mailto:madrian@purdue.edu">Email</a>
+              <a href="https://scholar.google.com/citations?user=kFcLjtUAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Google Scholar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <div class="member-avatar member-avatar--photo">
+            <img src="Pics/Yang_Xu.jpeg" alt="Yang Xu">
+          </div>
+          <div class="member-card__body">
+            <h3><a href="https://scholar.google.com/citations?user=5FDvA_QAAAAJ&hl=en&oi=sra">Yang Xu</a></h3>
+            <p class="member-role">Postdoctoral Scholar, Purdue University</p>
+            <p>Multimodal data and model fusion with agentic AI.</p>
+            <div class="member-links">
+              <a href="https://www.linkedin.com/in/1yangxu/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="mailto:xu2279@purdue.edu">Email</a>
+              <a href="https://scholar.google.com/citations?user=5FDvA_QAAAAJ&hl=en&oi=sra" target="_blank" rel="noopener">Google Scholar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <div class="member-avatar member-avatar--photo">
+            <img src="Pics/Sen_Wang.png" alt="Sen Wang">
+          </div>
+          <div class="member-card__body">
+            <h3><a href="https://scholar.google.com/citations?user=LLXkuUUAAAAJ&hl=en&oi=ao">Sen Wang</a></h3>
+            <p class="member-role">Postdoctoral Scholar, Purdue University</p>
+            <p>Urban digital twins with deep learning diffusion models.</p>
+            <div class="member-links">
+              <a href="https://www.linkedin.com/in/senwang-nd/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="mailto:wang7736@purdue.edu">Email</a>
+              <a href="https://scholar.google.com/citations?user=LLXkuUUAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Google Scholar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <div class="member-avatar member-avatar--photo">
+            <img src="Pics/Abdullah_Al_Mamun.png" alt="Abdullah Al Mamun">
+          </div>
+          <div class="member-card__body">
+            <h3><a href="https://scholar.google.com/citations?user=5O3sOg4AAAAJ&hl=en&oi=ao">Abdullah Al Mamun</a></h3>
+            <p class="member-role">Postdoctoral Scholar, Purdue University</p>
+            <p>Agentic control of diffusion posterior sampling for multiphysics data assimilation.</p>
+            <div class="member-links">
+              <a href="https://www.linkedin.com/in/abdullah-al-mamun-phd-362b4617a/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="mailto:mamun3@purdue.edu">Email</a>
+              <a href="https://scholar.google.com/citations?user=5O3sOg4AAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Google Scholar</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="people-section" id="PhD">
+      <h2>PhD Students</h2>
+      <div class="member-grid">
+        <article class="member-card">
+          <div class="member-avatar member-avatar--photo">
+            <img src="Pics/Hojin_Kim.png" alt="Hojin Kim">
+          </div>
+          <div class="member-card__body">
+            <h3><a href="https://scholar.google.com/citations?user=OK4OyvMAAAAJ&hl=en&oi=sra">Hojin Kim</a></h3>
+            <p class="member-role">PhD Student, Purdue University</p>
+            <p>Differentiable physics-based modeling and data assimilation of advection-dominated dynamical systems.</p>
+            <div class="member-links">
+              <a href="https://www.linkedin.com/in/hojin-kim-970993237/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="mailto:hojin.kim@purdue.edu">Email</a>
+              <a href="https://scholar.google.com/citations?user=OK4OyvMAAAAJ&hl=en&oi=sra" target="_blank" rel="noopener">Google Scholar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <div class="member-avatar member-avatar--photo">
+            <img src="Pics/Ashwin_Suriyanarayanan.jpeg" alt="Ashwin Suriyanarayanan">
+          </div>
+          <div class="member-card__body">
+            <h3><a href="https://www.linkedin.com/in/ashwin-suriya-5222b0241/">Ashwin Suriyanarayanan</a></h3>
+            <p class="member-role">PhD Student, Purdue University</p>
+            <p>Data-driven turbulence closure modeling and multiresolution modal analyses for fluid dynamics data.</p>
+            <div class="member-links">
+              <a href="https://www.linkedin.com/in/ashwin-suriya-5222b0241/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="mailto:asuriyan@purdue.edu">Email</a>
+              <a href="https://scholar.google.com/citations?user=Ky7P0KAAAAAJ&hl=en&oi=sra" target="_blank" rel="noopener">Google Scholar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <div class="member-avatar member-avatar--photo">
+            <img src="Pics/Kanad_Sen.png" alt="Kanad Sen">
+          </div>
+          <div class="member-card__body">
+            <h3><a href="https://scholar.google.com/citations?user=aMvOzlUAAAAJ&hl=en&oi=ao">Kanad Sen</a></h3>
+            <p class="member-role">PhD Student, Purdue University</p>
+            <p>Surrogate modeling for high-speed multiphysics flows.</p>
+            <div class="member-links">
+              <a href="https://www.linkedin.com/in/kanad-sen/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="mailto:ksen@purdue.edu">Email</a>
+              <a href="https://scholar.google.com/citations?user=aMvOzlUAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Google Scholar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <div class="member-avatar member-avatar--photo">
+            <img src="Pics/Keon_Wong_Hur.png" alt="Keon Wong Hur">
+          </div>
+          <div class="member-card__body">
+            <h3>Keon Wong Hur</h3>
+            <p class="member-role">PhD Student, Purdue University</p>
+            <p>Data assimilation for multiphysics dynamical systems.</p>
+            <div class="member-links">
+              <a href="https://www.linkedin.com/in/keon-wong-hur-9b85481a2/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="mailto:hurk@purdue.edu">Email</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <div class="member-avatar member-avatar--photo">
+            <img src="Pics/Yelim_Kim.png" alt="Yelim Kim">
+          </div>
+          <div class="member-card__body">
+            <h3><a href="https://www.linkedin.com/in/yelim421/">Yelim Kim</a></h3>
+            <p class="member-role">PhD Student, Purdue University</p>
+            <p>Generative machine learning for forecasting and data assimilation of geophysical flows.</p>
+            <div class="member-links">
+              <a href="https://www.linkedin.com/in/yelim421/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="mailto:limkim@purdue.edu">Email</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <div class="member-avatar member-avatar--photo">
+            <img src="Pics/Advait_Menon.png" alt="Advait Menon">
+          </div>
+          <div class="member-card__body">
+            <h3><a href="https://www.linkedin.com/in/advaitm2001/">Advait Menon</a></h3>
+            <p class="member-role">PhD Student, Purdue University</p>
+            <p>Immersed boundary methods for high-speed fluid-structure interaction.</p>
+            <div class="member-links">
+              <a href="https://www.linkedin.com/in/advaitm2001/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="mailto:menon160@purdue.edu">Email</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <div class="member-avatar member-avatar--photo">
+            <img src="Pics/Euiyoung_Kim.png" alt="Euiyoung Kim">
+          </div>
+          <div class="member-card__body">
+            <h3><a href="https://key9912.github.io/">Euiyoung Kim</a></h3>
+            <p class="member-role">PhD Student, Purdue University</p>
+            <p>Ensemble methods for data assimilation in multiscale and multiphysics advection-dominated problems.</p>
+            <div class="member-links">
+              <a href="https://www.linkedin.com/in/euiyoung-kim-369528264/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="mailto:kim5797@purdue.edu">Email</a>
+              <a href="https://scholar.google.com/citations?hl=en&user=K1SxKroAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="people-section" id="MS">
+      <h2>MS Students</h2>
+      <div class="member-grid">
+        <article class="member-card">
+          <div class="member-avatar member-avatar--photo">
+            <img src="Pics/Sebastian_Mares.png" alt="Sebastian Mares">
+          </div>
+          <div class="member-card__body">
+            <h3><a href="https://www.linkedin.com/in/sebastianmares/">Sebastian Mares</a></h3>
+            <p class="member-role">MS Student, Purdue University</p>
+            <p>Surrogate modeling of aerodynamic flows with neural operators.</p>
+            <div class="member-links">
+              <a href="https://www.linkedin.com/in/sebastianmares/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="mailto:maress@purdue.edu">Email</a>
+              <a href="https://scholar.google.com/citations?user=faJBlkYAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Google Scholar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <div class="member-avatar member-avatar--photo">
+            <img src="Pics/Shabarish_Balaji.png" alt="Shabarish Balaji">
+          </div>
+          <div class="member-card__body">
+            <h3><a href="https://www.linkedin.com/in/shabarish-balaji-rajkumar-999040202/">Shabarish Balaji</a></h3>
+            <p class="member-role">MS Student, Purdue University</p>
+            <p>Scientific machine learning for non-stationary dynamical systems.</p>
+            <div class="member-links">
+              <a href="https://www.linkedin.com/in/shabarish-balaji-rajkumar-999040202/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="mailto:balajira@purdue.edu">Email</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="people-section" id="Visiting">
+      <h2>Visiting Student</h2>
+      <div class="member-grid">
+        <article class="member-card">
+          <div class="member-avatar member-avatar--other" aria-label="Lorenzo D'Ovidio initials">LD</div>
+          <div class="member-card__body">
+            <h3><a href="https://www.linkedin.com/in/lorenzo-d-ovidio-365282267/">Lorenzo D'Ovidio</a></h3>
+            <p class="member-role">(MS, Politecnico Di Milano)</p>
+            <p>Multimodal self-supervised super-resolution for turbulent flows.</p>
+            <div class="member-links">
+              <a href="https://www.linkedin.com/in/lorenzo-d-ovidio-365282267/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="mailto:lorenzo.dovidio@mail.polimi.it">Email</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="people-section" id="Undergraduate">
+      <h2>Undergraduate Student</h2>
+      <div class="member-grid">
+        <article class="member-card">
+          <div class="member-avatar member-avatar--photo">
+            <img src="Pics/Ashmit_Prabhu.png" alt="Ashmit Prabhu">
+          </div>
+          <div class="member-card__body">
+            <h3><a href="https://www.linkedin.com/in/ashmit-prabhu-987b89309/">Ashmit Prabhu</a></h3>
+            <p class="member-role">Undergraduate Researcher</p>
+            <p>Training data effects for chaotic dynamical system emulators.</p>
+            <div class="member-links">
+              <a href="https://www.linkedin.com/in/ashmit-prabhu-987b89309/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="mailto:prabhu56@purdue.edu">Email</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="people-section" id="Alumni">
+      <h2>Alumni</h2>
+      <ul class="alumni-list">
+        <li><strong><a href="https://scholar.google.com/citations?user=dQKZrPQAAAAJ&hl=en&oi=sra">Dibyajyoti Chakraborty</a></strong><br>PhD Student at Pennsylvania State University; now Research Engineer at NVIDIA. Deep learning and generative modeling for forecasting and data assimilation.</li>
+        <li><strong><a href="https://scholar.google.com/citations?user=TfhgkD4AAAAJ&hl=en&oi=sra">Haiwen Guan</a></strong><br>PhD Student at Pennsylvania State University; now Postdoctoral Fellow at Argonne National Laboratory. Neural emulators and super-resolution for geophysical systems.</li>
+        <li><strong>James Henry</strong><br>Postdoctoral Scholar at Pennsylvania State University; now Senior Propulsion Design Engineer at Astro Mechanica.</li>
+        <li><strong><a href="https://scholar.google.com/citations?user=RwBW8jUAAAAJ&hl=en">Xuyang Li</a></strong><br>Postdoctoral Scholar at Pennsylvania State University; now Assistant Professor at UNC Charlotte.</li>
+        <li><strong><a href="https://scholar.google.com/citations?user=Km7A7aAAAAAJ&hl=en&oi=ao">Shivam Barwey</a></strong><br>AETS Named Postdoctoral Fellow at Argonne National Laboratory; now Assistant Professor at the University of Notre Dame.</li>
+        <li><strong>Matt Poska</strong><br>PhD Student at Pennsylvania State University and Argonne National Laboratory; now Staff at Pinterest.</li>
+        <li><strong>Zachariah Malik</strong><br>Visiting researcher at Argonne National Laboratory and Pennsylvania State University; now a PhD student at CU Boulder.</li>
+        <li><strong><a href="https://scholar.google.com/citations?hl=en&user=WQiRzvsAAAAJ">Jonah Botvinick Greenhouse</a></strong><br>Visiting researcher at Argonne National Laboratory; now a PhD student at Cornell University.</li>
+        <li><strong>Vinamr Jain</strong><br>Undergraduate Intern at Pennsylvania State University; now a PhD student at Cornell University.</li>
+        <li><strong>Aaryan Bavishi</strong><br>Undergraduate Intern at Pennsylvania State University; now an Analyst at FNB Corp.</li>
+        <li><strong><a href="https://scholar.google.com/citations?user=_enSAMIAAAAJ&hl=en&oi=ao">Deepinder Jot Singh Aulakh</a></strong><br>ALCF Research Aide at Argonne National Laboratory; now Software Developer at Symmetry.</li>
+        <li><strong><a href="https://scholar.google.com/citations?user=9XcABboAAAAJ&hl=en&oi=ao">Abhinab Bhattacharjee</a></strong><br>MCS Givens Associate at Argonne National Laboratory; now a PhD student at Virginia Tech.</li>
+        <li><strong><a href="https://scholar.google.com/citations?user=v2fqDOgAAAAJ&hl=en&oi=sra">Ashish Nair</a></strong><br>ALCF Research Aide at Argonne National Laboratory; now a PhD student at the University of Notre Dame.</li>
+        <li><strong>Trent Gerew</strong><br>DOE SULI intern at Argonne National Laboratory; now a PhD student at the University of Kansas.</li>
+        <li><strong><a href="https://scholar.google.com/citations?user=EFhVWX0AAAAJ&hl=en&oi=ao">Gurpreet Singh Hora</a></strong><br>Researcher on adaptive training of deep learning surrogates; now a PhD student at Columbia University.</li>
+        <li><strong>Cyril Le Doux</strong><br>DOE SULI intern at Argonne National Laboratory; now an undergraduate student at the University of Chicago.</li>
+        <li><strong><a href="https://scholar.google.com/citations?user=rhz7ECQAAAAJ&hl=en&oi=sra">Sen Lin</a></strong><br>Givens Associate at Argonne National Laboratory; now a PhD student at the University of Houston.</li>
+        <li><strong><a href="https://scholar.google.com/citations?user=ggpPX6cAAAAJ&hl=en&oi=ao">Sahil Bhola</a></strong><br>Research Aide at Argonne National Laboratory; now a PhD student at the University of Michigan.</li>
+        <li><strong><a href="https://scholar.google.com/citations?user=Mw3YwtAAAAAJ">Alec Linot</a></strong><br>Givens Associate at Argonne National Laboratory; now a PhD student at the University of Wisconsin.</li>
+        <li><strong>Janah Richardson</strong><br>ACT-SO High School Research Program, 2020-2021.</li>
+        <li><strong><a href="https://scholar.google.com/citations?user=LusAGlUAAAAJ&hl=en">Suraj Pawar</a></strong><br>ALCF Summer Intern at Argonne National Laboratory; now a PhD student at Oklahoma State University.</li>
+        <li><strong><a href="https://scholar.google.com/citations?hl=en&user=BrN3ChAAAAAJ">Dominic Skinner</a></strong><br>NSF Mathematical Sciences Graduate Intern at Argonne National Laboratory; now a PhD student at MIT.</li>
+      </ul>
+    </section>
+
+    <section class="people-section" id="Awards">
+      <h2>ISCL Honors and Awards</h2>
+      <ul class="award-list">
+        <li><strong>Romit Maulik:</strong> Purdue University Seed for Success Acorn Award (2026), IACM John Argyris Award for Young Scientists (2026), BIT Mesra Distinguished Young Alumni Award (2026), ASME Rising Star of Mechanical Engineering (2026), Perry Scholar of Academic Excellence at Purdue University (2026), ARO Early Career Program Award (2024), R&amp;D-100 Award Finalist (2024), Argonne Impact Award (2022, 2023), Margaret Butler Postdoctoral Fellowship (2019), Oklahoma State University Outstanding Graduate Student Award.</li>
+        <li><strong>Shivam Barwey:</strong> AETS Postdoctoral Fellowship (2023).</li>
+        <li><strong>Xuyang Li:</strong> Best Short Talk award, Pennsylvania State University Postdoctoral Symposium (2024).</li>
+        <li><strong>Melissa Adrian:</strong> Lillian Gilbreth Postdoctoral Fellowship at Purdue University (2026), Best Poster Presentation Award at Purdue Indianapolis Research Symposium, ATPESC 2026 Attendee.</li>
+        <li><strong>Dibyajyoti:</strong> APS DFD Travel Award (2023), WCCM Best Paper Award Finalist (2024), UQ-MLIP Travel Award (2024), UQ-MLIP Best Poster Award (2024), CASML Best Paper and Best Poster (2024), SIAM Student Travel Award (2025), WCCM-ECCOMAS Travel Award (2026).</li>
+        <li><strong>Haiwen:</strong> UQ-MLIP Travel Award (2023), NSF Workshop on Data-driven Modeling and Prediction of Rare and Extreme Events Travel Award (2024).</li>
+        <li><strong>Hojin:</strong> Ruth Young Boucke Graduate Fellowship (2024), Robert W. Graham Endowed Graduate Fellowship (2024), SIAM Student Travel Award (2025), ATPESC 2025 Attendee, IMSI Funded Invitation to UChicago for Program on Statistical Foundations of Generative Models (2026), Travel Award for UChicago-Caltech AI for Science Conference.</li>
+        <li><strong>Kanad:</strong> IMSI Funded Invitation to UChicago for Program on Statistical Foundations of Generative Models (2026), APS-DFD Travel Grant (2026).</li>
+        <li><strong>Yelim:</strong> IMSI Funded Invitation to UChicago Unpacking AI Emulators Workshop (2026).</li>
+        <li><strong>Ashwin:</strong> Purdue University Rakosnik Scholarship, Purdue PGSG Grant, IMSI Travel Award for Statistical Foundations of Generative Modeling.</li>
+        <li><strong>Zachariah:</strong> NSF MSGI Fellowship (2023).</li>
+        <li><strong>Jonah:</strong> NSF MSGI Fellowship (2022).</li>
+        <li><strong>Dominic:</strong> NSF MSGI Fellowship (2020).</li>
+        <li><strong>Janah:</strong> ACT-SO Gold medal winner in the Computer Science category in Illinois.</li>
+      </ul>
+    </section>
+
+    <p class="people-footer-link">See more snapshots of ISCL life in the <a href="Gallery.html">gallery</a>.</p>
+  </main>
+
+  <!-- Other people may like it too! -->
+  <a style="color:#b5bec9;font-size:0.8em; float:right;" href="https://github.com/mavroudisv/plain-academic">Plain Academic</a>
+
+</body>
 </html>
