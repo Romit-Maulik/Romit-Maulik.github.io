@@ -1,0 +1,183 @@
+:root {
+  --purdue-black: #000000;
+  --purdue-black-soft: #171717;
+  --purdue-gold: #cfb991;
+  --purdue-gold-deep: #8e6f3e;
+  --purdue-gold-pale: #eee7d8;
+  --purdue-paper: #faf8f2;
+  --purdue-ink: #202020;
+  --purdue-muted: #5d5d5d;
+
+  --people-ink: var(--purdue-ink);
+  --people-muted: var(--purdue-muted);
+  --people-paper: #ffffff;
+  --people-bg: var(--purdue-paper);
+  --people-accent: var(--purdue-gold);
+  --people-navy: var(--purdue-black);
+
+  --gallery-ink: var(--purdue-ink);
+  --gallery-muted: var(--purdue-muted);
+  --gallery-paper: #ffffff;
+  --gallery-bg: var(--purdue-paper);
+  --gallery-accent: var(--purdue-gold);
+}
+
+html {
+  background: var(--purdue-paper);
+}
+
+body {
+  border-top: 4px solid var(--purdue-gold);
+  background: linear-gradient(180deg, #ffffff 0%, var(--purdue-paper) 100%);
+  color: var(--purdue-ink);
+}
+
+::selection {
+  background: var(--purdue-gold);
+  color: var(--purdue-black);
+}
+
+.navbar.navbar-inverse {
+  margin-bottom: 0;
+  border: 0;
+  border-bottom: 4px solid var(--purdue-gold);
+  border-radius: 0;
+  background: var(--purdue-black);
+}
+
+.navbar-inverse .navbar-nav > li > a {
+  color: #f7f1e5;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.navbar-inverse .navbar-nav > li > a:hover,
+.navbar-inverse .navbar-nav > li > a:focus,
+.navbar-inverse .navbar-nav > .active > a,
+.navbar-inverse .navbar-nav > .active > a:hover,
+.navbar-inverse .navbar-nav > .active > a:focus {
+  background: var(--purdue-gold);
+  color: var(--purdue-black);
+}
+
+a {
+  color: var(--purdue-gold-deep);
+}
+
+a:hover,
+a:focus {
+  color: var(--purdue-black);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--purdue-black);
+}
+
+.container > h1,
+.col-md-8 h1 {
+  padding-bottom: 12px;
+  border-bottom: 4px solid var(--purdue-gold);
+}
+
+li.paper {
+  margin-bottom: 12px;
+}
+
+li.paper::marker {
+  color: var(--purdue-gold-deep);
+}
+
+embed {
+  border: 1px solid var(--purdue-gold);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  background: #ffffff;
+}
+
+figcaption {
+  color: var(--purdue-muted);
+}
+
+.people-hero,
+.gallery-hero {
+  border-bottom: 5px solid var(--purdue-gold);
+  background-image:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.38)),
+    url("Pics/Fall_2026_Kickoff.jpeg");
+}
+
+.people-hero h1,
+.gallery-hero h1 {
+  color: var(--purdue-gold);
+}
+
+.people-hero p,
+.gallery-hero p {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.people-section h2 {
+  color: var(--purdue-black);
+}
+
+.pi-card,
+.member-card {
+  border-top: 4px solid var(--purdue-gold);
+}
+
+.pi-card__photo {
+  background: var(--purdue-gold-pale);
+}
+
+.member-avatar,
+.member-avatar--postdoc,
+.member-avatar--phd,
+.member-avatar--ms,
+.member-avatar--other {
+  background: linear-gradient(135deg, var(--purdue-black-soft), var(--purdue-gold-deep));
+}
+
+.member-avatar--photo {
+  background: var(--purdue-gold-pale);
+}
+
+.member-role {
+  color: var(--purdue-gold-deep);
+}
+
+.member-card h3,
+.pi-card h3,
+.alumni-list strong {
+  color: var(--purdue-black);
+}
+
+.member-links a {
+  color: var(--purdue-black);
+}
+
+.member-links a:hover,
+.member-links a:focus {
+  color: var(--purdue-gold-deep);
+}
+
+.alumni-list li,
+.award-list li {
+  border-left-color: var(--purdue-gold);
+}
+
+.gallery-item {
+  border-top: 4px solid var(--purdue-gold);
+}
+
+.gallery-mosaic {
+  background: var(--purdue-gold-pale);
+}
+
+@media (max-width: 767px) {
+  .navbar-inverse .navbar-nav > li > a {
+    border-bottom: 1px solid rgba(207, 185, 145, 0.22);
+  }
+}
