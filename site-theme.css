@@ -148,6 +148,20 @@ figcaption {
   color: var(--purdue-gold-deep);
 }
 
+.member-awards {
+  margin-top: 14px !important;
+  padding: 10px 12px;
+  border-left: 3px solid var(--purdue-gold);
+  background: var(--purdue-gold-pale);
+  color: var(--purdue-muted) !important;
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+}
+
+.member-awards strong {
+  color: var(--purdue-black);
+}
+
 .member-card h3,
 .pi-card h3,
 .alumni-list strong {
