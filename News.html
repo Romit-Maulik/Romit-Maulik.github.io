@@ -1,365 +1,226 @@
-<!DOCTYPE html>
+<!doctype html>
 <!--
     Plain-Academic by Vasilios Mavroudis
     Released under the  Simplified BSD License/FreeBSD (2-clause) License.
     https://github.com/mavroudisv/plain-academic
 -->
-
 <html lang="en">
 <head>
-  <title>Romit Maulik</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
-  <link href='https://fonts.googleapis.com/css?family=Oswald:700' rel='stylesheet' type='text/css'>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-  <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
-  <link rel="stylesheet" href="site-theme.css">
+  <meta name="theme-color" content="#151711">
+  <title>Lab notes | ISCL at Purdue</title>
+  <link rel="stylesheet" href="site-theme.css?v=972ad94ea2">
+  <link rel="stylesheet" href="assets/interior.css?v=11aedf4872">
+  <link rel="icon" href="assets/home/mark.svg" type="image/svg+xml">
 </head>
-<body>
-
-<!-- Navigation -->
-    <nav class="navbar navbar-inverse">
-      <div class="container">
-        <ul class="nav navbar-nav">
-              <li><a href="index.html">Home</a></li>
-              <li><a href="Members.html">Team members</a></li>
-              <!-- <li><a href="publications.html">Publications</a></li>
-              <li><a href="talks.html">Talks</a></li> -->
-              <li><a href="News.html">News</a></li>
-              <li><a href="Posters.html">Posters</a></li>
-              <li><a href="Gallery.html">Gallery</a></li>
-        </ul>
-      </div>
+<body class="interior">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="brand" href="index.html" aria-label="ISCL home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>ISCL</a>
+    <img class="affiliation" src="assets/home/purdue-mechanical-engineering.png" alt="Purdue University Mechanical Engineering" width="120" height="100">
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="Members.html">Team members</a><a href="News.html" aria-current="page">News</a><a href="Posters.html">Posters</a><a href="Gallery.html">Gallery</a>
     </nav>
-    
-
-  
-  <!-- Page Content -->
-    <div class="container">
-
-        <div class="row">
-
-            <!-- Entries Column -->
-            <!-- <div class="col-md-offset-0" class="col-md-6" style="font-family: 'Calibri', sans-serif; font-size: 20px;"> -->
-            <div class="col-md-8" style="height: 100vh; font-size: 18px;">
-                                
-                <div style="height: 100vh"; align="justify">    
-                <h1 id="News">Recent events</h1>  
-
-                <ul>
-
-                
-                <li class="paper">Our article on a lightweight 3D deep learning emulator for the atmosphere (LUCIE-3D) was published in Geoscientific Model Development! Congratulations to Haiwen Guan (now postdoc at Argonne National Laboratory) for leading this work! Read more <a href="https://arxiv.org/abs/2509.02061">here</a>. </li>
-
-                <li class="paper">Romit presented work related to the learning of chaotic dynamical systems using deep learning without the use of backpropagation through time at USNCTAM, Pasadena, 2026. This was an invited keynote (thank you to Professor Souvik Chakraborty for the invitation).</li>
-
-                <li class="paper">Hojin Kim's masterclass article on differentiable physics based turbulence modeling for three-dimensional wall-bounded flows is accepted to Computers and Fluids. Learn more <a href="https://arxiv.org/pdf/2307.13533">here</a>. Congrats Hojin!</li>
-
-                <li class="paper">The first two students of ISCL defend with PhD degrees in Informatics from Penn State! Dibyajyoti Chakraborty and Haiwen Guan have made seminal contributions to scientific machine learning in their time with us and will be flying the ISCL Flag high in their future journeys. Thank you for the honor of being your advisor!</li>
-
-                <li class="paper">A new preprint led by Hojin Kim and Dibyajyoti Chakraborty explores how a conditional multidiffusion model can recover near-wall boundary layer flow-fields for hypersonic turbulent Couette flow. This is in collaboration with Profs. Scalo and Toki at Purdue University. Read our preprint <a href="https://arxiv.org/abs/2606.15023">here</a>.</li>
-
-                <li class="paper">Pleased to announce a new project supported by Eli Lilly Company and the Purdue University Research Alliance Center. In this effort, we will be developing agentic workflows for automating scientific machine learning for biofluids applications in collaboration with Purdue Professors Arezoo Ardekani, Ilias Bilionis, and Hector Gomez.</li>
-
-                <li class="paper">Announcing a new preprint led by Ashwin Suriyanarayanan on a novel approach to deep learning for turbulence closures using data assimilation for training data generation. An Arxiv preprint is <a href="https://arxiv.org/abs/2604.23874">here</a>.</li>  
-
-                <li class="paper">Melissa Adrian wins an outstanding poster presentation award at the Purdue University Indianapolis Research Symposium - congrats!</li>
-
-                <li class="paper">We welcome Dr. Sen Wang from the University of Notre Dame as a new postdoctoral scholar at ISCL. Sen previously worked on experimental and computational marine fog microphysics and will lead research into diffusion modeling for urban digital twins. Welcome! </li>
-
-                <li class="paper">A manuscript led by former postdoc (and now faculty at UNC Charlotte) Dr. Xuyang Li is accepted to Neural Networks! This work studies how linear stability analysis may be used to determine safe behavior of a pretrained agent during deep reinforcement learning. Read more in the preprint <a href="https://arxiv.org/abs/2502.15512">here</a>. </li>    
-
-                <li class="paper">Pleased to announce a new project supported by the Office of Naval Research for the multifidelity data assimilation of high-speed/hypersonic wall bounded flows. We will be using high fidelity simulation and experimental data to improve subgrid and wall models for large eddy simulations.</li>
-
-                <li class="paper">Introducing a new preprint led by Dibyajyoti Chakraborty and Hojin Kim on adaptive placement of sensor locations for diffusion posterior sampling. We devise strategies to optimal place sensors such that diffusion-based surrogates of multiscale systems are provided improved information for data assimilation. Preprint is available <a href="https://arxiv.org/abs/2603.12635">here</a>.</li>
-
-                <li class="paper">Our paper on using an improved spectral loss function for improved forecasting of turbulent flows is accepted in the Journal of Computational Physics! Congratulations to Dibyajyoti Chakraborty who led this work in collaboration with Arvind Mohan at Los Alamos National Laboratory. A preprint can be found <a href="https://arxiv.org/abs/2502.00472">here.</a> </li>
-
-                <li class="paper">Announcing a new preprint from our group, led by Haiwen Guan and collaborative with Prof. Ashesh Chattopadhyay at UC Santa Cruz, on deterministic and probabilistic downscaling of coarse-grained AI Climate emulators. In this <a href="https://arxiv.org/abs/2602.13416">work</a>, we show that diffusion-based (probabilistic) downscaling models lead to improved recovery of fine-scaled spatial structures and temporal trends.
-
-                <li class="paper">Please to announce a couple of new projects funded by DARPA (for agentic control of diffusion models) and DOE NEUP (for Graph Neural Network surrogates for data assimilation in nuclear reactors, in collaboration with TAMU and Idaho National Laboratory).</li>
-
-                <li class="paper">Pleased to announce a new preprint from ISCL related to the discovery of time-lagged causal graphs for dynamical systems using differentiable programming. Read more about this work led by ISCL Postdoc Sourajit Das <a href="https://arxiv.org/abs/2602.02830">here</a>.</li>
-
-                <li class="paper">Excited to welcome Dr. Yang Xu, from the University of Colorado Boulder as a new postdoctoral fellow in ISCL. Welcome! We also bid a fond farewell to ISCL postdoc Dr. James Henry who has accepted a position as Senior Propulsion Design Engineer at Astro Mechanica. Congrats James!</li>
-
-                <li class="paper">Delighted to present an invited seminar at The University of Notre Dame in the <a href="https://environmentalchange.nd.edu/news-events/events/2026/02/03/efd-seminar-series-deep-learning-diffusion-modeling-as-a-foundation-for-geophysical-digital-twins/">Environmental Fluid Dynamics Seminar Series</a>. Thank you to Professor Joe Fernando for the invitation!</li>
-
-                <li class="paper">We welcome two new members to our group in January 2026. Dr. Melissa Adrian joins us through the prestigious Lillian Gilbreth Postdoctoral Fellowship and Kanad Sen joins us as a PhD student in the School of Mechanical Engineering. Welcome!</li>
-
-                <li class="paper">Our paper on diffusion models for data and model fusion for atmospheric super-resolution is now accepted in IOP Machine Learning: Earth! A preprint can be found <a href="https://arxiv.org/abs/2506.22780">here.</a> This is the one of the first demonstrations of using diffusion models to assimilate real-world data for generating reanalysis data.</li>
-
-                <li class="paper">A new preprint from our group based on work led by former postdoc Dr. Xuyang Li (now faculty at UNC Charlotte) and in collaboration with Prof. John Harlim at Penn State. In this <a href="https://arxiv.org/abs/2511.06609">preprint</a>, we show that a novel hybrid formulation of the neural ordinary differential equation leveraging both weak and strong form discretizations leads to superior performance for short term accuracy and long-term statistical recovery.
-
-                <li class="paper">Pleased to announce a new preprint from the group based on work done by Hojin Kim. In this study, we revisit the classical discrete empirical interpolation algorithm and learn that it may be very useful for interpretable deployments of neural differential equations. Learn more <a href="https://arxiv.org/abs/2510.21852">here</a>. Update - this paper has been accepted to the AAAI Workshop on XAI, 2026 at Singapore!</li>
-
-                <li class="paper">Haiwen Guan's paper on efficient AI emulators for climate is accepted to JAMES! Learn more <a href="https://arxiv.org/abs/2405.16297">here</a>.</li>
-
-                <li class="paper">Two new preprints led by Dibyajyoti Chakraborty and Haiwen Guan. In the former, we propose a state-of-the-art <a href="https://arxiv.org/abs/2509.09052">mixture of experts based AI-weather model</a>. In the latter, we propose a <a href="https://arxiv.org/abs/2509.02061">three-dimensional neural operator based emulator of the atmosphere</a> that is able to recover the planetary climatology, variability, and extremes. </li>
-
-                <li class="paper">Romit presents a talk at the <a href="https://events.manchester.ac.uk/event/event:gib-mel5z9j9-suf0tf">Workshop on Surrogates and Dimension Reduction in Scientific Machine Learning</a> at the University of Manchester. Thank you to Prof. Anirbit Mukherjee for the invitation. </li>
-
-
-                <li class="paper">Romit will be presenting invited talks at three upcoming events covering a range of recent studies from ISCL. First, we will be at the Brin Mathematics Research Center for presenting lectures at the <a href="https://brinmrc.umd.edu/programs/schools/summer25/summer25-school-ml.html">Summer School on Scientific Machine Learning</a> (thank you Prof. Deep Ray!). Next, we will present at the JHU-IITD Joint Seminar Series on Scientific Machine Learning (thank you Prof. Souvik Chakraborty and Prof. Somdatta Goswami) and lastly we will also showcase our work at Texas A \& M University, Kingsville VISTA Lab seminar series (Thank you Prof. Arturo Rodriguez and Prof. Vinod Kumar).</li>
-
-                <li class="paper">Pleased to announce a new preprint from our group, led by Dibyajyoti Chakraborty, on the use of generative modeling for zero-shot multimodal data assimilation for recovering the state of the state of the atmosphere from sparse data. By doing score-matching during inference, rapid state reconstructions are possible in seconds given observations from varying modalities. We are able to recover ERA5 reanalysis using partial observations of the same as well as sparse and unstructured observations from the IGRA radiosonde dataset. Read more on the <a href="https://arxiv.org/pdf/2506.22780">Arxiv</a>.</li>
-
-
-                <li class="paper">Announcing a new preprint titled "FIGNN: Feature-Specific Interpretability for Graph Neural Network Surrogate Models" where we extend previous work on interpretable subgraph extraction to feature-specific adaptivity. Our graph neural network models not only make predictions but also identify feature-specific spatially coherent subgraphs where a-posteriori errors are high. A preprint is available on the <a href="https://arxiv.org/abs/2506.11398">Arxiv</a>.</li>
-
-                <li class="paper">We are pleased to announce a new award providing 32000 A100 GPU hours and 20000 CPU node hours on Perlmutter through the NERSC AI4Science program!</li>
-
-                <li class="paper">Congratulations to Dr. Xuyang Li for getting accepted to the DL4Science Workshop at Lawrence Berkeley National Laboratory. Congratulations also to Hojin Kim for getting accepted to ATPESC 2025 for scaling our differentiable physics codes!</li>
-
-                <li class="paper">Romit presents an invited talk at the IUTAM Workshop on Machine Learning for Diverse Fluid Mechanics at Okinawa. Thank you Prof. Koji Fukagata for the invitation! He also presents an invited talk at Seoul National University related to AI for Weather and Climate modeling (thank you Prof. Youngjoon Hong!) and a seminar related to differentiable physics at Inha University (thank you Prof. Sangseung Lee!).</li>
-
-                <li class="paper">Congratulations to Dr. Xuyang Li for securing a Tenure-Track faculty position at UNC Charlotte! Also, congratulations to Dibyajyoti for an internship at Nvidia!</li>
-
-                <li class="paper">Romit presents a Keynote talk at NCAR ISS 2025 related to DeepHyper! Learn more <a href="https://sea.ucar.edu/iss/2025-program/#__tabbed_1_2">here</a>.</li>
-
-
-                <li class="paper">Two new publications by ISCL! Zach Malik leads a paper on data assimilation for chaotic systems (in CMAME) and Ashish Nair/Shivam Barwey lead a paper on the analysis of neural ordinary differential equations embedded in the latent space of autoencoders (in Physica D). Congratulations!
-
-                <li class="paper">Announcing a new preprint on interpretable reinforcement learning led by Xuyang Li. We identify a latent space for actions of an RL agent for linear stability analyses. Read more <a href="https://arxiv.org/abs/2502.15512">here</a>.</li>
-
-                <li class="paper">Announcing a new preprint on improved machine learning based predictions for chaotic dynamical systems led by Dibyajyoti Chakraborty. We simply use a novel loss formulation that can convert any ordinary neural architecture to one that can make improved predictions for chaotic multiscale systems such as turbulent flows. Read more <a href="https://arxiv.org/abs/2502.00472">here</a>. This work was in collaboration with Arvind Mohan at Los Alamos National Laboratory.</li>
-
-                <li class="paper">Pleased to announce a new paper with Varun Shankar, Dibyajyoti Chakraborty, and Venkat Vishwanathan in Physical Review Fluids. We demonstrate how differentiable programming leads to improved closures for the large eddy simulation of turbulence. Read more <a href="https://arxiv.org/pdf/2307.03683">here</a>.</li>  
-                    
-                <li class="paper">Romit represented ISCL at the <a href="https://meetings.ams.org/math/jmm2025/meetingapp.cgi/Session/11426">AMS Joint Mathematics Meeting Session and Panel on Scientific Machine Learning</a> organized by DOE ASCR and PNNL. Thank you to Panos Stinis and Steve Lee for the invitation! </li>
-
-                <li class="paper">Congratulations to Dibyajyoti and Hojin for winning the SIAM Conference on CSE Student Travel Awards!</li>
-
-                <li class="paper">Pleased to announce a new paper with Andrew Gillette and Tyler Chang published in the Journal of Computational Physics. We construct scientific machine learning models in the latent space of autoencoders which provide error bounds (in that space). Read more <a href="https://arxiv.org/abs/2404.03586">here</a></li>
-
-
-                    <li class="paper">Congrats to Haiwen Guan for a <a href="https://www.ecmwf.int/en/about/media-centre/aifs-blog/2024/year-ml-weather-forecasting">big shout-out</a> from ECMWF's Matthew Chantry! His project LUCIE continues to push predictive data science for the Earth System with an emphasis on compute and data requirements.</li>
-
-                <li class="paper">Dibyajyoti was awarded both the <a href="https://casml.cc/best-papers-and-posters-awards/">best paper and the best poster</a> at CASML IISC! Congrats DJ!</li>
-
-                <li class="paper">Our postdoc Dr. Xuyang Li won the best short-talk at the Penn State postdoctoral symposium! Congrats Xuyang!</li>
-
-                <li class="paper">ISCL is awarded a new AIST ESDT project by NASA! We will develop AI surrogate-based data assimilation algorithms for NASA GEOS in collaboration with NASA Goddard, the University of Chicago, and Argonne National Laboratory. Read more about our project <a href="https://nspires.nasaprs.com/external/viewrepositorydocument/cmdocumentid=1039227/solicitationId=%7B7536E5AD-F7A9-58AC-A400-6C4BAC392A2E%7D/viewSolicitationDocument=1/AIST23%20Web%20posting.pdf">here</a>. </li>
-
-
-                   <li class="paper">Our work on developing models for the surface height and velocities of the Gulf of Mexico using neural ordinary differential equations is accepted to CASML at IISC Bangalore. This work has been led by Dibyajyoti and is also accepted as spotlight (<5%)! Learn more <a href="https://arxiv.org/abs/2410.05572">here</a>.</li>
-
-                    <li class="paper">Pleased to announce a new project with Prof. David Radice in the Department of Physics at Penn State supported by the Kaufman Foundation. We will study Black Hole tomography with machine learning-based inversion algorithms. Learn more here: <a href="https://kaufman.pittsburghfoundation.org/RadiceMaulik">here</a>.</li>
-
-
-                    <li class="paper">Our paper on Top-K based a-posteriori error indicators for GNNs is published in CMAME! Congratulations to Shivam Barwey and Hojin Kim for leading this effort! Read our preprint <a href="https://arxiv.org/abs/2311.07548">here</a>.</li>
-
-                    <li class="paper">Excited to present an invited talk at WPI's Param-Intelligence Seminar Series for scientific machine learning! Thank you Prof. Ameya Jagtap for the invitation! A recording is available <a href="https://www.youtube.com/watch?v=am6a0wSmEGg">here</a>.</li>
-
-                    <li class="paper">Our paper on multipoint penalty optimization for training neural ODEs for chaotic systems is published in CMAME! Congratulations DJ for leading this effort! Read our preprint <a href="https://arxiv.org/abs/2407.00568">here</a>.</li>
-
-                    <li class="paper">ISCL is pleased to announce two new projects! The Army Research Office has awarded us a prestigious Early Career Program Award (ECP) for studying connections between data assimilation, differentiable physics, and closure modeling. The Office of Atmospheric Sciences Research at the Department of Energy has also supported a collaboration with Prof. Matt Kumjian at Penn State Meteorology to use modal decomposition techniques for pattern analysis of aerosol and cloud interactions over Texas. Congratulations to all team members!</li> 
-
-                    <li class="paper">DJ, Haiwen, and Zach present posters at UQ-MLIP with DJ winning the best student poster award! Congratulations to all of them for representing ISCL so brilliantly. Romit also presents a talk on GNNs for SciML with work led by Shivam and Hojin. </li>
-
-                    <li class="paper">Announcing a new preprint for non-Gaussian data assimilation of nonlinear observations led by Zachariah Malik at UC Boulder. A transformation of variables to a latent space enables more accurate application of conditional-Gaussian based Kalman filtering. Read our preprint <a href="https://arxiv.org/abs/2409.14300">here</a>.</li>
-
-                    <li class="paper">New preprint related to the use of distributed graph neural networks for spectral super-resolution led by Shivam! Applied for subgrid scale reconstruction of the Taylor-Green Vortex case at high Reynolds numbers. Read more <a href="https://arxiv.org/pdf/2409.07769">here</a>.</li>
-
-                    <li class="paper">New paper with Professor Valerio Iungo at UT Dallas related to the development and use of data-driven algorithms for the modeling and analysis of wind-turbine data is accepted in Applied Energy! </li>
-
-                    <li class="paper">New preprint on using higher-order quantum reservoir computing for learning dynamical systems is on the Arxiv <a href="https://arxiv.org/pdf/2407.21602">(link to paper)</a>. This work was led by Vinamr Jain, an undergraduate intern in our group from IIT-Delhi. </li>
-
-                    <li class="paper">Our new paper on using ensemble data assimilation to improve the Spalart Allmaras RANS turbulence model is published in Physical Review Fluids. This excellent piece of work was led by Deepinder (as Research Aide at Argonne National Laboratory). </li>
-
-                    <li class="paper">Pleased to announce a new collaborative project with the EVS division of Argonne National Laboratory for Foundation Models in Surface Hyrdology. This will be collaborative with Jeremy Feinstein, Ross Alexander, Hong Zhang, and Rao Kotamarthi.</li>
-
-                    <li class="paper">Zachariah Malik (UC Boulder) and I have been working on data assimilation for systems with non-Gaussian noise and have a new preprint that demonstrates how some classical methods prove to be quite competitive even against state-of-the-art deep learning based techniques. Our new preprint is now available on the Arxiv.</li>
-
-                    <li class="paper">Our paper on learning chaotic dynamical systems using a novel neural ordinary differential equations is now on the Arxiv <a href="https://arxiv.org/pdf/2407.00568">(link to paper)</a>. This work was led by Dibyajyoti Chakraborty and in collaboration with Kevin Chung at Lawrence Livermore National Laboratory. </li>
-
-                    <li class="paper">A new preprint on using the Spherical Fourier Neural Operator to build climate emulators with quantified uncertainty is out <a href="https://arxiv.org/abs/2405.16297">(link to paper)</a>. This work was led by Haiwen Guan and is in collaboration with Dr. Troy Arcomano (Argonne National Laboratory) and Prof. Ashesh Chattopadhyay (UC Santa Cruz). Update: This work has now been accepted at the ICML workshop on Machine Learning for Earth System Modeling (2024)!</li>
-
-                    <li class="paper">Our paper on multifidelity PINNs is published in CMAME! See a preprint of this paper <a href="https://arxiv.org/pdf/2401.08667">here</a>. Thank you to Dr. Sunwoong Yang and ISCL member Hojin Kim for their work on this collaboration.</li>
-
-                    <li class="paper">Congratulations to Dibyajyoti Chakraborty and Haiwen Guan for securing visiting researcher positions at Los Alamos National Laboratory and Argonne National Laboratory! They will work on collaborations between ISCL and these institutions for neural differential equations and climate model emulation research respectively.</li>
-
-                    <li class="paper">A collaboration with Prof. Aditya Grover (UCLA) and (Rao Kotamarthi) Argonne National Laboratory leads to a best paper at the ICLR 2024 Climate Change for AI workshop! See a preprint of this paper <a href="https://arxiv.org/abs/2312.03876">here</a>. We introduce a novel vision transformer based emulator for the atmosphere.</li>
-
-                    <li class="paper">A new paper published in collaboration with Gianmarco Mengaldo (NUS), Oliver Schmidt (UCSD), Marcin Rogowski, Matteo Parsani, and Lisandro Dalcin (KAUST) is published in Computer Physics Communications. Read our preprint <a href="https://arxiv.org/abs/2309.11808">here</a>.</li>
-
-                    <li class="paper">Our paper on the use of the Quantum Approximate Optimization Algorithm to build reduced-order models of fluid flows is published in the Journal of Computational Physics! This work was done in collaboration with Argonne National Laboratory and the University of Glasgow. Read more <a href="https://arxiv.org/abs/2306.08087">here</a>.</li>
-
-                    <li class="paper">Shivam Barwey presents work on GNN-based methods for SciML at PASC in Zurich.</li>
-
-                    <li class="paper">Romit presents a guest lecture at Texas A&M's NUEN 689 course ("Deep Learning for Engineering Applications"). Thank you to Professor Yang Liu for the invitation!</li>
-
-                    <li class="paper">Romit presents invited talks related to work on scientific machine learning at the HKUST Mechanical Engineering Seminar Series and the UNRAVEL project in Netherlands (thank you to Prof. Lin Fu and Benjamin Sanderse for the invitation!)</li>
-
-                    <li class="paper">Romit presents invited talks at the <a href="https://www.fdrc.psu.edu/seminars.html#Romit%20Maulik">Fluid Dynamics Research Consortium</a> at Penn State University as well as the <a href="https://www-math.umd.edu/research/seminars/numerical-analysis-seminar.html#view-abstract-21">Numerical Analysis Seminar Series</a> at the University of Maryland. Thank you to Professor Grauer and Ray for the invitation!</li>
-
-                    <li class="paper">Two papers accepted as posters at the ICLR 2024 AI4DiffEqtnsInSci workshop! The first introduces a scalable vision transformer model for weather forecasting (Stormer) and the second studies the preservation of time-scales in the latent space of autoencoder reduced-order models. Official links to be posted shortly.</li>
-
-                    <li class="paper">A new perspective piece of machine learning for wind energy is published in Theoretical and Applied Mechanics Letters. This work, titled "A Call for Enhanced Data-Driven Insights into Wind Energy Flow Physics", is collaborative with Professor Iungo and Coleman Moss at the University of Texas at Dallas.</li>
-
-                    <li class="paper">New preprint out on a state-of-the-art transformer based model for weather forecasting! This work was collaborative with UCLA (Professor Aditya Grover). Read more <a href="https://tung-nd.github.io/stormer/">here</a>.</li>
-
-                    <li class="paper">New preprint out on how we can construct graph neural networks for surrogate modeling with a-posteriori error tagging - a novel technique that improves the explainability of surrogate models! This work was led by Shivam Barwey. Read more <a href="https://arxiv.org/abs/2311.07548">here</a>.</li>
-
-                    <li class="paper">Romit presents a talk on anomaly detection at the Brij Disa Center for Data Science and AI at IIM Ahmedabad. Thank you Anindya Chakrabarti and Debjit Ghatak for the invitation!</li>
-
-                    <li class="paper">Romit has been awarded an "Impact Argonne Award" for "For developing an AI model for climate and creating an innovated data assimilation methodology" by Argonne National Laboratory.</li>
-
-                    <li class="paper">Our paper on interpretable latent subgraph extraction for graph neural networks is published in the Journal of Computational Physics! This work was led by Dr. Shivam Barwey at Argonne National Laboratory. Read more <a href="https://arxiv.org/abs/2302.06186">here</a>.</li>
-
-                    <li class="paper">Our paper on using Bayesian online changepoint detection to detect anomalies in complex dynamical systems is published in Chaos! This work was led by Sen Lin (at the University of Houston) in collaboration with Gianmarco Mengaldo at the National University of Singapore. Read more <a href="https://arxiv.org/abs/2305.10423">here</a>.  </li>
-
-                    <li class="paper">Our paper on using projection pursuit optimal transport for learning stochastic dynamical systems is published in Chaos! This work was led by Jonah Botvinick-Greenhouse in collaboration with Yunan Yang at Cornell. Read more <a href="https://arxiv.org/abs/2304.09663">here</a>.  </li>
-
-                    <li class="paper">ISCL is funded by the U.S. Department of Energy for developing novel scientific machine learning algorithms for Tokamak Disruption mitigation. More information here <a href="https://science.osti.gov/-/media/funding/pdf/Awards-Lists/2905-FES-AIML-Awards-List.pdf">here</a>.</li>
-
-                    <li class="paper">Neelappagouda (Neel) and Dibyajyoti (DJ) are the newest graduate students at ISCL-Penn State. They will be working on scalable unstructured scientific machine learning for dynamical systems. Welcome!</li>
-
-                    <li class="paper">Romit visited George Mason University to provide a seminar on the 27th of October (related to Graph Neural Networks and SciML). Thank you Sean Carney and Harbir Antil for the kind invitation!</li>
-
-                    <li class="paper">Romit provides an invited talk at the TU Delft Aerospace Seminar series. Many thanks to Anh Khoa Doan and Richard Dwight for the hospitality!</li>
-
-                    <li class="paper">Romit visis the <a href="https://www.cwi.nl/nl/events/cwi-research-semester-programs/autumn-school-scientific-machine-learning-semester-programme/">CWI Autumn School on Scientific Machine Learning</a> in Amsterdam and provides an invited talk on Differentiable turbulence modeling. A big thank you to Benjamin Sanderse for the invitation!</li>
-
-                    <li class="paper">Varun Shankar defends his thesis at Carnegie Mellon! ISCL is grateful to have him and Dr. Vishwanathan as a collaborator.</li>
-
-                    <li class="paper">Romit is appointed Editor of the Elsevier journal, Results in Engineering. We welcome manuscripts from studies related to scientific machine learning for fluid dynamical systems.</li>
-
-                    <li class="paper">New preprint out for differentiable turbulence modeling for complex unstructured geometries with multiscale graph neural networks with Varun Shankar and Venkat Vishwanathan! See <a href="https://arxiv.org/abs/2307.13533">here</a> for more details.</li>
-
-                    <li class="paper">Romit and Shivam present work related to PythonFOAM and interpretable unstructured scientific machine learning at USNCCM 2023, in Albuquerque, New Mexico. </li>
-
-                    <li class="paper">Our paper on using neural architecture search ensembles for dynamical systems forecasting and flow reconstruction is published in Physica D. Read more <a href="https://arxiv.org/abs/2302.09748">here</a>.  </li>
-                    
-                    <li class="paper">New preprint out for differentiable turbulence modeling with Varun Shankar and Venkat Vishwanathan! See <a href="https://arxiv.org/abs/2307.03683">here</a> for more details.</li>
-
-                    <li class="paper">Romit officially starts his faculty position at Penn State University and transitions to a joint appointment at Argonne National Laboratory. </li>
-
-                    <li class="paper">Shivam presented an invited talk on scaling graph neural networks for PDE surrogates at <a href="https://pasc23.pasc-conference.org/presentation/?id=msa223&sess=sess162">PASC 2023, Zurich</a>.</li>
-
-                    <li class="paper">Matt Poska (co-advised with Dr. Sharon Huang) wins the U.S. DOE SCGSR award for explainable scientific machine learning! Matt will spend the Fall semester working at Argonne National Laboratory to develop a novel multiresolution analysis enhanced dynamical systems forecasting architecture.</li>
-
-                    <li class="paper">New preprint out on the deployment of reduced-order models on quantum computers. We show how a reformulation of DMD can be used to execute simulations of nonlinear dynamical systems on near-term quantum computing devices such as annealers. Read more about this work with Katherine Asztalos (Argonne National Laboratory) and Rene Steijl (University of Glasgow) <a href="https://arxiv.org/abs/2306.08087">here</a>.</li>
-
-                    <li class="paper">Romit visited the <a href="https://www.birs.ca/events/2023/5-day-workshops/23w5129">BIRS SciML workshop</a> from June 18-23, 2023 and presented a cross-section of the group's activities in beautiful Banff Canada.</li>
-
-                    <li class="paper">Shivam presented results from his exciting work on <a href="https://m2p2023.cimne.com/event/contribution/1702286f-929c-11ed-b949-000c29ddfc0c">scalable multiscale GNNs for interpretable surrogate modeling</a> at the M2P conference in Taormina, Italy.</li>
-
-                    <li class="paper">Romit visited the topical workshop on <a href="https://icerm.brown.edu/topical_workshops/tw-23-msml/">Mathematical and Scientific Machine Learning</a> at ICERM (Brown University) for an invited talk on neural architecture search for scientific machine learning from June 4-9, 2023. Thank you ICERM for the invitation!</li>
-
-                    <li class="paper">Romit visited the National University of Singapore for the <a href="https://ims.nus.edu.sg/events/international-workshop-on-reduced-order-methods/">International Workshop on Reduced Order Methods</a> from May 21-25, 2023. Thank you to the organizers (and particularly Gianmarco Mengaldo) for the kind invitation!</li>
-
-                    <li class="paper">Our work on multifidelity reinforcement learning for airfoil shape optimization has been published in the Journal of Computational Physics. Congrats to our summer interns Sahil Bhola and Suraj Pawar! Read more <a href="https://arxiv.org/abs/2202.11170">here</a>.</li>
-
-                    <li class="paper">Our workshop <a href="https://openreview.net/forum?id=3Y6XRCIUT5">paper</a> on the practical implications of invariant-preserving geometric deep learning for computational fluid dynamics is published in the ICLR Physics4ML workshop. Congratulations to Varun Shankar and Shivam Barwey!</li>
-
-                    <li class="paper">Romit visited the Department of Mathematics at University of Wisconsin, Madison on Friday, April 14. Thank you Nan Chen for the invitation!</li>
-
-                    <li class="paper">Romit visited the <a href="https://sites.google.com/view/usacmdatabenchmarks/home?authuser=0">USACM Workshop on Establishing Benchmarks for Data-Driven Modeling of Physical Systems</a>.</li>
-
-                    <li class="paper">Romit gave a <a href="https://ceat.okstate.edu/mae/research/gsc/symposium/2023_grs-plenary-flyer.pdf">plenary talk</a> about his experiences in interdisciplinary research at the Oklahoma State University, <a href="https://ceat.okstate.edu/mae/research/gsc/symposium/">Mechanical and Aerospace Engineering Graduate Research Symposium</a> on March 24, 2023.</li>
-
-                    <li class="paper">Romit presented work related to learning stable dynamical systems from data at SIAM-CSE 2023, Amsterdam (Feb 26 - Mar 3).</li>
-
-                    <li class="paper">Romit presented at the <a href="https://sites.google.com/site/boyuaneecs/efficient-ai-seminar-talk">Rutgers Efficient AI Seminar Series</a> on the 23rd of February on his work at the intersection of high-performance computing and scientific machine learning.</li>
-
-                    <li class="paper"><a href="http://decode.mit.edu//">Dr. Faez Ahmed</a> from MIT visited us at Argonne on the 14th of February for discussing research in generative machine learning for mechanical design.</li>
-
-                    <li class="paper">Shivam presented a talk to the ALCF Datascience team on a novel interpretable and multiscale graph neural network architecture on Feb 9, 2023.</li>
-
-                    <li class="paper">Our minisymposium proposal titled "MS 423 - Recent Advances in Data-Intensive Physics-Informed Machine Learning for Accelerating Computational Science", jointly chaired by Qi Tang, Joshua Burby, and Romit Maulik, was accepted by USNCCM 2023 at Albuquerque New Mexico. Please consider submitting an abstract <a href="https://17.usnccm.org/ab_sub">here</a>. The deadline for submission is January 30.</li>
-
-                    <li class="paper"><a href="http://sites.nd.edu/jianxun-wang/">Dr. Jianxun Wang</a> from Notre Dame visited us at Argonne on the 26th of January for discussing research in Physics-informed machine learning.</li>
-
-                    <li class="paper"> Our paper on using differentiable physics closure models for Burgers turbulence is accepted in Machine Learning Science and Technology. This work was led by Varun Shankar, a PhD candidate at Carnegie Mellon University. Read more <a href="https://arxiv.org/abs/2209.11614">here</a> .</li>
-
-
-                    <li class="paper"> Alec's paper on building stable neural ordinary differential equations for chaotic dynamical systems is accepted in the Journal of Computational Physics! Congratulations to Alec and our co-authors. An arxiv preprint is available <a href="https://arxiv.org/abs/2203.15706">here</a>.
-                    </li>
-
-                    <li class="paper"> Our work on deep-learning based surrogate modeling for internal combustion engine simulations is awarded the best paper in ASME Internal Combustion Engine Fall Conference, 2021. This was work in collaboration with Sudeepta Mondal, Gina Magnotti, Bethany Lusch, and Roberto Torelli.
-                    </li>
-
-                    <li class="paper">Our large multi-institute collaborative project for Community Research on Climate and Urban Science <a href="https://www.anl.gov/crocus">(CROCUS)</a> has been accepted! We will be working on developing novel parameterizations and surrogates for assessing the impact of tree canopies on street level simulations in collaboration with Drs. Kotamarthi, Fytanidis, and Fernando.</li>
-
-                    <li class="paper">Romit visited the SIAM Convening on Climate Science, Sustainability, and Clean Energy (DMS 2227218), Tysons Corner, Virginia, October 10-12, 2022. More details <a href="https://www.siam.org/publications/reports/siam-convening-on-climate-science-sustainability-and-clean-energy">here</a>.</li>
-
-                    <li class="paper">Romit provided an invited talk at SIAM Mathematics of Data Science in San Diego on the 28th of September titled: "Stabilized Neural Ordinary Differential Equations for Learning Chaotic Dynamical Systems". See details <a href="https://meetings.siam.org/sess/dsp_talk.cfm?p=122863">here</a>.</li>
-
-                    <li class="paper">Romit visited the Department of Mathematics at the University of Pittsburgh on the 20th of September for a Computational Mathematics Seminar.</li>
-
-
-                    <li class="paper">Dr. Shivam Barwey started as a postdoc in our group. Read more about his research <a href="https://scholar.google.com/citations?user=Km7A7aAAAAAJ&hl=en&oi=ao">here</a>. Shivam will be working on graph-based scientific machine learning methods for surrogate modeling. </li>
-
-                    <li class="paper">Romit provided an invited talk on ensemble-based uncertainty quantification for machine learning and was an early-career panelist at USACM UQ-MLIP. See slides <a href="https://drive.google.com/file/d/1NAngNW2-C77W_5RsnJu9jLb9d2_WieFT/view">here</a>.
-                    </li>
-
-                    <li class="paper">Romit provided a lecture on machine learning for dynamical systems at ATPESC 2022. See his talk slides <a href="https://anl.app.box.com/s/hvrk3t8qpg2u218ynggjn87jw1864h12">here</a>.
-                    </li>
-
-                    <li class="paper">Romit provided an invited talk for surrogate modeling with neural ODEs at Virginia Tech for the <a href="https://intranet.math.vt.edu/VT-ARIA_Workshop/index.html">ARIA conference</a>.
-                    </li>
-
-                    <li class="paper">Our <a href="https://www.anl.gov/mcs/article/study-of-wind-turbine-wakes-featured-on-cover-of-journal-of-renewable-and-sustainable-energy">joint work</a> with the University of Texas at Dallas and the University of Utah for data analysis of wind-turbine wakes is 'Scilighted' and featured on the cover of the Journal of Sustainable and Renewable Energy! Read more <a href="https://doi.org/10.1063/10.0010413">here</a>.</li>
-
-                    <li class="paper">Romit delivered a tutorial on surrogate modeling for scientific applications at the <a href="http://datascience.uchicago.edu/events/2022-ai-science-summer-school/">University of Chicago Summer School on Data Science and AI</a>. Code and slides are available on <a href="https://github.com/Romit-Maulik/UChicago_SummerSchool_2022">Github</a>.</li>
-
-                    <li class="paper">Romit (in collaboration with Bethany Lusch, Saumil Patel, Bulut Tekgul, and Dimitrios Fytanidis) organized a 4 hour workshop on coupling a Python-based data science ecosystem with OpenFOAM in the first ever PythonFOAM workshop! Get course materials including lecture videos and code <a href="https://www.alcf.anl.gov/events/alcf-pythonfoam-workshop">here</a>.</li>
-
-                    <li class="paper">Romit has been awarded an "Impact Argonne Award" for "tackling several climate model challenges and advancing the field of downscaled climate modeling and impact analysis" by Argonne National Laboratory.</li>
-
-                    <li class="paper">Our paper for surrogate modeling of multiphase closures using deep learning is <a href="https://aip.scitation.org/doi/10.1063/5.0072180">featured by the Physics of Fluids.</a></li>
-
-                    <li class="paper">Our novel deep learning architecture for time-varying unstructured data is highlighted by <a href="https://techxplore.com/news/2021-11-deep-technique-global-field-reconstruction.html">TechXplore.</a></li>
-
-                    <li class="paper">Sahil Bhola is in the news! His work on exploring multifidelity deep reinforcement learning for aerodynamic optimization is highlighted by <a href="https://www.alcf.anl.gov/news/alcf-summer-students-gain-hands-experience-ai-and-supercomputing?ct=t(ALCF-Newsbytes_09012021_COPY_01)">Argonne.</a></li>
-
-                    <li class="paper">Our collaborative proposal to study the mathematics of surrogate modeling for nonlinear dynamical systems is accepted for funding by <a href="https://www.anl.gov/article/doe-grants-will-help-advance-ai-techniques-to-address-data-challenges?ct=t(EMAIL_CAMPAIGN_11_04_2021)">DOE</a>. </li>
-
-                    <li class="paper">Our collaborative proposal to study mathematical, computational, and hardware considerations for surrogate modeling of PDEs is accepted for funding by <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2119294&HistoricalAwards=false">NSF</a>. </li>
-
-                    <li class="paper">Janah Richardson, an intern from Walter Payton College Prep High School, wins a gold medal for her ACT-SO project! She investigated structural inequalities using statistical modeling in Chicago. <a href="https://www.anl.gov/article/argonnementored-students-take-home-gold-in-stem-olympics?ct=t(EMAIL_CAMPAIGN_08_16_2021_)">(see news story here)</a>.</li>
-
-                    <li class="paper">Our research into using neural ordinary differential equations for reduced-order modeling is <a href="https://www.journals.elsevier.com/physica-d-nonlinear-phenomena/most-cited-articles">a Physica D. highly cited article!</a> (scroll down the page to find our entry).</li>                    
-
-                    <li class="paper">Our Physics of Fluids paper for surrogate modeling of advection-dominated flows using deep convolutional autoencoders is chosen as <a href="https://aip.scitation.org/doi/10.1063/5.0039986">Editors' pick!</a></li>
-
-                    <li class="paper">Our studies of simulation and data science interoperability have been selected for an Exascale Computing Project <a href="https://proxyapps.exascaleproject.org/app/cburgers/">Proxy application</a>.</li>
-
-                    <li class="paper">NSF MSGI intern Dominic Skinner's excellent <a href="https://www.climatechange.ai/papers/neurips2020/13">work</a> is featured by <a href="https://www.energy.gov/articles/virtual-reality-alcf-s-remote-interns-tackle-real-world-computing-projects">DOE</a>!</li>
-
-                    <li class="paper">Our research on geophysical surrogate modeling using recurrent neural architecture search is covered by <a href="https://www.hpcwire.com/off-the-wire/argonne-researchers-to-share-scientific-computing-advances-at-sc20/">HPCWire</a>, <a href="https://www.newswise.com/articles/argonne-researchers-to-share-scientific-computing-advances-at-sc20-conference?seeOriginal=argonne-researchers-to-share-scientific-computing-advances-at-sc20-conference">Newswise</a>, and <a href="https://insidehpc.com/2020/11/argonne-to-share-hpc-scientific-advances-at-sc20/">Insidehpc</a>.</li>
-
-                    <li class="paper">Our Physics of Fluids paper for stable non-intrusive reduced-order model using bidirectional LSTMs is chosen as <a href="https://www.anl.gov/mcs/article/argonne-research-paper-chosen-as-editors-pick-for-physics-of-fluids-journal">Editors' pick!</a></li>
-
-                    <li class="paper">Check out a <a href="https://www.anl.gov/article/qa-with-romit-maulik-the-alcfs-margaret-butler-fellow">feature story</a> on Romit's Margaret Butler Fellowship project.</li>
-
-
-                </ul>             
-                
-
-                
-
-                
-                </div>  
-            
-            </div> 
-              
-
-            </div>
-                       
-        </div>
-
-
-    </div>
-    <!-- /.container -->
-    
-    <!-- Other people may like it too! -->
-    <a style="color:#b5bec9;font-size:0.8em; float:right;" href="https://github.com/mavroudisv/plain-academic">Plain Academic</a> 
-    
+  </div>
+</header>
+
+<main class="wrap section" id="main">
+  <header class="page-intro">
+    <p class="eyebrow"><span class="num">03</span> From the lab</p>
+    <h1 id="News">Lab notes</h1>
+    <p>News from ISCL: papers, talks, awards, and the people behind them.</p>
+    <nav class="year-index" aria-label="Jump to a year"><span class="code">Jump to</span><a href="#year-2026">2026</a><a href="#year-2025">2025</a><a href="#year-2024">2024</a><a href="#year-2023">2023</a><a href="#year-2022">2022</a><a href="#year-2021">2021 and earlier</a></nav>
+  </header>
+
+  <section class="archive-year" aria-labelledby="year-2026">
+    <h2 id="year-2026">2026</h2>
+    <ol class="notes">
+      <li><span class="code">2026 / TALKS</span><span>Romit presents invited keynotes on generative models for data assimilation at NUS, KSCFE, Purdue, and Seoul National University.</span></li>
+      <li><span class="code">2026 / AWARDS</span><span>Kanad Sen receives a travel grant to attend APS-DFD.</span></li>
+      <li><span class="code">2026 / AWARDS</span><span>Hojin Kim receives a travel grant to attend the UChicago-Caltech AI for Science Workshop.</span></li>
+      <li><span class="code">2026 / PREPRINT</span><span>Ashwin Suriyanarayanan uses <a href="https://arxiv.org/abs/2609.16237">nudging-based data assimilation</a> to recover closure terms for rotating detonation engines.</span></li>
+      <li><span class="code">2026 / WORKSHOPS</span><span>Ashwin Suriyanarayanan, Hojin Kim, Kanad Sen, and Melissa Adrian receive funded invitations to IMSI's workshop on the foundations of generative models.</span></li>
+      <li><span class="code">2026 / WORKSHOPS</span><span>Yelim Kim and Melissa Adrian receive funded invitations to IMSI's Workshop on Unpacking AI Weather Emulators.</span></li>
+      <li><span class="code">2026 / PREPRINT</span><span>Kanad Sen extends <a href="https://arxiv.org/abs/2607.19387">spectral losses for multiscale models</a> to graph neural networks on unstructured grids.</span></li>
+      <li><span class="code">2026 / HONORS</span><span>Romit Maulik receives the John Argyris Award for Young Scientists from the International Association for Computational Mechanics.</span></li>
+      <li><span class="code">2026 / HONORS</span><span>ASME names Romit Maulik a Rising Star of Mechanical Engineering.</span></li>
+      <li><span class="code">2026 / HONORS</span><span>Birla Institute of Technology, Mesra, honors Romit Maulik with its Distinguished Young Alumni Award for Excellence in Teaching and Research in Engineering &amp; Technology.</span></li>
+      <li><span class="code">2026 / Publications</span><span>Haiwen Guan, now a postdoc at Argonne, leads the <a href="https://arxiv.org/abs/2509.02061">LUCIE-3D study</a> published in Geoscientific Model Development. The lightweight neural emulator models the atmosphere in three dimensions.</span></li>
+      <li><span class="code">2026 / Talks</span><span>Romit gives an invited keynote at USNCTAM in Pasadena on learning chaotic dynamics without backpropagation through time, at the invitation of Souvik Chakraborty.</span></li>
+      <li><span class="code">2026 / Publications</span><span>Computers &amp; Fluids accepts Hojin Kim's <a href="https://arxiv.org/pdf/2307.13533">study of differentiable turbulence models</a> for three-dimensional wall-bounded flows.</span></li>
+      <li><span class="code">2026 / Milestones</span><span>Dibyajyoti Chakraborty and Haiwen Guan defend their Informatics dissertations at Penn State, becoming ISCL's first two PhD graduates.</span></li>
+      <li><span class="code">2026 / Preprint</span><span>Hojin Kim and Dibyajyoti Chakraborty use <a href="https://arxiv.org/abs/2606.15023">conditional diffusion to reconstruct near-wall flow</a> in hypersonic turbulent Couette simulations with Purdue's Scalo and Toki groups.</span></li>
+      <li><span class="code">2026 / Funding</span><span>Eli Lilly and the Purdue University Research Alliance Center support a new project with Arezoo Ardekani, Ilias Bilionis, and Hector Gomez on automating scientific machine learning workflows for biofluids.</span></li>
+      <li><span class="code">2026 / Preprint</span><span>Ashwin Suriyanarayanan uses <a href="https://arxiv.org/abs/2604.23874">data assimilation to generate training data</a> for turbulence closure models.</span></li>
+      <li><span class="code">2026 / Awards</span><span>Melissa Adrian wins an outstanding poster presentation award at the Purdue Indianapolis Research Symposium.</span></li>
+      <li><span class="code">2026 / People</span><span>Sen Wang joins ISCL as a postdoctoral scholar from Notre Dame. He brings experience in marine fog microphysics to his new work on diffusion models for urban digital twins.</span></li>
+      <li><span class="code">2026 / Publications</span><span>Neural Networks accepts former ISCL postdoc Xuyang Li's <a href="https://arxiv.org/abs/2502.15512">study of stability in reinforcement learning</a>, which examines when a pretrained agent acts safely.</span></li>
+      <li><span class="code">2026 / Funding</span><span>The Office of Naval Research supports a project combining experimental data and high-fidelity simulations to improve wall and subgrid models for high-speed flows.</span></li>
+      <li><span class="code">2026 / Preprint</span><span>Dibyajyoti Chakraborty and Hojin Kim use <a href="https://arxiv.org/abs/2603.12635">diffusion posterior sampling to guide sensor placement</a> and assimilate measurements of turbulent flows.</span></li>
+      <li><span class="code">2026 / Publications</span><span>The Journal of Computational Physics accepts Dibyajyoti Chakraborty and Arvind Mohan's work with ISCL on <a href="https://arxiv.org/abs/2502.00472">spectral losses for turbulent-flow forecasts</a>.</span></li>
+      <li><span class="code">2026 / Preprint</span><span>Haiwen Guan and UC Santa Cruz collaborator Ashesh Chattopadhyay compare <a href="https://arxiv.org/abs/2602.13416">deterministic and probabilistic downscaling</a> of atmospheric emulators. Diffusion models better recover fine spatial structures and temporal trends.</span></li>
+      <li><span class="code">2026 / Funding</span><span>DARPA supports work on agentic control of diffusion models.</span></li>
+      <li><span class="code">2026 / Funding</span><span>A DOE NEUP project with Texas A&amp;M and Idaho National Laboratory will develop graph neural surrogates for data assimilation in nuclear reactors.</span></li>
+      <li><span class="code">2026 / Preprint</span><span>Sourajit Das leads a study on <a href="https://arxiv.org/abs/2602.02830">learning time-lagged causal graphs</a> from dynamical systems with differentiable programming.</span></li>
+      <li><span class="code">2026 / People</span><span>Yang Xu joins ISCL from CU Boulder as a postdoctoral fellow. James Henry moves on to Astro Mechanica as a senior propulsion design engineer.</span></li>
+      <li><span class="code">2026 / Talks</span><span>Romit presents at Notre Dame's <a href="https://environmentalchange.nd.edu/news-events/events/2026/02/03/efd-seminar-series-deep-learning-diffusion-modeling-as-a-foundation-for-geophysical-digital-twins/">Environmental Fluid Dynamics Seminar Series</a> at the invitation of Joe Fernando.</span></li>
+      <li><span class="code">2026 / People</span><span>Melissa Adrian joins Purdue as a Lillian Gilbreth Postdoctoral Fellow, and Kanad Sen joins Mechanical Engineering as a PhD student.</span></li>
+      <li><span class="code">2026 / Publications</span><span>Machine Learning: Earth accepts ISCL's <a href="https://arxiv.org/abs/2506.22780">atmospheric super-resolution study</a>, which uses diffusion models to assimilate real observations into atmospheric reanalyses.</span></li>
+      <li><span class="code">2026 / Preprint</span><span>Hojin Kim revisits <a href="https://arxiv.org/abs/2510.21852">discrete empirical interpolation for interpretable neural differential equations</a>. The work is also accepted at the AAAI Workshop on Explainable AI in Singapore.</span></li>
+      <li><span class="code">2026 / Publications</span><span>JAMES accepts Haiwen Guan's paper on <a href="https://arxiv.org/abs/2405.16297">efficient neural emulators of the atmosphere</a>.</span></li>
+    </ol>
+  </section>
+
+  <section class="archive-year" aria-labelledby="year-2025">
+    <h2 id="year-2025">2025</h2>
+    <ol class="notes">
+      <li><span class="code">2025 / Preprint</span><span>Xuyang Li and Penn State collaborator John Harlim join ISCL on a <a href="https://arxiv.org/abs/2511.06609">hybrid neural ODE</a> that combines weak and strong formulations to improve short-term forecasts and long-term statistics.</span></li>
+      <li><span class="code">2025 / Preprints</span><span>Dibyajyoti Chakraborty leads a <a href="https://arxiv.org/abs/2509.09052">mixture-of-experts weather model</a>. Haiwen Guan leads a <a href="https://arxiv.org/abs/2509.02061">three-dimensional atmospheric emulator</a> that captures long-term averages, variability, and extremes.</span></li>
+      <li><span class="code">2025 / Talks</span><span>Romit speaks at the University of Manchester's <a href="https://events.manchester.ac.uk/event/event:gib-mel5z9j9-suf0tf">workshop on surrogates and dimension reduction</a> at Anirbit Mukherjee's invitation.</span></li>
+      <li><span class="code">2025 / Talks</span><span>Romit is invited to the Brin Center's <a href="https://brinmrc.umd.edu/programs/schools/summer25/summer25-school-ml.html">Summer School on Scientific Machine Learning</a>, the Johns Hopkins&ndash;IIT Delhi joint seminar, and the VISTA Lab seminar at Texas A&amp;M&ndash;Kingsville.</span></li>
+      <li><span class="code">2025 / Preprint</span><span>Dibyajyoti Chakraborty leads a study on <a href="https://arxiv.org/pdf/2506.22780">reconstructing atmospheric fields from sparse measurements</a>. A generative model combines partial ERA5 fields and IGRA radiosonde observations in seconds.</span></li>
+      <li><span class="code">2025 / Preprint</span><span><a href="https://arxiv.org/abs/2506.11398">FIGNN</a> identifies the regions of a graph where a surrogate's predictions have high error, separately for each predicted feature.</span></li>
+      <li><span class="code">2025 / Computing</span><span>The NERSC AI4Science program awards ISCL 32,000 A100 GPU hours and 20,000 CPU node hours on Perlmutter.</span></li>
+      <li><span class="code">2025 / Workshops</span><span>Xuyang Li is selected for Berkeley Lab's DL4Science Workshop.</span></li>
+      <li><span class="code">2025 / Workshops</span><span>Hojin Kim is selected for ATPESC to scale ISCL's differentiable physics codes.</span></li>
+      <li><span class="code">2025 / Talks</span><span>Romit speaks at the IUTAM fluid mechanics workshop in Okinawa, Seoul National University on AI for atmospheric prediction, and Inha University on differentiable physics. The hosts are Koji Fukagata, Youngjoon Hong, and Sangseung Lee.</span></li>
+      <li><span class="code">2025 / People</span><span>Xuyang Li accepts a tenure-track faculty position at UNC Charlotte. Dibyajyoti Chakraborty accepts an internship at NVIDIA.</span></li>
+      <li><span class="code">2025 / Talks</span><span>Romit gives an <a href="https://sea.ucar.edu/iss/2025-program/#__tabbed_1_2">NCAR Improving Scientific Software keynote</a> on DeepHyper.</span></li>
+      <li><span class="code">2025 / Publications</span><span>Zach Malik leads a CMAME paper on data assimilation for chaotic systems. Ashish Nair and Shivam Barwey lead a Physica D study of neural ODEs embedded in autoencoder latent spaces.</span></li>
+      <li><span class="code">2025 / Preprint</span><span>Xuyang Li studies <a href="https://arxiv.org/abs/2502.15512">stability in reinforcement learning</a> by finding a latent space for an agent's actions.</span></li>
+      <li><span class="code">2025 / Preprint</span><span>Dibyajyoti Chakraborty and Los Alamos collaborator Arvind Mohan develop a <a href="https://arxiv.org/abs/2502.00472">spectral loss for forecasting multiscale chaotic systems</a> such as turbulent flows.</span></li>
+      <li><span class="code">2025 / Publications</span><span>Varun Shankar, Dibyajyoti Chakraborty, Venkat Vishwanathan, and Romit publish <a href="https://arxiv.org/pdf/2307.03683">differentiable closures for large eddy simulations</a> in Physical Review Fluids.</span></li>
+      <li><span class="code">2025 / Talks</span><span>Romit represents ISCL on the <a href="https://meetings.ams.org/math/jmm2025/meetingapp.cgi/Session/11426">scientific machine learning panel at the AMS Joint Mathematics Meetings</a>, organized by DOE ASCR and PNNL at the invitation of Panos Stinis and Steve Lee.</span></li>
+      <li><span class="code">2025 / Awards</span><span>Dibyajyoti Chakraborty receives a student travel award for the SIAM Conference on Computational Science and Engineering.</span></li>
+      <li><span class="code">2025 / Awards</span><span>Hojin Kim receives a student travel award for the SIAM Conference on Computational Science and Engineering.</span></li>
+      <li><span class="code">2025 / Publications</span><span>Andrew Gillette, Tyler Chang, and Romit publish <a href="https://arxiv.org/abs/2404.03586">error bounds for machine learning models in autoencoder latent space</a> in the Journal of Computational Physics.</span></li>
+    </ol>
+  </section>
+
+  <section class="archive-year" aria-labelledby="year-2024">
+    <h2 id="year-2024">2024</h2>
+    <ol class="notes">
+      <li><span class="code">2024 / In the press</span><span>ECMWF's Matthew Chantry <a href="https://www.ecmwf.int/en/about/media-centre/aifs-blog/2024/year-ml-weather-forecasting">highlights Haiwen Guan's LUCIE atmospheric emulator</a> for its modest computing and data requirements.</span></li>
+      <li><span class="code">2024 / Awards</span><span>Dibyajyoti Chakraborty wins <a href="https://casml.cc/best-papers-and-posters-awards/">the best paper award</a> at CASML at the Indian Institute of Science.</span></li>
+      <li><span class="code">2024 / Awards</span><span>Dibyajyoti Chakraborty wins <a href="https://casml.cc/best-papers-and-posters-awards/">the best poster award</a> at CASML at the Indian Institute of Science.</span></li>
+      <li><span class="code">2024 / Awards</span><span>Xuyang Li wins best short talk at Penn State's postdoctoral symposium.</span></li>
+      <li><span class="code">2024 / Funding</span><span>NASA selects ISCL for an <a href="https://nspires.nasaprs.com/external/viewrepositorydocument/cmdocumentid=1039227/solicitationId=%7B7536E5AD-F7A9-58AC-A400-6C4BAC392A2E%7D/viewSolicitationDocument=1/AIST23%20Web%20posting.pdf">AIST Earth System Digital Twin project</a>. The team will develop data assimilation methods for GEOS with NASA Goddard, the University of Chicago, and Argonne.</span></li>
+      <li><span class="code">2024 / Talks</span><span>CASML at the Indian Institute of Science selects Dibyajyoti Chakraborty's <a href="https://arxiv.org/abs/2410.05572">neural ODE model of Gulf of Mexico surface heights and velocities</a> for a spotlight presentation.</span></li>
+      <li><span class="code">2024 / Funding</span><span>The Kaufman Foundation supports <a href="https://kaufman.pittsburghfoundation.org/RadiceMaulik">black hole tomography with machine learning</a>, a collaboration with Penn State physicist David Radice.</span></li>
+      <li><span class="code">2024 / Publications</span><span>Shivam Barwey and Hojin Kim lead a CMAME paper on <a href="https://arxiv.org/abs/2311.07548">identifying graph neural network prediction errors</a> with top-K pooling.</span></li>
+      <li><span class="code">2024 / Talks</span><span>Romit gives an invited talk in WPI's Param-Intelligence Seminar Series at Ameya Jagtap's invitation. <a href="https://www.youtube.com/watch?v=am6a0wSmEGg">Watch the seminar recording</a>.</span></li>
+      <li><span class="code">2024 / Publications</span><span>CMAME publishes Dibyajyoti Chakraborty's work on <a href="https://arxiv.org/abs/2407.00568">training neural ODEs for chaotic systems with multipoint penalties</a>.</span></li>
+      <li><span class="code">2024 / Funding</span><span>An Army Research Office Early Career Award supports work on data assimilation and closure modeling.</span></li>
+      <li><span class="code">2024 / Funding</span><span>A DOE project with Penn State's Matt Kumjian studies aerosol and cloud interactions over Texas.</span></li>
+      <li><span class="code">2024 / Awards</span><span>Dibyajyoti Chakraborty wins best student poster at UQ-MLIP, where Haiwen Guan and Zach Malik also present posters. Romit presents Shivam Barwey and Hojin Kim's work on graph neural networks.</span></li>
+      <li><span class="code">2024 / Preprint</span><span>Zachariah Malik of CU Boulder leads a study of <a href="https://arxiv.org/abs/2409.14300">latent-space Kalman filtering</a> for nonlinear observations and non-Gaussian data assimilation.</span></li>
+      <li><span class="code">2024 / Preprint</span><span>Shivam Barwey uses <a href="https://arxiv.org/pdf/2409.07769">distributed graph neural networks for spectral super-resolution</a> to reconstruct small scales in a high-Reynolds-number Taylor&ndash;Green vortex.</span></li>
+      <li><span class="code">2024 / Publications</span><span>Applied Energy accepts ISCL's work with Valerio Iungo at UT Dallas on data-driven analysis of wind turbine measurements.</span></li>
+      <li><span class="code">2024 / Preprint</span><span>Vinamr Jain, an undergraduate intern from IIT Delhi, studies <a href="https://arxiv.org/pdf/2407.21602">higher-order quantum reservoir computing</a> for dynamical systems.</span></li>
+      <li><span class="code">2024 / Publications</span><span>Physical Review Fluids publishes Deepinder Jot Singh Aulakh's work at Argonne on improving the Spalart&ndash;Allmaras turbulence model with ensemble data assimilation.</span></li>
+      <li><span class="code">2024 / Projects</span><span>ISCL begins a project on foundation models for surface hydrology with Argonne's Jeremy Feinstein, Ross Alexander, Hong Zhang, and Rao Kotamarthi.</span></li>
+      <li><span class="code">2024 / Preprint</span><span>Zachariah Malik and Romit compare classical data assimilation methods with deep learning for systems with non-Gaussian noise.</span></li>
+      <li><span class="code">2024 / Preprint</span><span>Dibyajyoti Chakraborty leads a <a href="https://arxiv.org/pdf/2407.00568">neural ODE study of chaotic dynamics</a> with Kevin Chung at Lawrence Livermore National Laboratory.</span></li>
+      <li><span class="code">2024 / Preprint</span><span>Haiwen Guan, Troy Arcomano, and Ashesh Chattopadhyay develop <a href="https://arxiv.org/abs/2405.16297">a spherical neural operator that quantifies atmospheric uncertainty</a>. The work is accepted at the ICML workshop on Earth system modeling.</span></li>
+      <li><span class="code">2024 / Publications</span><span>CMAME publishes ISCL's <a href="https://arxiv.org/pdf/2401.08667">multifidelity physics-informed neural network study</a> with Sunwoong Yang and Hojin Kim.</span></li>
+      <li><span class="code">2024 / People</span><span>Dibyajyoti Chakraborty joins Los Alamos as a visiting researcher to study neural differential equations. Haiwen Guan visits Argonne to work on atmospheric emulation.</span></li>
+      <li><span class="code">2024 / Awards</span><span>An ICLR workshop awards best paper to ISCL's <a href="https://arxiv.org/abs/2312.03876">vision transformer for atmospheric modeling</a>, a collaboration with Aditya Grover at UCLA and Rao Kotamarthi at Argonne.</span></li>
+      <li><span class="code">2024 / Publications</span><span>Computer Physics Communications publishes the <a href="https://arxiv.org/abs/2309.11808">PySPOD study</a> with Gianmarco Mengaldo, Oliver Schmidt, Marcin Rogowski, Matteo Parsani, and Lisandro Dalcin.</span></li>
+      <li><span class="code">2024 / Publications</span><span>ISCL, Argonne, and the University of Glasgow publish <a href="https://arxiv.org/abs/2306.08087">a quantum optimization approach to reduced-order flow models</a> in the Journal of Computational Physics.</span></li>
+      <li><span class="code">2024 / Talks</span><span>Shivam Barwey presents graph neural network methods for scientific machine learning at PASC in Zurich.</span></li>
+      <li><span class="code">2024 / Talks</span><span>Romit guest lectures in Yang Liu's Deep Learning for Engineering Applications course (NUEN 689) at Texas A&amp;M.</span></li>
+      <li><span class="code">2024 / Talks</span><span>Romit presents scientific machine learning research in HKUST's Mechanical Engineering Seminar Series and to the UNRAVEL project in the Netherlands, hosted by Lin Fu and Benjamin Sanderse.</span></li>
+      <li><span class="code">2024 / Talks</span><span>Romit speaks at Penn State's <a href="https://www.fdrc.psu.edu/seminars.html#Romit%20Maulik">Fluid Dynamics Research Consortium</a> and Maryland's <a href="https://www-math.umd.edu/research/seminars/numerical-analysis-seminar.html#view-abstract-21">Numerical Analysis Seminar Series</a> at the invitation of Professors Grauer and Ray.</span></li>
+      <li><span class="code">2024 / Workshops</span><span>The ICLR AI4DiffEqtnsInSci workshop accepts two posters: Stormer, a weather forecasting transformer, and a study of time scales in autoencoder reduced-order models.</span></li>
+      <li><span class="code">2024 / Publications</span><span>Romit, Valerio Iungo, and Coleman Moss at UT Dallas publish a perspective on data-driven wind energy flow physics in Theoretical and Applied Mechanics Letters.</span></li>
+      <li><span class="code">2024 / Preprint</span><span>ISCL and Aditya Grover's group at UCLA introduce <a href="https://tung-nd.github.io/stormer/">Stormer</a>, a transformer for weather forecasting.</span></li>
+      <li><span class="code">2024 / Preprint</span><span>Shivam Barwey leads a study of <a href="https://arxiv.org/abs/2311.07548">error tagging in graph neural network surrogates</a> to reveal which predictions are least reliable.</span></li>
+      <li><span class="code">2024 / Talks</span><span>Romit speaks on anomaly detection at IIM Ahmedabad's Brij Disa Centre for Data Science and AI, hosted by Anindya Chakrabarti and Debjit Ghatak.</span></li>
+    </ol>
+  </section>
+
+  <section class="archive-year" aria-labelledby="year-2023">
+    <h2 id="year-2023">2023</h2>
+    <ol class="notes">
+      <li><span class="code">2023 / Honors</span><span>Argonne recognizes Romit with an Impact Argonne Award for atmospheric modeling and a new data assimilation method.</span></li>
+      <li><span class="code">2023 / Publications</span><span>The Journal of Computational Physics publishes Shivam Barwey's work on <a href="https://arxiv.org/abs/2302.06186">extracting interpretable latent subgraphs</a> from graph neural networks.</span></li>
+      <li><span class="code">2023 / Publications</span><span>Sen Lin and Gianmarco Mengaldo collaborate with ISCL on <a href="https://arxiv.org/abs/2305.10423">Bayesian changepoint detection for anomalies in dynamical systems</a>, published in Chaos.</span></li>
+      <li><span class="code">2023 / Publications</span><span>Jonah Botvinick-Greenhouse and Cornell's Yunan Yang collaborate with ISCL on <a href="https://arxiv.org/abs/2304.09663">projection pursuit optimal transport for stochastic dynamical systems</a>, published in Chaos.</span></li>
+      <li><span class="code">2023 / Funding</span><span>The <a href="https://science.osti.gov/-/media/funding/pdf/Awards-Lists/2905-FES-AIML-Awards-List.pdf">U.S. Department of Energy</a> funds new scientific machine learning methods for mitigating tokamak disruptions.</span></li>
+      <li><span class="code">2023 / People</span><span>Neelappagouda and Dibyajyoti join ISCL at Penn State as graduate students to develop scalable machine learning for dynamical systems on unstructured grids.</span></li>
+      <li><span class="code">2023 / Talks</span><span>Romit visits George Mason University on October 27 for a seminar on graph neural networks and scientific machine learning, hosted by Sean Carney and Harbir Antil.</span></li>
+      <li><span class="code">2023 / Talks</span><span>Romit gives an invited talk in TU Delft's Aerospace Seminar Series, hosted by Anh Khoa Doan and Richard Dwight.</span></li>
+      <li><span class="code">2023 / Talks</span><span>Romit presents differentiable turbulence modeling at the <a href="https://www.cwi.nl/nl/events/cwi-research-semester-programs/autumn-school-scientific-machine-learning-semester-programme/">CWI Autumn School on Scientific Machine Learning</a> in Amsterdam, at Benjamin Sanderse's invitation.</span></li>
+      <li><span class="code">2023 / Milestones</span><span>ISCL collaborator Varun Shankar defends his thesis at Carnegie Mellon, where he works with Venkat Vishwanathan.</span></li>
+      <li><span class="code">2023 / Service</span><span>Romit is appointed an editor of Results in Engineering and welcomes submissions on scientific machine learning for fluid dynamics.</span></li>
+      <li><span class="code">2023 / Preprint</span><span>Varun Shankar, Venkat Vishwanathan, and ISCL develop <a href="https://arxiv.org/abs/2307.13533">multiscale graph neural networks for turbulence on unstructured geometries</a>.</span></li>
+      <li><span class="code">2023 / Talks</span><span>Romit and Shivam Barwey present PythonFOAM and interpretable machine learning on unstructured meshes at USNCCM in Albuquerque.</span></li>
+      <li><span class="code">2023 / Publications</span><span>Physica D publishes ISCL's study of <a href="https://arxiv.org/abs/2302.09748">neural architecture search ensembles</a> for forecasting dynamical systems and reconstructing flows.</span></li>
+      <li><span class="code">2023 / Preprint</span><span>Varun Shankar, Venkat Vishwanathan, and ISCL release a <a href="https://arxiv.org/abs/2307.03683">preprint on differentiable turbulence modeling</a>.</span></li>
+      <li><span class="code">2023 / People</span><span>Romit begins his faculty position at Penn State and moves to a joint appointment at Argonne National Laboratory.</span></li>
+      <li><span class="code">2023 / Talks</span><span>Shivam Barwey presents an invited talk on scaling graph neural networks for PDE surrogates at <a href="https://pasc23.pasc-conference.org/presentation/?id=msa223&amp;sess=sess162">PASC in Zurich</a>.</span></li>
+      <li><span class="code">2023 / Awards</span><span>Matt Poska, co-advised by Sharon Huang, wins a DOE SCGSR award for explainable scientific machine learning. He will spend the fall at Argonne developing multiresolution forecasting models.</span></li>
+      <li><span class="code">2023 / Preprint</span><span>Katherine Asztalos, Rene Steijl, and Romit reformulate <a href="https://arxiv.org/abs/2306.08087">dynamic mode decomposition for quantum computers</a>, including quantum annealers.</span></li>
+      <li><span class="code">2023 / Workshops</span><span>Romit presents the group's work at the <a href="https://www.birs.ca/events/2023/5-day-workshops/23w5129">BIRS scientific machine learning workshop</a> in Banff, Canada, June 18&ndash;23.</span></li>
+      <li><span class="code">2023 / Talks</span><span>Shivam Barwey presents <a href="https://m2p2023.cimne.com/event/contribution/1702286f-929c-11ed-b949-000c29ddfc0c">scalable multiscale graph networks for interpretable surrogates</a> at the M2P conference in Taormina, Italy.</span></li>
+      <li><span class="code">2023 / Talks</span><span>Romit visits Brown's ICERM for an invited talk on neural architecture search at the <a href="https://icerm.brown.edu/topical_workshops/tw-23-msml/">Mathematical and Scientific Machine Learning workshop</a>, June 4&ndash;9.</span></li>
+      <li><span class="code">2023 / Workshops</span><span>Romit visits the National University of Singapore for the <a href="https://ims.nus.edu.sg/events/international-workshop-on-reduced-order-methods/">International Workshop on Reduced Order Methods</a>, May 21&ndash;25, at the invitation of Gianmarco Mengaldo and the organizers.</span></li>
+      <li><span class="code">2023 / Publications</span><span>The Journal of Computational Physics publishes summer interns Sahil Bhola and Suraj Pawar's work on <a href="https://arxiv.org/abs/2202.11170">multifidelity reinforcement learning for airfoil shape optimization</a>.</span></li>
+      <li><span class="code">2023 / Publications</span><span>Varun Shankar and Shivam Barwey publish an <a href="https://openreview.net/forum?id=3Y6XRCIUT5">ICLR Physics4ML workshop paper</a> on invariant-preserving geometric deep learning for computational fluid dynamics.</span></li>
+      <li><span class="code">2023 / Visits</span><span>Romit visits the University of Wisconsin&ndash;Madison's Department of Mathematics on April 14 at Nan Chen's invitation.</span></li>
+      <li><span class="code">2023 / Workshops</span><span>Romit attends the <a href="https://sites.google.com/view/usacmdatabenchmarks/home?authuser=0">USACM workshop on benchmarks for data-driven models of physical systems</a>.</span></li>
+      <li><span class="code">2023 / Talks</span><span>Romit gives a <a href="https://ceat.okstate.edu/mae/research/gsc/symposium/2023_grs-plenary-flyer.pdf">plenary talk</a> on interdisciplinary research at Oklahoma State's <a href="https://ceat.okstate.edu/mae/research/gsc/symposium/">Mechanical and Aerospace Engineering Graduate Research Symposium</a> on March 24.</span></li>
+      <li><span class="code">2023 / Talks</span><span>Romit presents work on learning stable dynamical systems from data at SIAM CSE in Amsterdam, February 26&ndash;March 3.</span></li>
+      <li><span class="code">2023 / Talks</span><span>Romit speaks at the <a href="https://sites.google.com/site/boyuaneecs/efficient-ai-seminar-talk">Rutgers Efficient AI Seminar</a> on high-performance computing and scientific machine learning on February 23.</span></li>
+      <li><span class="code">2023 / Visits</span><span>MIT's <a href="http://decode.mit.edu//">Faez Ahmed</a> visits Argonne on February 14 to discuss generative machine learning for mechanical design.</span></li>
+      <li><span class="code">2023 / Talks</span><span>Shivam Barwey presents an interpretable multiscale graph neural network to Argonne's ALCF Data Science team on February 9.</span></li>
+      <li><span class="code">2023 / Workshops</span><span>USNCCM accepts a <a href="https://17.usnccm.org/ab_sub">minisymposium on data-intensive physics-informed machine learning</a> for its Albuquerque meeting, co-chaired by Qi Tang, Joshua Burby, and Romit.</span></li>
+      <li><span class="code">2023 / Visits</span><span>Notre Dame's <a href="http://sites.nd.edu/jianxun-wang/">Jianxun Wang</a> visits Argonne on January 26 to discuss physics-informed machine learning.</span></li>
+      <li><span class="code">2023 / Publications</span><span>Machine Learning: Science and Technology accepts Carnegie Mellon PhD student Varun Shankar's paper on <a href="https://arxiv.org/abs/2209.11614">differentiable closures for Burgers turbulence</a>.</span></li>
+      <li><span class="code">2023 / Publications</span><span>The Journal of Computational Physics accepts Alec Linot's <a href="https://arxiv.org/abs/2203.15706">study of stable neural ODEs for chaotic dynamics</a>.</span></li>
+    </ol>
+  </section>
+
+  <section class="archive-year" aria-labelledby="year-2022">
+    <h2 id="year-2022">2022</h2>
+    <ol class="notes">
+      <li><span class="code">2022 / Funding</span><span>The <a href="https://www.anl.gov/crocus">CROCUS urban science project</a> is selected. ISCL will study how tree canopies affect street-level simulations with Kotamarthi, Fytanidis, and Fernando.</span></li>
+      <li><span class="code">2022 / Workshops</span><span>Romit attends a <a href="https://www.siam.org/publications/reports/siam-convening-on-climate-science-sustainability-and-clean-energy">SIAM convening on sustainability and clean energy</a> in Tysons Corner, Virginia, October 10&ndash;12.</span></li>
+      <li><span class="code">2022 / Talks</span><span>Romit gives an <a href="https://meetings.siam.org/sess/dsp_talk.cfm?p=122863">invited talk on stabilized neural ODEs for chaotic systems</a> at SIAM Mathematics of Data Science in San Diego on September 28.</span></li>
+      <li><span class="code">2022 / Talks</span><span>Romit visits the University of Pittsburgh's Department of Mathematics for a Computational Mathematics Seminar on September 20.</span></li>
+      <li><span class="code">2022 / People</span><span><a href="https://scholar.google.com/citations?user=Km7A7aAAAAAJ&amp;hl=en&amp;oi=ao">Shivam Barwey</a> joins the group as a postdoc to develop graph-based surrogate models.</span></li>
+      <li><span class="code">2022 / Talks</span><span>Romit presents <a href="https://drive.google.com/file/d/1NAngNW2-C77W_5RsnJu9jLb9d2_WieFT/view">ensemble-based uncertainty quantification for machine learning</a> and joins the early-career panel at USACM UQ-MLIP.</span></li>
+      <li><span class="code">2022 / Talks</span><span>Romit lectures on <a href="https://anl.app.box.com/s/hvrk3t8qpg2u218ynggjn87jw1864h12">machine learning for dynamical systems</a> at ATPESC.</span></li>
+      <li><span class="code">2022 / Talks</span><span>Romit presents neural ODE surrogate models at Virginia Tech's <a href="https://intranet.math.vt.edu/VT-ARIA_Workshop/index.html">ARIA conference</a>.</span></li>
+      <li><span class="code">2022 / In the press</span><span>A <a href="https://www.anl.gov/mcs/article/study-of-wind-turbine-wakes-featured-on-cover-of-journal-of-renewable-and-sustainable-energy">wind turbine wake study</a> with UT Dallas and the University of Utah appears on the cover of the Journal of Renewable and Sustainable Energy and in an <a href="https://doi.org/10.1063/10.0010413">AIP Scilight</a>.</span></li>
+      <li><span class="code">2022 / Teaching</span><span>Romit teaches surrogate modeling at the <a href="http://datascience.uchicago.edu/events/2022-ai-science-summer-school/">University of Chicago Data Science and AI Summer School</a>. The <a href="https://github.com/Romit-Maulik/UChicago_SummerSchool_2022">tutorial code and slides</a> are available on GitHub.</span></li>
+      <li><span class="code">2022 / Workshops</span><span>Romit, Bethany Lusch, Saumil Patel, Bulut Tekgul, and Dimitrios Fytanidis organize the first <a href="https://www.alcf.anl.gov/events/alcf-pythonfoam-workshop">PythonFOAM workshop</a>, a four-hour introduction to coupling Python tools with OpenFOAM, with video and code available.</span></li>
+    </ol>
+  </section>
+
+  <section class="archive-year" aria-labelledby="year-2021">
+    <h2 id="year-2021">2021 and earlier</h2>
+    <ol class="notes">
+      <li><span class="code">2021 / Awards</span><span>Work with Sudeepta Mondal, Gina Magnotti, Bethany Lusch, and Roberto Torelli on surrogate models for engine simulations wins best paper at the 2021 ASME Internal Combustion Engine Fall Conference.</span></li>
+      <li><span class="code">2021 / Honors</span><span>Argonne recognizes Romit with an Impact Argonne Award for atmospheric modeling, regional downscaling, and impact analysis.</span></li>
+      <li><span class="code">Early archive / Publications</span><span>Physics of Fluids <a href="https://aip.scitation.org/doi/10.1063/5.0072180">features ISCL's deep learning study</a> on surrogate models for multiphase closures.</span></li>
+      <li><span class="code">2021 / In the press</span><span><a href="https://techxplore.com/news/2021-11-deep-technique-global-field-reconstruction.html">TechXplore</a> highlights the group's deep learning architecture for time-varying data on unstructured meshes.</span></li>
+      <li><span class="code">2021 / In the press</span><span><a href="https://www.alcf.anl.gov/news/alcf-summer-students-gain-hands-experience-ai-and-supercomputing?ct=t(ALCF-Newsbytes_09012021_COPY_01)">Argonne</a> features Sahil Bhola's work on multifidelity deep reinforcement learning for aerodynamic optimization.</span></li>
+      <li><span class="code">2021 / Funding</span><span>The <a href="https://www.anl.gov/article/doe-grants-will-help-advance-ai-techniques-to-address-data-challenges?ct=t(EMAIL_CAMPAIGN_11_04_2021)">U.S. Department of Energy</a> funds a collaboration on the mathematics of surrogate models for nonlinear dynamical systems.</span></li>
+      <li><span class="code">2021 / Funding</span><span>The <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2119294&amp;HistoricalAwards=false">National Science Foundation</a> supports a collaboration on mathematical, computational, and hardware considerations for PDE surrogates.</span></li>
+      <li><span class="code">2021 / Awards</span><span>Janah Richardson, an intern from Walter Payton College Prep, earns an <a href="https://www.anl.gov/article/argonnementored-students-take-home-gold-in-stem-olympics?ct=t(EMAIL_CAMPAIGN_08_16_2021_)">ACT-SO gold medal</a> for using statistics to investigate structural inequalities in Chicago.</span></li>
+      <li><span class="code">Early archive / Honors</span><span>Physica D lists ISCL's work on neural ODEs for reduced-order modeling among its <a href="https://www.journals.elsevier.com/physica-d-nonlinear-phenomena/most-cited-articles">most-cited articles</a>.</span></li>
+      <li><span class="code">2021 / Honors</span><span>Physics of Fluids selects ISCL's work on <a href="https://aip.scitation.org/doi/10.1063/5.0039986">convolutional autoencoders for advection-dominated flows</a> as an Editors' Pick.</span></li>
+      <li><span class="code">Early archive / Software</span><span>The Exascale Computing Project selects the group's work on simulation and data science interoperability as a <a href="https://proxyapps.exascaleproject.org/app/cburgers/">proxy application</a>.</span></li>
+      <li><span class="code">2020 / In the press</span><span>The <a href="https://www.climatechange.ai/papers/neurips2020/13">research</a> of NSF MSGI intern Dominic Skinner is featured in a <a href="https://www.energy.gov/articles/virtual-reality-alcf-s-remote-interns-tackle-real-world-computing-projects">DOE story on remote computing internships</a>.</span></li>
+      <li><span class="code">2020 / In the press</span><span><a href="https://www.hpcwire.com/off-the-wire/argonne-researchers-to-share-scientific-computing-advances-at-sc20/">HPCwire</a>, <a href="https://www.newswise.com/articles/argonne-researchers-to-share-scientific-computing-advances-at-sc20-conference?seeOriginal=argonne-researchers-to-share-scientific-computing-advances-at-sc20-conference">Newswise</a>, and <a href="https://insidehpc.com/2020/11/argonne-to-share-hpc-scientific-advances-at-sc20/">insideHPC</a> cover ISCL's work on recurrent neural architecture search for geophysical surrogate models.</span></li>
+      <li><span class="code">2020 / Honors</span><span>Physics of Fluids names the group's <a href="https://www.anl.gov/mcs/article/argonne-research-paper-chosen-as-editors-pick-for-physics-of-fluids-journal">bidirectional LSTM study for stable reduced-order models</a> an Editors' Pick.</span></li>
+      <li><span class="code">Early archive / In the press</span><span>Argonne publishes a <a href="https://www.anl.gov/article/qa-with-romit-maulik-the-alcfs-margaret-butler-fellow">Q&amp;A with Romit</a> about his Margaret Butler Fellowship project.</span></li>
+    </ol>
+  </section>
+</main>
+<footer class="wrap"><span>ISCL &middot; School of Mechanical Engineering</span><a href="https://github.com/mavroudisv/plain-academic">Original site template: Plain Academic</a><a href="#main">Back to top &uarr;</a></footer>
 </body>
-
 </html>

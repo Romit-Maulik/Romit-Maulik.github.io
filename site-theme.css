@@ -1,197 +1,51 @@
 :root {
-  --purdue-black: #000000;
-  --purdue-black-soft: #171717;
-  --purdue-gold: #cfb991;
-  --purdue-gold-deep: #8e6f3e;
-  --purdue-gold-pale: #eee7d8;
-  --purdue-paper: #faf8f2;
-  --purdue-ink: #202020;
-  --purdue-muted: #5d5d5d;
-
-  --people-ink: var(--purdue-ink);
-  --people-muted: var(--purdue-muted);
-  --people-paper: #ffffff;
-  --people-bg: var(--purdue-paper);
-  --people-accent: var(--purdue-gold);
-  --people-navy: var(--purdue-black);
-
-  --gallery-ink: var(--purdue-ink);
-  --gallery-muted: var(--purdue-muted);
-  --gallery-paper: #ffffff;
-  --gallery-bg: var(--purdue-paper);
-  --gallery-accent: var(--purdue-gold);
+  --purdue-gold: #cfb991; --card: #fffefa;
+  --night: #151711; --paper: #faf8f2; --rule: #c8c4b7; --bronze: #695331;
+  --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --sans: "Avenir Next", "Segoe UI", "Helvetica Neue", sans-serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
 }
-
-html {
-  background: var(--purdue-paper);
+* { box-sizing: border-box; }
+body { border-top: 4px solid var(--purdue-gold); margin: 0; background: var(--paper); color: var(--night); font: 1rem/1.6 var(--sans); }
+.wrap { width: min(90%, 80rem); margin-inline: auto; }
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.06; color: inherit; }
+a { color: inherit; text-underline-offset: .2em; }
+a:hover { color: var(--bronze); }
+:focus-visible { outline: 3px solid #ac7a27; outline-offset: 4px; }
+[hidden] { display: none !important; }
+.skip { position: absolute; left: 1rem; top: -12rem; z-index: 4; background: white; padding: .6rem 1rem; }
+.skip:focus { top: .5rem; }
+.mast { background: var(--night); color: var(--paper); border-bottom: 1px solid #424438; }
+.mast-inner, .mast nav, footer { display: flex; align-items: center; }
+.mast-inner { min-height: 5rem; gap: 1.15rem; }
+.brand { display: inline-flex; align-items: center; gap: .65rem; font: 2.2rem/1 var(--serif); letter-spacing: -.08em; }
+.brand-mark { display: flex; gap: 3px; transform: skewX(-18deg); }
+.brand-mark i { display: block; width: 4px; height: 22px; background: var(--purdue-gold); }
+.brand-mark i:nth-child(2) { height: 29px; }
+.mast .affiliation { display: block; box-sizing: content-box; width: clamp(6.75rem, 9vw, 8rem); height: auto; padding: .45rem .65rem; margin-block: .4rem; filter: invert(1); }
+.mast nav { margin-left: auto; gap: clamp(.6rem, 2vw, 2rem); }
+.mast a { text-decoration: none; }
+.mast nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: .9rem; }
+.mast a:hover, .mast a:focus { color: var(--purdue-gold); }
+.mast [aria-current] { color: var(--purdue-gold); text-decoration: underline; text-underline-offset: .55em; }
+footer { padding-block: 1.3rem; font-size: .85rem; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+@media (max-width: 42rem) {
+  .mast-inner { flex-wrap: wrap; padding-top: .85rem; gap: .7rem; }
+  .mast nav { flex-wrap: wrap; width: 100%; margin: 0; justify-content: space-between; gap: .4rem; }
+  .mast nav a { font-size: .8rem; }
 }
-
-body {
-  border-top: 4px solid var(--purdue-gold);
-  background: linear-gradient(180deg, #ffffff 0%, var(--purdue-paper) 100%);
-  color: var(--purdue-ink);
+.eyebrow, .code { font: 600 .72rem/1.5 var(--mono); letter-spacing: .09em; text-transform: uppercase; }
+.eyebrow { display: flex; align-items: center; gap: .8rem; color: var(--bronze); margin-bottom: 1.3rem; }
+h1 { font-size: clamp(3rem, 5.6vw, 6rem); line-height: 1.02; letter-spacing: -.055em; }
+.section { padding-block: clamp(3rem, 5vw, 5rem); }
+.num { border-right: 1px solid #a4977d; padding-right: .75rem; }
+.code { color: var(--bronze); }
+.notes { list-style: none; padding: 0; margin: 0; border-top: 2px solid var(--night); }
+.notes li { display: grid; grid-template-columns: minmax(9rem, 18%) 1fr; gap: 1rem; padding: 1.1rem 0; border-bottom: 1px solid var(--rule); }
+.notes .code { padding-top: .35em; }
+@media (max-width: 42rem) {
+  .notes li { grid-template-columns: 1fr; gap: .3rem; }
 }
-
-::selection {
-  background: var(--purdue-gold);
-  color: var(--purdue-black);
-}
-
-.navbar.navbar-inverse {
-  margin-bottom: 0;
-  border: 0;
-  border-bottom: 4px solid var(--purdue-gold);
-  border-radius: 0;
-  background: var(--purdue-black);
-}
-
-.navbar-inverse .navbar-nav > li > a {
-  color: #f7f1e5;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  transition: background-color 160ms ease, color 160ms ease;
-}
-
-.navbar-inverse .navbar-nav > li > a:hover,
-.navbar-inverse .navbar-nav > li > a:focus,
-.navbar-inverse .navbar-nav > .active > a,
-.navbar-inverse .navbar-nav > .active > a:hover,
-.navbar-inverse .navbar-nav > .active > a:focus {
-  background: var(--purdue-gold);
-  color: var(--purdue-black);
-}
-
-a {
-  color: var(--purdue-gold-deep);
-}
-
-a:hover,
-a:focus {
-  color: var(--purdue-black);
-}
-
-h1,
-h2,
-h3,
-h4 {
-  color: var(--purdue-black);
-}
-
-.container > h1,
-.col-md-8 h1 {
-  padding-bottom: 12px;
-  border-bottom: 4px solid var(--purdue-gold);
-}
-
-li.paper {
-  margin-bottom: 12px;
-}
-
-li.paper::marker {
-  color: var(--purdue-gold-deep);
-}
-
-embed {
-  border: 1px solid var(--purdue-gold);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
-  background: #ffffff;
-}
-
-figcaption {
-  color: var(--purdue-muted);
-}
-
-.people-hero,
-.gallery-hero {
-  border-bottom: 5px solid var(--purdue-gold);
-  background-image:
-    linear-gradient(90deg, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.38)),
-    url("Pics/Fall_2026_Kickoff.jpeg");
-}
-
-.people-hero h1,
-.gallery-hero h1 {
-  color: var(--purdue-gold);
-}
-
-.people-hero p,
-.gallery-hero p {
-  color: rgba(255, 255, 255, 0.92);
-}
-
-.people-section h2 {
-  color: var(--purdue-black);
-}
-
-.pi-card,
-.member-card {
-  border-top: 4px solid var(--purdue-gold);
-}
-
-.pi-card__photo {
-  background: var(--purdue-gold-pale);
-}
-
-.member-avatar,
-.member-avatar--postdoc,
-.member-avatar--phd,
-.member-avatar--ms,
-.member-avatar--other {
-  background: linear-gradient(135deg, var(--purdue-black-soft), var(--purdue-gold-deep));
-}
-
-.member-avatar--photo {
-  background: var(--purdue-gold-pale);
-}
-
-.member-role {
-  color: var(--purdue-gold-deep);
-}
-
-.member-awards {
-  margin-top: 14px !important;
-  padding: 10px 12px;
-  border-left: 3px solid var(--purdue-gold);
-  background: var(--purdue-gold-pale);
-  color: var(--purdue-muted) !important;
-  font-size: 14px !important;
-  line-height: 1.5 !important;
-}
-
-.member-awards strong {
-  color: var(--purdue-black);
-}
-
-.member-card h3,
-.pi-card h3,
-.alumni-list strong {
-  color: var(--purdue-black);
-}
-
-.member-links a {
-  color: var(--purdue-black);
-}
-
-.member-links a:hover,
-.member-links a:focus {
-  color: var(--purdue-gold-deep);
-}
-
-.alumni-list li,
-.award-list li {
-  border-left-color: var(--purdue-gold);
-}
-
-.gallery-item {
-  border-top: 4px solid var(--purdue-gold);
-}
-
-.gallery-mosaic {
-  background: var(--purdue-gold-pale);
-}
-
-@media (max-width: 767px) {
-  .navbar-inverse .navbar-nav > li > a {
-    border-bottom: 1px solid rgba(207, 185, 145, 0.22);
-  }
-}
+::selection { background: var(--purdue-gold); color: var(--night); }
+:is(.pillar, .pi-card, .member-card, .gallery-item, .poster-card) { background: var(--card); border: 1px solid var(--rule); border-top: 3px solid var(--purdue-gold); }

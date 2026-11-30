@@ -1,0 +1,48 @@
+.page-intro { margin-bottom: clamp(2rem, 4vw, 3.5rem); }
+.page-intro h1 { margin-bottom: .75rem; }
+.page-intro > p:not(.eyebrow) { max-width: 55rem; color: #505148; font-size: 1.08rem; }
+.page-intro .eyebrow { margin-bottom: 1rem; }
+.interior footer { border-top: 1px solid var(--rule); }
+.year-index { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1.4rem; margin-top: 1.15rem; }
+.year-index a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+.archive-year + .archive-year { margin-top: 3rem; }
+.archive-year h2, .people-section h2 { font-size: clamp(1.85rem, 3vw, 3rem); letter-spacing: -.035em; margin-bottom: .8rem; }
+.archive-year { scroll-margin-top: 1rem; }
+.notes li > span { min-width: 0; overflow-wrap: break-word; }
+.people-section + .people-section { margin-top: 3.25rem; }
+.member-grid, .gallery-grid, .alumni-list, .award-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 1.5rem); }
+.pi-card { display: grid; grid-template-columns: minmax(12rem, 19rem) minmax(0, 1fr); gap: 2rem; padding: clamp(1rem, 2vw, 1.6rem); }
+.pi-card__copy { align-self: center; }
+.pi-card__photo img { display: block; width: 100%; height: 100%; max-height: 32rem; object-fit: cover; object-position: center 45%; }
+.pi-card h3, .poster-card h2 { font-size: clamp(1.55rem, 2.5vw, 2.3rem); }
+.pi-card__copy p + p { margin-top: .65rem; }
+.member-card__body { padding: 1rem 1.25rem 1.25rem; }
+.member-card h3 { font-size: 1.5rem; }
+.member-card h3 a { text-decoration: none; }
+.member-card h3 a:hover { text-decoration: underline; }
+.member-avatar { display: grid; place-items: center; width: 165px; height: 165px; margin: 1.15rem auto 0; border-radius: 50%; overflow: hidden; background: #4b4130; color: var(--paper); font: 2.25rem var(--serif); }
+.member-avatar img { width: 100%; height: 100%; object-fit: cover; }
+.member-avatar--melissa img { object-position: center 20%; }
+.member-role { margin: .4rem 0 .65rem; color: var(--bronze); font-weight: 650; }
+.member-awards { margin-top: .85rem; padding: .55rem .75rem; border-left: 3px solid var(--purdue-gold); background: #f3eddf; font-size: .9rem; }
+.member-links { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin-top: .85rem; font-size: .9rem; font-weight: 650; }
+.alumni-list, .award-list { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 0; margin: 0; list-style: none; }
+.alumni-list li, .award-list li { padding: 1rem; border-left: 3px solid var(--purdue-gold); background: var(--card); }
+.people-footer-link { margin-top: 2rem; }
+.gallery-grid { align-items: start; }
+.gallery-item img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.gallery-item figcaption { padding: .85rem 1rem 1rem; }
+.gallery-mosaic { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .25rem; background: var(--paper); }
+.gallery-mosaic--five { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.poster-card { padding: clamp(.8rem, 2.5vw, 2rem); }
+.poster-card + .poster-card { margin-top: 2rem; }
+.poster-card embed { display: block; width: 100%; height: 950px; border: 1px solid var(--rule); margin-block: 1rem; }
+.poster-card figcaption { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .45rem 1rem; }
+@media (max-width: 58rem) {
+  .member-grid, .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 42rem) {
+  .pi-card, .member-grid, .gallery-grid, .alumni-list, .award-list { grid-template-columns: 1fr; }
+  .pi-card { gap: 1rem; }
+  .pi-card__photo img { max-height: 22rem; height: auto; }
+}

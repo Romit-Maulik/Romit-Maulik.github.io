@@ -1,241 +1,227 @@
-<!DOCTYPE html>
-<!--
-    Plain-Academic by Vasilios Mavroudis
-    Released under the  Simplified BSD License/FreeBSD (2-clause) License.
-    https://github.com/mavroudisv/plain-academic
--->
-
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Romit Maulik</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
-  <link href='https://fonts.googleapis.com/css?family=Oswald:700' rel='stylesheet' type='text/css'>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-  <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
-  <link rel="stylesheet" href="site-theme.css">
+  <meta name="theme-color" content="#151711">
+  <meta name="description" content="The Interdisciplinary Scientific Computing Laboratory at Purdue develops generative models, inverse methods, and physics-informed AI for complex physical systems.">
+  <title>ISCL | Interdisciplinary Scientific Computing Laboratory at Purdue</title>
+  <link rel="stylesheet" href="site-theme.css?v=972ad94ea2">
+  <link rel="stylesheet" href="assets/home/home.css?v=ae3b43c9ab">
+  <link rel="icon" href="assets/home/mark.svg" type="image/svg+xml">
+  <script src="assets/airfoil/weights.js" defer></script>
+  <script src="assets/airfoil/model.js" defer></script>
+  <script src="assets/home/studio.js" defer></script>
 </head>
 <body>
-
-<!-- Navigation -->
-    <nav class="navbar navbar-inverse">
-      <div class="container">
-        <ul class="nav navbar-nav">
-              <li><a href="index.html">Home</a></li>
-              <li><a href="Members.html">Team members</a></li>
-<!--               <li><a href="publications.html">Publications</a></li>
-              <li><a href="talks.html">Talks</a></li> -->
-              <li><a href="News.html">News</a></li>
-              <li><a href="Posters.html">Posters</a></li>
-              <li><a href="Gallery.html">Gallery</a></li>
-        </ul>
-      </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="brand" href="index.html" aria-label="ISCL home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>ISCL</a>
+    <img class="affiliation" src="assets/home/purdue-mechanical-engineering.png" alt="Purdue University Mechanical Engineering" width="120" height="100">
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a><a href="Members.html">Team members</a><a href="News.html">News</a><a href="Posters.html">Posters</a><a href="Gallery.html">Gallery</a>
     </nav>
-    
-    <div class="container">
+  </div>
+</header>
 
-            <!-- Entries Column -->
-            <div class="col-md-offset-0" class="col-md-6" style="margin-bottom: 1vh;">
-
-                <center>
-                <div style="font-family: 'Calibri', sans-serif; font-size: 32px;">
-                    <b>Interdisciplinary Scientific Computing Laboratory</b>
-                </div>
-                </center>
-            </div>            
-
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow"><span class="line"></span> Interdisciplinary Scientific Computing Laboratory</p>
+        <h1>Science-based AI<br> for <em>physical systems.</em></h1>
+        <p class="lead">We combine applied mathematics, machine learning, and high-performance computing to study nonlinear dynamical systems and build parametric surrogates, with applications to mechanical and aerospace engineering, geophysical systems, nuclear physics, and beyond.</p>
+        <div class="actions"><a class="button" href="#research">Explore the research <span aria-hidden="true">&darr;</span></a><a class="on-dark" href="Members.html">Meet the team <span aria-hidden="true">&nearr;</span></a></div>
+      </div>
+      <section class="studio" id="airfoil-studio" aria-labelledby="studio-title">
+        <div class="studio-meta"><span>ISCL / Shape studies</span><span>Plate 01</span></div>
+        <h2 id="studio-title">Generative design</h2>
+        <p class="studio-intro">Watch a noise sample evolve into an airfoil cross-section. This example illustrates how our group uses generative models to study a range of prediction and inversion problems.</p>
+        <div class="studio-stage">
+          <p id="studio-placeholder" hidden>Airfoil preview unavailable</p>
+          <svg id="studio-plot" viewBox="0 0 560 210" role="img" aria-labelledby="foil-caption" hidden>
+            <title id="foil-caption">Generated airfoil cross-section</title>
+            <defs>
+              <linearGradient id="foil-ink" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f8e6bc"/><stop offset="1" stop-color="#957544"/></linearGradient>
+              <pattern id="foil-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0v8" stroke="#332919" stroke-width="1"/></pattern>
+            </defs>
+            <g fill="none" stroke="#94876f" stroke-width="1" stroke-dasharray="3 5"><path d="M23 114H537M40 55v110M520 55v110"/></g>
+            <g id="foil-section"><path class="foil-outline" fill="url(#foil-ink)" stroke="#ffefc6" stroke-width="1.7"/>
+            <path class="foil-texture" fill="url(#foil-hatch)"/>
+            <path class="foil-gauge" fill="none" stroke="#352614" stroke-width="2"/>
+            </g><g id="foil-noise" aria-hidden="true"></g>
+            <g class="axis-labels" fill="#dbccae"><text x="38" y="187">0.0</text><text x="518" y="187" text-anchor="end">1.0 chord</text></g>
+          </svg>
+        </div>
+        <p id="foil-phase" class="flow-phase" aria-hidden="true" hidden></p>
+        <div class="studio-controls" hidden>
+          <label for="foil-thickness">Target thickness / chord</label><output for="foil-thickness" id="foil-target"></output>
+          <input type="range" id="foil-thickness" step=".5">
+          <button type="button" id="generate-foil">Generate airfoil &rarr;</button>
+          <button type="button" id="replay-foil" hidden>Replay</button>
+        </div>
+        <p class="studio-status" id="foil-status" aria-live="polite"></p>
+        <noscript><p>Enable JavaScript to sample an airfoil in your browser.</p></noscript>
+        <details class="studio-method" id="airfoil-method">
+          <summary>How the generator works</summary>
+          <p>This is a <strong>proof of concept</strong> for generating airfoil geometry in your browser. The slider sets the desired maximum thickness as a percentage of chord length. The demo does not run a flow solver or predict lift or drag.</p>
+          <p><strong>Training data.</strong> The training set contains 1,264 airfoil profiles from the UIUC Airfoil Coordinates Database. Each profile records the upper and lower surface heights at 81 positions from the leading edge to the trailing edge. Its label is the largest gap between the two surfaces at those positions, expressed as a fraction of the chord length.</p>
+          <p><strong>What does the model learn?</strong> During training we pair Gaussian noise <var>z</var><sub>0</sub> with a real profile's whitened PCA coefficients <var>z</var><sub>1</sub>. At a random time <var>t</var> between 0 and 1, the network sees the interpolated state (1 &minus; <var>t</var>)<var>z</var><sub>0</sub> + <var>t</var><var>z</var><sub>1</sub>, the time, and the profile's thickness ratio. It learns a velocity field by minimizing the mean squared error against the target velocity <var>z</var><sub>1</sub> &minus; <var>z</var><sub>0</sub>.</p>
+          <p><strong>What does the animation show?</strong> Starting from fresh noise, the browser integrates the learned field in 24 steps and draws the decoded outline along the way. Moving the thickness slider keeps the starting noise fixed. The final adjustment scales the thickness to match the slider exactly; that adjustment is not learned.</p>
+          <p><strong>Beyond this demo.</strong> Our group also develops more complex, CFD-ready generative models for computational fluid dynamics. For example, <a href="https://arxiv.org/abs/2606.15023">Kim et al. (2026)</a> use conditional diffusion to reconstruct near-wall flow fields from limited observations and validate them against direct numerical simulations. <a href="https://arxiv.org/abs/2603.12635">Chakraborty, Kim &amp; Maulik (2026)</a> combine turbulent-flow forecasts with adaptively placed sensors using diffusion posterior sampling.</p>
+        </details>
+        <p class="studio-source"><a href="https://m-selig.ae.illinois.edu/ads/coord_database.html">UIUC Airfoil Coordinates Database</a> &middot; Geometry only, not a lift or drag prediction.</p>
+      </section>
     </div>
+  </section>
 
-    <div class="container">
-
-            <p class="aligncenter">
-            <center>
-            <img class="img-responsive" src="Pics/Purdue.jpg" width="700" height="100" class="center">
-            <br>
-            <div style="font-family: 'Calibri', sans-serif; font-size: 24px;">
-            <figcaption>School of Mechanical Engineering, Purdue University, West Lafayette.</figcaption>
-            </div>
-            </center>
-            <br>
-            </p>
-
-            <div class="col-md-offset-0" class="col-md-6" style="font-family: 'Calibri', sans-serif; font-size: 20px;" align="justify";>
-            
-            <p>
-
-            ISCL members perform research at the intersection of data science, applied mathematics, and high-performance computing to enhance the understanding of complex multifidelity and multiphysics phenomena in various applications. In other words - we create science-based AI algorithms for applications in mechanical and aerospace engineering, Earth systems modeling, nuclear fusion, and more. ISCL has access to multiple HPC resources such as Bebop/Swing/Polaris/Aurora/Sophia (at Argonne), Gilbreth/Anvil (Purdue), and Perlmutter (NERSC). 
-
-            </p>
-
-            <p>
-
-            An overview of our various research directions may be found in the following talks (starting oldest first): <a href="https://www.youtube.com/watch?v=2GnOhvNoeC8">[1]</a>, <a href="https://www.youtube.com/watch?v=tU9zM0ZhyhU&t=1020s">[2]</a>, <a href="https://www.youtube.com/watch?v=cIp7Gb1tl48&list=PLArBKNfJxuukQ55JbxqJahRwLHgtBLr_x&index=24&t=595s">[3]</a>, <a href="https://www.youtube.com/watch?v=o6fwxR8Z6dQ">[4]</a>, <a href="https://coursemedia.gmu.edu/media/CMAI_Colloquium/1_6aebmdjk">[5]</a>, <a href="https://www.youtube.com/watch?v=am6a0wSmEGg">[6]</a>, <a href="https://www.imsi.institute/videos/multimodal-data-and-model-fusion-for-the-atmosphere-using-diffusion-models/"> [7] </a>. Further information about publications can be found on <a href="https://scholar.google.com/citations?hl=en&user=IpaL-BsAAAAJ">Google Scholar</a> and our software contributions are available on <a href="https://github.com/Romit-Maulik">Github</a>. A collection of posters of our work is available <a href="Posters.html">here</a>. 
-
-            ISCL eagerly welcomes possibilities for education, collaboration, and consulting! Feel free to reach out to us for any questions. We also run a scientific machine learning seminar series with leading researchers in our area of study - check it out <a href="https://sites.google.com/view/iscl-seminar-series/home?authuser=0">here</a>!
-
-            </p>
-
-            <p>
-            We welcome collaborations from academia, industry, and national laboratories! Please reach out at <a href="mailto:rmaulik@purdue.edu">rmaulik@purdue.edu</a> if you are interested in working together.
-            </p>
-                
-
-                <h3>News</h3>
-                <ul>
-
-                <li class="paper">Romit presented invited keynote talks related to ISCL's recent progress on generative models for data assimilation across various applications at the National University of Singapore, the Korean Society for Computational Fluids Engineering, Purdue University Center for Computational and Applied Mathematics, and Seoul National University. Thank you to ISCL members for all the hard work and to the organizers for the kind invitations!</li>
-
-                <li class="paper">Congratulations to Kanad Sen on a travel grant to attend APS-DFD 2026! Congratulations, also, to Hojin Kim for a travel grant to the UChicago-Caltech AI for Science Workshop.</li>    
-
-                <li class="paper">In a new preprint led by Ashwin Suriyanarayanan, we show how nudging-based data assimilation (using high-fidelity compressible Navier-Stokes simulations with multispecies chemistry) can be used to accurately recover closures for reduced-order models of rotating detonation engines! Learn more <a href="https://arxiv.org/abs/2609.16237">here</a>. </li>    
-
-                <li class="paper">ISCL sends numerous members to the prestigious (funded and invite-only) IMSI workshops at the University of Chicago! Ashwin, Hojin, and Kanad will attend a workshop on the foundations of generative models while Yelim will go to the Workshop on Unpacking AI Weather Emulators. Melissa will go to both! Congratulations! </li>    
-
-                <li class="paper">Announcing a new preprint by Kanad Sen where we develop a spectral loss function for graph-based deep learning surrogates of multiscale dynamical systems. This extends Dibyajyoti Chakraborty's work on the binned spectral losses to unstructured grids, scalably. Read more <a href="https://arxiv.org/abs/2607.19387">here</a>.  </li>        
-
-                <li class="paper">Pleased to announce a few new honors for the group. Romit was awarded the John Argyris Award for Young Scientists by the International Association for Computational Mechanics, an ASME Rising Star of Mechanical Engineering award, and a Distinguished Young Alumni award by the Birla Institute of Technology, Mesra.</li>    
-
-
-                <li>See other archived news <a href="News.html">here</a>.</li>
-
-
-
-                </ul>
-
-                <br>
-
-                <!-- <h1><u>Research information</u></h1>
-
-
-                <br>
-
-                <p class="aligncenter">
-                <figure>
-                <img class="img-responsive" src="Manifesto.png" width="700" height="250" class="center">
-                <figcaption>The research manifesto of the interdisciplinary scientific computing group.</figcaption>
-                </figure>
-
-                <br>
-
-                <h2><u>Grand challenge problems</u></h2>
-
-                <p class="aligncenter">
-                <figure>
-                <div style="overflow: hidden;">
-                <video width="1000" height="800" controls autoplay loop style="margin-top: -5.5%; margin-bottom: -5.5%">
-                <source src="globe_specific_hum_wind.mp4" type=video/mp4>    
-                </video>
-                </div>
-                <figcaption>Improving geophysical forecast models with data science. We are building models to forecast variables using scientific machine learning. (credit Troy Arcomano - collaborator).</figcaption>
-                </figure>
-                </p>
-
-                <br>
-
-                <p class="aligncenter">
-                <figure>
-                <img class="img-responsive" src="TDS.png" width="1000" height="150" class="center">
-                <figcaption>Tokamak disruption mitigation for nuclear fusion (image taken from Boozer et al., 2012). We are building closures and surrogate models to accelerate the computation of complex nuclear fusion reactors (i.e., system level simulations).</figcaption>
-                </figure>
-                </p>
-
-                <br>
-
-                <h2><u>Scientific ML algorithm development</u></h2>
-                <p class="aligncenter">
-                <figure>
-                <img class="img-responsive" src="SciMLA.png" width="1000" height="150" class="center">
-                <figcaption>An algorithm that builds deep learning function approximation for sparse, unstructured, and time-varying observations (Nature Machine Intelligence 3 (11), 945-951, 2021).</figcaption>
-                </figure>
-                </p>
-
-                <p class="aligncenter">
-                <figure>
-                <div style="overflow: hidden;">
-                <video width="1000" height="800" controls autoplay loop style="margin-top: -25.5%; margin-bottom: -25.5%">
-                <source src="gnn.mp4" type=video/mp4>    
-                </video>
-                </div>
-                <figcaption>A novel graph neural network architecture that not only makes predictions but also identifies salient physical features in an interpretable latent space (credit Shivam Barwey - postdoc).</figcaption>
-                </figure>
-                </p>
-
-                <br>
-
-                <h2><u>Applied machine learning</u></h2>
-                <p class="aligncenter">
-                <figure>
-                <img class="img-responsive" src="LIDAR.png" width="1000" height="400" class="center">
-                <figcaption>Building a wind-turbine wake model for on-shore wind farms in the Texas panhandle using LIDAR and meteorological data (Neural Computing and Applications 34 (8), 6171-6186, 2022).</figcaption>
-                </figure>
-                </p>
-
-                <p class="aligncenter">
-                <figure>
-                <div style="overflow: hidden;">
-                <video width="1000" height="800" controls autoplay loop style="margin-top: -18.5%; margin-bottom: -19.5%">
-                <source src="fish.mp4" type=video/mp4>    
-                </video>
-                </div>
-                <figcaption>Characterizing the schooling of fish using generative machine learning. Here, the variation in the density of fish is captured by an optimal transport based forecast model (credit Jonah Botvinick-Greenhouse - visiting graduate student).</figcaption>
-                </figure>
-                </p>
-
-                <br>
-
-                <h2><u>High performance heterogeneous computing</u></h2>
-                <br>
-                <p class="aligncenter">
-                <figure>
-                <img class="img-responsive" src="Scale.png" width="1000" height="150" class="center">
-                <figcaption>Building a scalable and reproducible ecosystem for scientific machine learning research (Journal of Computational Science 62 (2022): 101750).</figcaption>
-                </figure>
-                </p>
-
-                <br> -->
-
-<!--                 <h4>Data science for scientific computing</h4>
-
-                <p class="aligncenter">
-                <a href="https://github.com/argonne-lcf/TensorFlowFoam"><img class="img-responsive" src="repo_logo.png" width="700" height="150" class="center"></a>
-                <a href="https://github.com/Romit-Maulik/PyParSVD"><img class="img-responsive" src="parsvd.png" width="700" height="150" class="center"></a>
-                </p>
-
-                <p class="aligncenter">
-                <a href="https://github.com/Romit-Maulik/PAR-RL"><img class="img-responsive" src="par_rl.png" width="400" height="150" class="center"></a>
-                </p>
-
-                <br> -->
-
-<!--                 <h4>Uncertainty quantification for scientific machine learning</h4>
-
-                <p class="aligncenter">
-                <a href="https://link.aps.org/pdf/10.1103/PhysRevFluids.5.104401?casa_token=nlr4ZA1uKfoAAAAA:_QTg4a5QgVn1C4M_j_LI6IaMhOLYwDbCV8NyM962zeA0gVb2_iG9b-RF8Fp8Rs97V1q1HYigDCSE6zU"><img class="img-responsive" src="Interpretable_AI.png" width="700" height="150" class="center"></a>
-                </p>
-
-                <br>
-
-                <h4>Numerical methods development</h4>
-
-                <p class="aligncenter">
-                <a href="https://d-nb.info/1152385275/34"><img class="img-responsive" src="KHI.png" width="700" height="150" class="center"></a>
-                </p> -->
-
-            <h3>Research poster</h3>
-
-            <p class="aligncenter">
-            <embed src="PosterOutputs/Research-Poster-Templates-36x48-Horiz-v05.pdf" type="application/pdf" width="100%" height="950px">
-            </p>
-
+  <section class="wrap section" id="research" aria-labelledby="research-title">
+    <p class="eyebrow"><span class="num">01</span> Research index</p>
+    <div class="section-head"><h2 id="research-title">Three ways to study a system.</h2><p>Select a direction to explore the work.</p></div>
+    <div class="pillars">
+      <details class="pillar"><summary><span class="code">I / PREDICT</span><h3>Predicting</h3><b aria-hidden="true"></b></summary>
+        <div class="inside">
+          <p>Can we rapidly predict the behavior of complex systems solely from data?</p>
+          <h4>Selected preprints</h4>
+          <ul>
+            <li><a href="https://arxiv.org/abs/2502.00472">Preserving small scales in chaotic forecasts</a></li>
+            <li><a href="https://arxiv.org/abs/2407.00568">Learning chaotic dynamics with neural ODEs</a></li>
+            <li><a href="https://arxiv.org/abs/1911.07943">A parametric surrogate for transonic airfoil flow</a></li>
+          </ul>
+        </div>
+      </details>
+      <details class="pillar"><summary><span class="code">II / REVEAL</span><h3>Revealing physics</h3><b aria-hidden="true"></b></summary>
+        <div class="inside">
+          <p>Can sparse observations of high-dimensional systems reveal information about missing physics?</p>
+          <h4>Selected preprints</h4>
+          <ul>
+            <li><a href="https://arxiv.org/abs/2506.22780">Reconstructing atmospheric fields from sparse observations</a></li>
+            <li><a href="https://arxiv.org/abs/2606.15023">Inferring near-wall flow with conditional diffusion</a></li>
+            <li><a href="https://arxiv.org/abs/2604.23874">Learning turbulence closures from nudged simulations</a></li>
+          </ul>
+        </div>
+      </details>
+      <details class="pillar"><summary><span class="code">III / EXPLAIN</span><h3>Explainability</h3><b aria-hidden="true"></b></summary>
+        <div class="inside">
+          <p>Can task-oriented AI also reveal important properties about our dataset?</p>
+          <h4>Selected preprints</h4>
+          <ul>
+            <li><a href="https://arxiv.org/abs/2603.12635">Choosing sensor locations with diffusion posterior sampling</a></li>
+            <li><a href="https://arxiv.org/abs/2302.06186">Finding interpretable subgraphs in flow simulations</a></li>
+            <li><a href="https://arxiv.org/abs/2602.02830">SC3D: Discovering causal graphs from time series</a></li>
+          </ul>
+        </div>
+      </details>
     </div>
-    <!-- /.container -->
-    
-    <!-- Other people may like it too! -->
-    <a style="color:#b5bec9;font-size:0.8em; float:right;" href="https://github.com/mavroudisv/plain-academic">Plain Academic</a> 
-    
+  </section>
+
+  <section class="spotlight section" id="spotlight" aria-labelledby="spot-title">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow"><span class="num">02</span> Research spotlight</p>
+        <h2 id="spot-title">One hurricane, many possible tracks.</h2>
+        <p>Where could Hurricane Laura go next? We trained a generative model on eight-day sequences of atmospheric fields. Using a method called latent video flow matching, we combined weather balloon, surface station, and ship observations to generate possible paths for the 2020 storm.</p>
+        <p>Early in Laura's life, the paths diverged across the Caribbean. Closer to landfall, four days of observations produced a tighter cluster of tracks than two. That spread shows the model's uncertainty, not a guarantee of accuracy. We are building optimal sensor weighting strategies to reduce bias in such observation-to-forecast models.</p>
+        <a class="textlink" href="https://arxiv.org/abs/2608.05103">Read the flow-matching preprint &nearr;</a>
+      </div>
+      <fieldset class="compare">
+        <legend class="sr-only">Choose a Hurricane Laura forecast experiment</legend>
+        <div class="chart-meta">August 2020 <span>Hurricane Laura</span></div>
+        <input type="radio" name="laura-case" id="landfall" checked><label for="landfall">Approaching landfall</label>
+        <input type="radio" name="laura-case" id="early-track"><label for="early-track">Earlier in the storm</label>
+        <div class="maps">
+          <figure class="landfall-map">
+            <img src="assets/home/hurricane-laura-landfall.png" alt="Map of the Gulf of Mexico. Green tracks cluster closer to the black ERA5 reference track toward Louisiana than the more dispersed blue and orange tracks." loading="lazy" width="1476" height="982">
+            <figcaption><strong>Figure 17.</strong> All three experiments start on August 23. The colors show how much data the model received before forecasting: two days (blue), three (orange), or four (green). The star marks landfall at Cameron, Louisiana. <a href="assets/home/hurricane-laura-landfall.png">Open full-size map</a>.</figcaption>
+          </figure>
+          <figure class="early-map">
+            <img src="assets/home/hurricane-laura-early.png" alt="Forecast tracks fan out west of Hispaniola. Many continue across the Caribbean or toward Mexico; only some turn north into the Gulf along the black ERA5 reference track." loading="lazy" width="1506" height="903">
+            <figcaption><strong>Figure 18.</strong> This experiment starts on August 21. The square marks the last observation on August 23. From there, 32 possible tracks (blue) can be compared with the ERA5 reference (black). <a href="assets/home/hurricane-laura-early.png">Open full-size map</a>.</figcaption>
+          </figure>
+        </div>
+        <p class="chart-credit">Figures by Dibyajyoti Chakraborty and Romit Maulik (2026) &middot; <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+      </fieldset>
+    </div>
+  </section>
+
+  <section class="spotlight section" id="spotlight-turbulence" aria-labelledby="couette-title">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow"><span class="num">02B</span> Research spotlight</p>
+        <h2 id="couette-title">What can one wall tell us about the other?</h2>
+        <p>In a channel with one moving wall and one stationary wall, turbulent streaks form near the surfaces. We asked whether a single slice of flow at the moving wall could reveal what happens near the opposite wall.</p>
+        <p>Our conditional diffusion model generates the flow in overlapping layers. At Mach 8, it recovers the long streaks seen in direct numerical simulation. The patterns agree statistically; one observed slice does not determine the exact position of every eddy.</p>
+        <a class="textlink" href="https://arxiv.org/pdf/2606.15023">Read the boundary-layer preprint (PDF) &nearr;</a>
+      </div>
+      <fieldset class="compare">
+        <legend class="sr-only">Choose a view of the hypersonic channel flow</legend>
+        <div class="chart-meta">Couette flow <span>Near-wall turbulence</span></div>
+        <input type="radio" name="couette-view" id="couette-result" checked><label for="couette-result">Reconstruction</label>
+        <input type="radio" name="couette-view" id="couette-channel"><label for="couette-channel">Inside the channel</label>
+        <div class="maps couette-figures">
+          <figure class="couette-result">
+            <img src="assets/home/couette-near-wall.jpg" alt="Four pairs of Mach 8 flow fields. The generated sample on the left and simulation on the right show similar elongated red and blue streaks, but their positions differ." loading="lazy" width="1400" height="637">
+            <figcaption><strong>Figure 18, upper panels.</strong> Read across each row: the left column is a generated sample; the right is the reference simulation. From top to bottom: velocity, temperature, and density fluctuations, then a small-scale contribution to shear stress. <a href="https://arxiv.org/html/2606.15023v1#S4.F18">View the full figure</a>.</figcaption>
+          </figure>
+          <figure class="couette-channel">
+            <img src="assets/home/couette-vortices.png" alt="A long three-dimensional channel filled with twisting red and blue vortical structures in a Mach 6 simulation." loading="lazy" width="1224" height="688">
+            <figcaption><strong>Figure 1.</strong> This Mach 6 simulation shows vortices throughout the channel. Red and blue indicate opposite signs of rotation about the spanwise axis. <a href="assets/home/couette-vortices.png">Open full-size figure</a>.</figcaption>
+          </figure>
+        </div>
+        <p class="chart-credit">Figures by Hojin Kim, Dibyajyoti Chakraborty, Takahiko Toki, Carlo Scalo, and Romit Maulik (2026).</p>
+      </fieldset>
+    </div>
+  </section>
+
+  <section class="wrap section" id="news" aria-labelledby="news-title">
+    <p class="eyebrow"><span class="num">03</span> From the lab</p>
+    <div class="section-head"><h2 id="news-title">Lab notes</h2><a class="textlink" href="News.html">News archive &rarr;</a></div>
+    <ol class="notes">
+      <li><span class="code">2026 / TALKS</span><span>Romit presents invited keynotes on generative models for data assimilation at NUS, KSCFE, Purdue, and Seoul National University.</span></li>
+      <li><span class="code">2026 / AWARDS</span><span>Kanad Sen receives a travel grant to attend APS-DFD.</span></li>
+      <li><span class="code">2026 / AWARDS</span><span>Hojin Kim receives a travel grant to attend the UChicago-Caltech AI for Science Workshop.</span></li>
+      <li><span class="code">2026 / PREPRINT</span><span>Ashwin Suriyanarayanan uses <a href="https://arxiv.org/abs/2609.16237">nudging-based data assimilation</a> to recover closure terms for rotating detonation engines.</span></li>
+      <li><span class="code">2026 / WORKSHOPS</span><span>Ashwin Suriyanarayanan, Hojin Kim, Kanad Sen, and Melissa Adrian receive funded invitations to IMSI's workshop on the foundations of generative models.</span></li>
+      <li><span class="code">2026 / WORKSHOPS</span><span>Yelim Kim and Melissa Adrian receive funded invitations to IMSI's Workshop on Unpacking AI Weather Emulators.</span></li>
+      <li><span class="code">2026 / PREPRINT</span><span>Kanad Sen extends <a href="https://arxiv.org/abs/2607.19387">spectral losses for multiscale models</a> to graph neural networks on unstructured grids.</span></li>
+      <li><span class="code">2026 / HONORS</span><span>Romit Maulik receives the John Argyris Award for Young Scientists from the International Association for Computational Mechanics.</span></li>
+      <li><span class="code">2026 / HONORS</span><span>ASME names Romit Maulik a Rising Star of Mechanical Engineering.</span></li>
+      <li><span class="code">2026 / HONORS</span><span>Birla Institute of Technology, Mesra, honors Romit Maulik with its Distinguished Young Alumni Award for Excellence in Teaching and Research in Engineering &amp; Technology.</span></li>
+    </ol>
+  </section>
+
+  <section class="library section" aria-labelledby="library-title">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow"><span class="num">04</span> Research library</p>
+        <h2 id="library-title">Inside the lab</h2>
+        <p>Our research spans mechanical and aerospace engineering, Earth systems, and nuclear fusion. We use computing resources at Argonne, Purdue, and NERSC to test our methods at scale.</p>
+        <div class="resources"><a href="Posters.html">Research posters &rarr;</a><a href="https://scholar.google.com/citations?hl=en&amp;user=IpaL-BsAAAAJ">Publications &nearr;</a><a href="https://github.com/Romit-Maulik">Software on GitHub &nearr;</a><a href="https://sites.google.com/view/iscl-seminar-series/home?authuser=0">Scientific ML seminar series &nearr;</a></div>
+        <details class="talks"><summary>Recorded research talks <span>(7)</span></summary><ol>
+          <li><a href="https://www.youtube.com/watch?v=2GnOhvNoeC8">Talk 1 on YouTube</a></li>
+          <li><a href="https://www.youtube.com/watch?v=tU9zM0ZhyhU&amp;t=1020s">Talk 2 on YouTube</a></li>
+          <li><a href="https://www.youtube.com/watch?v=cIp7Gb1tl48&amp;list=PLArBKNfJxuukQ55JbxqJahRwLHgtBLr_x&amp;index=24&amp;t=595s">Talk 3 on YouTube</a></li>
+          <li><a href="https://www.youtube.com/watch?v=o6fwxR8Z6dQ">Talk 4 on YouTube</a></li>
+          <li><a href="https://coursemedia.gmu.edu/media/CMAI_Colloquium/1_6aebmdjk">CMAI colloquium</a></li>
+          <li><a href="https://www.youtube.com/watch?v=am6a0wSmEGg">Talk 6 on YouTube</a></li>
+          <li><a href="https://www.imsi.institute/videos/multimodal-data-and-model-fusion-for-the-atmosphere-using-diffusion-models/">IMSI: Multimodal data and model fusion for the atmosphere</a></li>
+        </ol></details>
+      </div>
+      <div class="poster">
+        <a href="PosterOutputs/Research-Poster-Templates-36x48-Horiz-v05.pdf"><img src="assets/home/poster-preview.jpg" alt="ISCL research overview poster: physics-informed AI, optimization, and scientific computing" loading="lazy" width="960" height="720"><span>Lab overview poster <small>Open PDF &nearr;</small></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="wrap contact-grid">
+      <div><p class="eyebrow">Purdue University / West Lafayette, Indiana</p><h2>Work with ISCL.</h2>
+        <p>We welcome collaborations from academia, industry, and national laboratories.</p><a class="button" href="mailto:rmaulik@purdue.edu">rmaulik@purdue.edu &nearr;</a></div>
+      <img src="Pics/Purdue.jpg" width="700" height="394" alt="The Purdue University gateway in West Lafayette" loading="lazy">
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>ISCL &middot; School of Mechanical Engineering</span><a href="https://github.com/mavroudisv/plain-academic">Original site template: Plain Academic</a><a href="#main">Back to top &uarr;</a></footer>
 </body>
-
 </html>

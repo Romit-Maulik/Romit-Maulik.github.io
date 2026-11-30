@@ -1,86 +1,109 @@
-<!DOCTYPE html>
+<!doctype html>
 <!--
     Plain-Academic by Vasilios Mavroudis
     Released under the  Simplified BSD License/FreeBSD (2-clause) License.
     https://github.com/mavroudisv/plain-academic
 -->
-
 <html lang="en">
 <head>
-  <title>Romit Maulik</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
-  <link href='https://fonts.googleapis.com/css?family=Oswald:700' rel='stylesheet' type='text/css'>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-  <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
-  <link rel="stylesheet" href="site-theme.css">
+  <meta name="theme-color" content="#151711">
+  <title>Posters | ISCL at Purdue</title>
+  <link rel="stylesheet" href="site-theme.css?v=972ad94ea2">
+  <link rel="stylesheet" href="assets/interior.css?v=11aedf4872">
+  <link rel="icon" href="assets/home/mark.svg" type="image/svg+xml">
 </head>
-<body>
-
-<!-- Navigation -->
-    <nav class="navbar navbar-inverse">
-      <div class="container">
-        <ul class="nav navbar-nav">
-              <li><a href="index.html">Home</a></li>
-              <li><a href="Members.html">Team members</a></li>
-              <li><a href="News.html">News</a></li>
-              <li><a href="Posters.html">Posters</a></li>
-              <li><a href="Gallery.html">Gallery</a></li>
-        </ul>
-      </div>
+<body class="interior">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="brand" href="index.html" aria-label="ISCL home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>ISCL</a>
+    <img class="affiliation" src="assets/home/purdue-mechanical-engineering.png" alt="Purdue University Mechanical Engineering" width="120" height="100">
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="Members.html">Team members</a><a href="News.html">News</a><a href="Posters.html" aria-current="page">Posters</a><a href="Gallery.html">Gallery</a>
     </nav>
+  </div>
+</header>
 
-  <!-- Page Content -->
-    <div class="container" style="font-size: 18px;" align="justify">
-      <h1 id="Posters">Posters</h1>
-      <p>Browse ISCL posters below.</p>
+<main class="wrap section" id="main">
+  <header class="page-intro">
+    <p class="eyebrow"><span class="num">ISCL</span> Research library</p>
+    <h1 id="Posters">Posters</h1>
+    <p>Browse research posters from ISCL. Each poster can also be opened as a full-size PDF.</p>
+  </header>
 
-      <h3>Interpretable graph neural networks for scientific machine learning</h3>
-      <embed src="Posters/AAAI_poster.pdf" type="application/pdf" width="100%" height="950px">
-      <p><em>Author credit: Shivam Barwey, Hojin Kim</em></p>
-
-      <h3>Differentiable turbulence closure modeling</h3>
-      <embed src="Posters/DT_Poster.pdf" type="application/pdf" width="100%" height="950px">
-      <p><em>Author credit: Dibyajyoti Chakraborty</em></p>
-
-      <h3>Climate emulation with neural operators</h3>
-      <embed src="Posters/LUCIE-3D_AGU.pdf" type="application/pdf" width="100%" height="950px">
-      <p><em>Author credit: Haiwen Guan</em></p>
-
-      <h3>Climate emulation with neural operators</h3>
-      <embed src="Posters/LUCIE_Haiwen.pdf" type="application/pdf" width="100%" height="950px">
-      <p><em>Author credit: Haiwen Guan</em></p>
-
-      <h3>Learning chaotic dynamical systems</h3>
-      <embed src="Posters/MP_poster.pdf" type="application/pdf" width="100%" height="950px">
-      <p><em>Author credit: Dibyajyoti Chakraborty</em></p>
-
-      <h3>Conditional diffusion modeling for data de-assimilation</h3>
-      <embed src="Posters/Melissa_Indy.pdf" type="application/pdf" width="100%" height="950px">
-      <p><em>Author credit: Melissa Adrian</em></p>
-
-      <h3>Data assimilation for neural closure models</h3>
-      <embed src="Posters/Nudging_OIGP.pdf" type="application/pdf" width="100%" height="950px">
-      <p><em>Author credit: Ashwin Suriyanarayanan</em></p>
-
-      <h3>Differentiable physics for separated flows</h3>
-      <embed src="Posters/Purdue_ME_poster_Hojin_Kim.pdf" type="application/pdf" width="100%" height="950px">
-      <p><em>Author credit: Hojin Kim</em></p>
-
-      <h3>Stability analyses of pretrained RL agents</h3>
-      <embed src="Posters/salsa-rl-poster-v2.pdf" type="application/pdf" width="100%" height="950px">
-      <p><em>Author credit: Xuyang Li</em></p>
-
-      <h3>Atmospheric super-resolution with neural operators</h3>
-      <embed src="Posters/super_resolution_kgml.pdf" type="application/pdf" width="100%" height="950px">
-      <p><em>Author credit: Dibyajyoti Chakraborty and Haiwen Guan</em></p>
-    </div>
-
-    <!-- Other people may like it too! -->
-    <a style="color:#b5bec9;font-size:0.8em; float:right;" href="https://github.com/mavroudisv/plain-academic">Plain Academic</a>
-
+  <article class="poster-card">
+    <h2>Interpretable graph neural networks for scientific machine learning</h2>
+    <figure>
+      <embed src="Posters/AAAI_poster.pdf" type="application/pdf" title="Interpretable graph neural networks for scientific machine learning">
+      <figcaption><span>Author credit: Shivam Barwey, Hojin Kim</span><a href="Posters/AAAI_poster.pdf" aria-label="Open PDF: Interpretable graph neural networks for scientific machine learning">Open PDF &nearr;</a></figcaption>
+    </figure>
+  </article>
+  <article class="poster-card">
+    <h2>Differentiable turbulence closure modeling</h2>
+    <figure>
+      <embed src="Posters/DT_Poster.pdf" type="application/pdf" title="Differentiable turbulence closure modeling">
+      <figcaption><span>Author credit: Dibyajyoti Chakraborty</span><a href="Posters/DT_Poster.pdf" aria-label="Open PDF: Differentiable turbulence closure modeling">Open PDF &nearr;</a></figcaption>
+    </figure>
+  </article>
+  <article class="poster-card">
+    <h2>LUCIE-3D: Emulating the three-dimensional atmosphere</h2>
+    <figure>
+      <embed src="Posters/LUCIE-3D_AGU.pdf" type="application/pdf" title="LUCIE-3D: Emulating the three-dimensional atmosphere">
+      <figcaption><span>Author credit: Haiwen Guan</span><a href="Posters/LUCIE-3D_AGU.pdf" aria-label="Open PDF: LUCIE-3D: Emulating the three-dimensional atmosphere">Open PDF &nearr;</a></figcaption>
+    </figure>
+  </article>
+  <article class="poster-card">
+    <h2>LUCIE: Atmospheric emulation with neural operators</h2>
+    <figure>
+      <embed src="Posters/LUCIE_Haiwen.pdf" type="application/pdf" title="LUCIE: Atmospheric emulation with neural operators">
+      <figcaption><span>Author credit: Haiwen Guan</span><a href="Posters/LUCIE_Haiwen.pdf" aria-label="Open PDF: LUCIE: Atmospheric emulation with neural operators">Open PDF &nearr;</a></figcaption>
+    </figure>
+  </article>
+  <article class="poster-card">
+    <h2>Learning chaotic dynamical systems</h2>
+    <figure>
+      <embed src="Posters/MP_poster.pdf" type="application/pdf" title="Learning chaotic dynamical systems">
+      <figcaption><span>Author credit: Dibyajyoti Chakraborty</span><a href="Posters/MP_poster.pdf" aria-label="Open PDF: Learning chaotic dynamical systems">Open PDF &nearr;</a></figcaption>
+    </figure>
+  </article>
+  <article class="poster-card">
+    <h2>Conditional diffusion modeling for data de-assimilation</h2>
+    <figure>
+      <embed src="Posters/Melissa_Indy.pdf" type="application/pdf" title="Conditional diffusion modeling for data de-assimilation">
+      <figcaption><span>Author credit: Melissa Adrian</span><a href="Posters/Melissa_Indy.pdf" aria-label="Open PDF: Conditional diffusion modeling for data de-assimilation">Open PDF &nearr;</a></figcaption>
+    </figure>
+  </article>
+  <article class="poster-card">
+    <h2>Data assimilation for neural closure models</h2>
+    <figure>
+      <embed src="Posters/Nudging_OIGP.pdf" type="application/pdf" title="Data assimilation for neural closure models">
+      <figcaption><span>Author credit: Ashwin Suriyanarayanan</span><a href="Posters/Nudging_OIGP.pdf" aria-label="Open PDF: Data assimilation for neural closure models">Open PDF &nearr;</a></figcaption>
+    </figure>
+  </article>
+  <article class="poster-card">
+    <h2>Differentiable physics for separated flows</h2>
+    <figure>
+      <embed src="Posters/Purdue_ME_poster_Hojin_Kim.pdf" type="application/pdf" title="Differentiable physics for separated flows">
+      <figcaption><span>Author credit: Hojin Kim</span><a href="Posters/Purdue_ME_poster_Hojin_Kim.pdf" aria-label="Open PDF: Differentiable physics for separated flows">Open PDF &nearr;</a></figcaption>
+    </figure>
+  </article>
+  <article class="poster-card">
+    <h2>Stability analyses of pretrained RL agents</h2>
+    <figure>
+      <embed src="Posters/salsa-rl-poster-v2.pdf" type="application/pdf" title="Stability analyses of pretrained RL agents">
+      <figcaption><span>Author credit: Xuyang Li</span><a href="Posters/salsa-rl-poster-v2.pdf" aria-label="Open PDF: Stability analyses of pretrained RL agents">Open PDF &nearr;</a></figcaption>
+    </figure>
+  </article>
+  <article class="poster-card">
+    <h2>Atmospheric super-resolution with neural operators</h2>
+    <figure>
+      <embed src="Posters/super_resolution_kgml.pdf" type="application/pdf" title="Atmospheric super-resolution with neural operators">
+      <figcaption><span>Author credit: Dibyajyoti Chakraborty and Haiwen Guan</span><a href="Posters/super_resolution_kgml.pdf" aria-label="Open PDF: Atmospheric super-resolution with neural operators">Open PDF &nearr;</a></figcaption>
+    </figure>
+  </article>
+</main>
+<footer class="wrap"><span>ISCL &middot; School of Mechanical Engineering</span><a href="https://github.com/mavroudisv/plain-academic">Original site template: Plain Academic</a><a href="#main">Back to top &uarr;</a></footer>
 </body>
 </html>

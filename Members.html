@@ -1,361 +1,37 @@
-<!DOCTYPE html>
+<!doctype html>
 <!--
     Plain-Academic by Vasilios Mavroudis
     Released under the  Simplified BSD License/FreeBSD (2-clause) License.
     https://github.com/mavroudisv/plain-academic
 -->
-
 <html lang="en">
 <head>
-  <title>People | Romit Maulik</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
-  <link href='https://fonts.googleapis.com/css?family=Oswald:700' rel='stylesheet' type='text/css'>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-  <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
-  <style>
-    :root {
-      --people-ink: #202a33;
-      --people-muted: #62707b;
-      --people-paper: #ffffff;
-      --people-bg: #f2f4f5;
-      --people-accent: #c5a46d;
-      --people-navy: #263746;
-    }
-
-    body {
-      background: var(--people-bg);
-      color: var(--people-ink);
-    }
-
-    .people-hero {
-      position: relative;
-      min-height: 285px;
-      display: flex;
-      align-items: flex-end;
-      background:
-        linear-gradient(90deg, rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.28)),
-        url("Pics/Fall_2026_Kickoff.jpeg") center 42% / cover;
-    }
-
-    .people-hero__content {
-      width: 100%;
-      max-width: 1170px;
-      margin: 0 auto;
-      padding: 58px 30px 52px;
-      color: #fff;
-    }
-
-    .people-hero h1 {
-      margin: 0 0 12px;
-      font-size: clamp(38px, 6vw, 72px);
-      font-weight: 700;
-      letter-spacing: -0.02em;
-    }
-
-    .people-hero p {
-      max-width: 700px;
-      margin: 0;
-      font-size: clamp(20px, 2.5vw, 30px);
-      line-height: 1.35;
-      color: rgba(255, 255, 255, 0.9);
-    }
-
-    .people-main {
-      padding-top: 42px;
-      padding-bottom: 64px;
-    }
-
-    .people-intro {
-      max-width: 820px;
-      margin: 0 auto 42px;
-      color: var(--people-muted);
-      font-size: 19px;
-      line-height: 1.7;
-      text-align: center;
-    }
-
-    .people-section {
-      margin-bottom: 54px;
-    }
-
-    .people-section h2 {
-      margin: 0 0 22px;
-      padding-bottom: 10px;
-      border-bottom: 3px solid var(--people-accent);
-      color: var(--people-navy);
-      font-size: 30px;
-      font-weight: 700;
-    }
-
-    .pi-card {
-      display: grid;
-      grid-template-columns: minmax(230px, 310px) 1fr;
-      gap: 34px;
-      align-items: stretch;
-      padding: 24px;
-      background: var(--people-paper);
-      border-radius: 5px;
-      box-shadow: 0 8px 24px rgba(32, 42, 51, 0.1);
-    }
-
-    .pi-card__photo {
-      min-height: 300px;
-      overflow: hidden;
-      border-radius: 4px;
-      background: #dce4e8;
-    }
-
-    .pi-card__photo img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      min-height: 300px;
-      object-fit: cover;
-      object-position: center 45%;
-    }
-
-    .pi-card__copy {
-      align-self: center;
-    }
-
-    .pi-card h3 {
-      margin: 0 0 7px;
-      color: var(--people-navy);
-      font-size: 32px;
-      font-weight: 700;
-    }
-
-    .member-role {
-      margin: 0 0 14px;
-      color: var(--people-accent);
-      font-size: 18px;
-      font-weight: 700;
-    }
-
-    .pi-card__copy p,
-    .member-card p {
-      color: var(--people-muted);
-      line-height: 1.6;
-    }
-
-    .member-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 24px;
-    }
-
-    .member-card {
-      overflow: hidden;
-      background: var(--people-paper);
-      border-radius: 5px;
-      box-shadow: 0 8px 24px rgba(32, 42, 51, 0.1);
-      transition: transform 180ms ease, box-shadow 180ms ease;
-    }
-
-    .member-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 12px 30px rgba(32, 42, 51, 0.16);
-    }
-
-    .member-avatar {
-      display: flex;
-      width: 165px;
-      height: 165px;
-      min-height: 165px;
-      margin: 18px auto 0;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      border-radius: 50%;
-      color: #fff;
-      font-size: 46px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      background: linear-gradient(135deg, #536d7d, #263746);
-    }
-
-    .member-avatar--postdoc {
-      background: linear-gradient(135deg, #416b72, #173d4a);
-    }
-
-    .member-avatar--phd {
-      background: linear-gradient(135deg, #9a7651, #5f3f2c);
-    }
-
-    .member-avatar--ms {
-      background: linear-gradient(135deg, #66739a, #363f68);
-    }
-
-    .member-avatar--other {
-      background: linear-gradient(135deg, #6e8365, #314b38);
-    }
-
-    .member-avatar--photo {
-      padding: 0;
-      background: #dce4e8;
-    }
-
-    .member-avatar--photo img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-    }
-
-    .member-avatar--melissa img {
-      object-position: center 20%;
-    }
-
-    .member-card__body {
-      padding: 18px 20px 20px;
-    }
-
-    .member-card h3 {
-      margin: 0 0 6px;
-      color: var(--people-navy);
-      font-size: 22px;
-      font-weight: 700;
-    }
-
-    .member-card h3 a,
-    .alumni-list a {
-      color: inherit;
-    }
-
-    .member-card .member-role {
-      margin-bottom: 9px;
-      font-size: 15px;
-    }
-
-    .member-card p {
-      margin: 0;
-      font-size: 15px;
-    }
-
-    .member-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 14px;
-      margin-top: 15px;
-      font-size: 14px;
-      font-weight: 700;
-    }
-
-    .member-links a {
-      color: var(--people-navy);
-      text-decoration: none;
-    }
-
-    .member-links a:hover,
-    .member-links a:focus {
-      color: #9a7741;
-      text-decoration: underline;
-    }
-
-    .alumni-list,
-    .award-list {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px 28px;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .alumni-list li,
-    .award-list li {
-      padding: 14px 16px;
-      background: var(--people-paper);
-      border-left: 4px solid var(--people-accent);
-      color: var(--people-muted);
-      line-height: 1.55;
-      box-shadow: 0 4px 14px rgba(32, 42, 51, 0.06);
-    }
-
-    .alumni-list strong {
-      color: var(--people-navy);
-    }
-
-    .people-footer-link {
-      margin-top: 34px;
-      color: var(--people-muted);
-      font-size: 17px;
-      text-align: center;
-    }
-
-    @media (max-width: 991px) {
-      .member-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    @media (max-width: 700px) {
-      .people-hero {
-        min-height: 230px;
-      }
-
-      .people-hero__content {
-        padding: 44px 25px 38px;
-      }
-
-      .people-main {
-        padding-top: 30px;
-      }
-
-      .people-intro {
-        font-size: 17px;
-        text-align: left;
-      }
-
-      .pi-card,
-      .member-grid,
-      .alumni-list,
-      .award-list {
-        grid-template-columns: 1fr;
-      }
-
-      .pi-card {
-        gap: 22px;
-        padding: 16px;
-      }
-
-      .pi-card__photo,
-      .pi-card__photo img {
-        min-height: 250px;
-      }
-    }
-  </style>
-  <link rel="stylesheet" href="site-theme.css">
+  <meta name="theme-color" content="#151711">
+  <title>Team members | ISCL at Purdue</title>
+  <link rel="stylesheet" href="site-theme.css?v=972ad94ea2">
+  <link rel="stylesheet" href="assets/interior.css?v=11aedf4872">
+  <link rel="icon" href="assets/home/mark.svg" type="image/svg+xml">
 </head>
-<body>
-
-<!-- Navigation -->
-    <nav class="navbar navbar-inverse">
-      <div class="container">
-        <ul class="nav navbar-nav">
-              <li><a href="index.html">Home</a></li>
-              <li><a href="Members.html">Team members</a></li>
-              <li><a href="News.html">News</a></li>
-              <li><a href="Posters.html">Posters</a></li>
-              <li><a href="Gallery.html">Gallery</a></li>
-        </ul>
-      </div>
+<body class="interior">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="brand" href="index.html" aria-label="ISCL home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>ISCL</a>
+    <img class="affiliation" src="assets/home/purdue-mechanical-engineering.png" alt="Purdue University Mechanical Engineering" width="120" height="100">
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="Members.html" aria-current="page">Team members</a><a href="News.html">News</a><a href="Posters.html">Posters</a><a href="Gallery.html">Gallery</a>
     </nav>
+  </div>
+</header>
 
-  <header class="people-hero">
-    <div class="people-hero__content">
-      <h1>People</h1>
-      <p>Meet the researchers, students, and alumni of ISCL</p>
-    </div>
+<main class="wrap section" id="main">
+  <header class="page-intro">
+    <p class="eyebrow"><span class="num">ISCL</span> People</p>
+    <h1>Team members</h1>
+    <p>Our team develops physics-based and data-driven scientific computing algorithms for nonlinear dynamical systems in mechanical and aerospace engineering, Earth systems modeling, nuclear fusion, and beyond.</p>
   </header>
-
-  <main class="container people-main">
-    <p class="people-intro">Our team develops physics-based and data-driven scientific computing algorithms for nonlinear dynamical systems in mechanical and aerospace engineering, Earth systems modeling, nuclear fusion, and beyond.</p>
 
     <section class="people-section" id="PI">
       <h2>Principal Investigator</h2>
@@ -708,10 +384,7 @@
     </section>
 
     <p class="people-footer-link">See more snapshots of ISCL life in the <a href="Gallery.html">gallery</a>.</p>
-  </main>
-
-  <!-- Other people may like it too! -->
-  <a style="color:#b5bec9;font-size:0.8em; float:right;" href="https://github.com/mavroudisv/plain-academic">Plain Academic</a>
-
+</main>
+<footer class="wrap"><span>ISCL &middot; School of Mechanical Engineering</span><a href="https://github.com/mavroudisv/plain-academic">Original site template: Plain Academic</a><a href="#main">Back to top &uarr;</a></footer>
 </body>
 </html>
