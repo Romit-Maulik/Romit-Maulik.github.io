@@ -48,12 +48,14 @@ summary, .compare label { cursor: pointer; }
 .compare input:checked + label { background: var(--night); color: white; border-color: var(--night); }
 .maps { margin-block: 1rem; }
 .maps figure { display: none; }
-.maps img { display: block; width: 100%; height: auto; aspect-ratio: 1.5; object-fit: contain; }
+.maps :is(img, video) { display: block; width: 100%; height: auto; aspect-ratio: 1.5; object-fit: contain; }
 .maps figcaption { margin-top: .65rem; font-size: .9rem; }
 #landfall:checked ~ .maps .landfall-map, #early-track:checked ~ .maps .early-map { display: block; }
 .spotlight + .spotlight { border-top: 0; background: var(--paper); }
-.couette-figures img { aspect-ratio: 16 / 9; }
-#couette-result:checked ~ .maps .couette-result, #couette-channel:checked ~ .maps .couette-channel { display: block; }
+.couette-figures :is(img, video) { aspect-ratio: 16 / 9; }
+#couette-video:checked ~ .maps .couette-video,
+#couette-result:checked ~ .maps .couette-result,
+#couette-channel:checked ~ .maps .couette-channel { display: block; }
 .chart-credit { font-size: .8rem; color: #54564e; }
 .resources { display: grid; grid-template-columns: repeat(2, 1fr); gap: .8rem; margin-block: 1.4rem; }
 .talks { border-top: 1px solid var(--rule); }
@@ -75,6 +77,7 @@ summary, .compare label { cursor: pointer; }
   .section-head { flex-wrap: wrap; }
 }
 @media (max-width: 42rem) {
+  #spotlight-turbulence .compare label { padding-inline: .5rem; font-size: .8125rem; }
   .hero-grid { padding-block: 2.6rem; }
   .pillars, .contact-grid { grid-template-columns: 1fr; }
   .pillar h3 { margin-top: .6rem; }

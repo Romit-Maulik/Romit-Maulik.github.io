@@ -7,7 +7,7 @@
   <meta name="description" content="The Interdisciplinary Scientific Computing Laboratory at Purdue develops generative models, inverse methods, and physics-informed AI for complex physical systems.">
   <title>ISCL | Interdisciplinary Scientific Computing Laboratory at Purdue</title>
   <link rel="stylesheet" href="site-theme.css?v=972ad94ea2">
-  <link rel="stylesheet" href="assets/home/home.css?v=ae3b43c9ab">
+  <link rel="stylesheet" href="assets/home/home.css?v=aa54246ff0">
   <link rel="icon" href="assets/home/mark.svg" type="image/svg+xml">
   <script src="assets/airfoil/weights.js" defer></script>
   <script src="assets/airfoil/model.js" defer></script>
@@ -157,9 +157,16 @@
       <fieldset class="compare">
         <legend class="sr-only">Choose a view of the hypersonic channel flow</legend>
         <div class="chart-meta">Couette flow <span>Near-wall turbulence</span></div>
-        <input type="radio" name="couette-view" id="couette-result" checked><label for="couette-result">Reconstruction</label>
-        <input type="radio" name="couette-view" id="couette-channel"><label for="couette-channel">Inside the channel</label>
+        <input type="radio" name="couette-view" id="couette-video" checked><label for="couette-video">Video</label>
+        <input type="radio" name="couette-view" id="couette-result"><label for="couette-result">Reconstruction</label>
+        <input type="radio" name="couette-view" id="couette-channel"><label for="couette-channel">Vortices</label>
         <div class="maps couette-figures">
+          <figure class="couette-video">
+            <video controls playsinline preload="none" poster="assets/home/couette-video.jpg" width="1920" height="1080" aria-label="Mach 6 boundary layer reconstruction with conditional diffusion" aria-describedby="couette-video-caption">
+              <source src="assets/framework_movie_v6.mp4" type="video/mp4">
+            </video>
+            <figcaption id="couette-video-caption"><strong>Mach 6 &middot; 1:15.</strong> Starting from one observation at the moving wall, the model reconstructs the flow layer by layer. The three samples look similar near that wall but diverge toward the opposite wall. <a href="assets/framework_movie_v6.mp4">Open full-size video</a>.</figcaption>
+          </figure>
           <figure class="couette-result">
             <img src="assets/home/couette-near-wall.jpg" alt="Four pairs of Mach 8 flow fields. The generated sample on the left and simulation on the right show similar elongated red and blue streaks, but their positions differ." loading="lazy" width="1400" height="637">
             <figcaption><strong>Figure 18, upper panels.</strong> Read across each row: the left column is a generated sample; the right is the reference simulation. From top to bottom: velocity, temperature, and density fluctuations, then a small-scale contribution to shear stress. <a href="https://arxiv.org/html/2606.15023v1#S4.F18">View the full figure</a>.</figcaption>
@@ -223,6 +230,11 @@
     </div>
   </section>
 </main>
+<script>
+  document.querySelector('#spotlight-turbulence .compare').addEventListener('change', function () {
+    if (!this.querySelector('#couette-video').checked) this.querySelector('video').pause();
+  });
+</script>
 <footer class="wrap"><span>ISCL &middot; School of Mechanical Engineering</span><a href="https://github.com/mavroudisv/plain-academic">Original site template: Plain Academic</a><a href="#main">Back to top &uarr;</a></footer>
 </body>
 </html>
